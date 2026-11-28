@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-28",
+  "captured_at": "2026-11-28T22:12:18.811Z",
+  "ratings_updated_at": "2026-11-28T19:09:52.020Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "113f098efcf1faf16b6d0eec51338d40",
+      "commence_time": "2026-11-29T00:00:00Z",
+      "home_team": "UConn Huskies",
+      "away_team": "Duke Blue Devils",
+      "home_espnTeamId": "41",
+      "away_espnTeamId": "150",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-11-28T22:11:50Z",
+        "homePoint": -7.5,
+        "awayPoint": 7.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 7,
+        "medianHomePoint": -6.5,
+        "bestHome": {
+          "book": "lowvig",
+          "homePoint": -5.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -7.5,
+          "price": -125
+        }
+      },
+      "model": {
+        "homeTeamId": "team-connecticut",
+        "awayTeamId": "team-duke",
+        "modelSpread": -6.5,
+        "edge": 1,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
