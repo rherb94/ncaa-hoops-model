@@ -1,10 +1,10 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-11-27T16:38:36.013Z",
-  "days_tracked": 12,
+  "updated_at": "2026-11-28T15:29:35.143Z",
+  "days_tracked": 13,
   "first_date": "2026-11-11",
-  "last_date": "2026-11-26",
+  "last_date": "2026-11-27",
   "total_picks": 35,
   "decided": 32,
   "wins": 18,
@@ -54,9 +54,9 @@
     "win_pct": 57.1
   },
   "all_games": {
-    "wins": 47,
-    "losses": 41,
-    "win_pct": 53.4
+    "wins": 48,
+    "losses": 43,
+    "win_pct": 52.7
   },
   "caution": {
     "wins": 3,
@@ -223,6 +223,20 @@
     },
     {
       "date": "2026-11-26",
+      "plays": 0,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0,
+      "cumulative": {
+        "wins": 18,
+        "losses": 14,
+        "pushes": 2,
+        "units": 2.52
+      }
+    },
+    {
+      "date": "2026-11-27",
       "plays": 0,
       "wins": 0,
       "losses": 0,
