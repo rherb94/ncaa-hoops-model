@@ -1,6 +1,19 @@
 {
   "date": "2026-11-28",
-  "last_updated": "2026-11-28T05:02:03.958Z",
-  "snapshot_times": [],
-  "games": []
+  "last_updated": "2026-11-28T22:37:57.781Z",
+  "snapshot_times": [
+    "2026-11-28T22:35:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "113f098efcf1faf16b6d0eec51338d40",
+      "home_team": "UConn Huskies",
+      "away_team": "Duke Blue Devils",
+      "commence_time": "2026-11-29T00:00:00Z",
+      "homePoint": -7.5,
+      "awayPoint": 7.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-11-28T22:35:36Z"
+    }
+  ]
 }
