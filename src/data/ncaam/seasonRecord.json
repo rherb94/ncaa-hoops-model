@@ -1,41 +1,41 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-11-28T15:25:40.894Z",
-  "days_tracked": 17,
+  "updated_at": "2026-11-29T15:27:38.235Z",
+  "days_tracked": 18,
   "first_date": "2026-11-11",
-  "last_date": "2026-11-27",
-  "total_picks": 98,
-  "decided": 98,
-  "wins": 47,
+  "last_date": "2026-11-28",
+  "total_picks": 100,
+  "decided": 100,
+  "wins": 49,
   "losses": 51,
   "pushes": 0,
-  "win_pct": 48,
-  "units": -8.42,
-  "roi_pct": -8.6,
+  "win_pct": 49,
+  "units": -6.58,
+  "roi_pct": -6.6,
   "plays": {
-    "wins": 47,
+    "wins": 49,
     "losses": 51,
     "pushes": 0,
-    "units": -8.42,
-    "roi_pct": -8.6,
-    "win_pct": 48
+    "units": -6.58,
+    "roi_pct": -6.6,
+    "win_pct": 49
   },
   "lean": {
-    "wins": 37,
+    "wins": 38,
     "losses": 42,
     "pushes": 0,
-    "units": -8.51,
-    "roi_pct": -10.8,
-    "win_pct": 46.8
+    "units": -7.6,
+    "roi_pct": -9.5,
+    "win_pct": 47.5
   },
   "strong": {
-    "wins": 10,
+    "wins": 11,
     "losses": 9,
     "pushes": 0,
-    "units": 0.09,
-    "roi_pct": 0.5,
-    "win_pct": 52.6
+    "units": 1.02,
+    "roi_pct": 5.1,
+    "win_pct": 55
   },
   "favorite": {
     "wins": 7,
@@ -46,25 +46,25 @@
     "win_pct": 63.6
   },
   "underdog": {
-    "wins": 40,
+    "wins": 42,
     "losses": 47,
     "pushes": 0,
-    "units": -10.67,
-    "roi_pct": -12.3,
-    "win_pct": 46
+    "units": -8.83,
+    "roi_pct": -9.9,
+    "win_pct": 47.2
   },
   "all_games": {
-    "wins": 261,
-    "losses": 243,
+    "wins": 269,
+    "losses": 250,
     "win_pct": 51.8
   },
   "caution": {
-    "wins": 54,
+    "wins": 55,
     "losses": 44,
-    "win_pct": 55.1
+    "win_pct": 55.6
   },
-  "avg_clv": 0.16,
-  "clv_games": 85,
+  "avg_clv": 0.15,
+  "clv_games": 87,
   "pending": 0,
   "daily": [
     {
@@ -303,6 +303,20 @@
         "losses": 51,
         "pushes": 0,
         "units": -8.42
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "plays": 2,
+      "wins": 2,
+      "losses": 0,
+      "pushes": 0,
+      "units": 1.84,
+      "cumulative": {
+        "wins": 49,
+        "losses": 51,
+        "pushes": 0,
+        "units": -6.58
       }
     }
   ]
