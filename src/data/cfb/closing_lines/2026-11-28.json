@@ -1,9 +1,10 @@
 {
   "date": "2026-11-28",
-  "last_updated": "2026-11-28T22:37:43.922Z",
+  "last_updated": "2026-11-29T04:04:10.858Z",
   "snapshot_times": [
     "2026-11-28T05:00:36Z",
-    "2026-11-28T22:35:36Z"
+    "2026-11-28T22:35:36Z",
+    "2026-11-29T04:00:37Z"
   ],
   "games": [
     {
@@ -530,11 +531,11 @@
       "oddsEventId": "bf095bfbd7595f50c6a6062add4655f6",
       "home_team": "Hawaii Rainbow Warriors",
       "away_team": "Sacramento State Hornets",
-      "commence_time": "2026-11-29T04:00:00Z",
+      "commence_time": "2026-11-29T04:10:00Z",
       "homePoint": -13.5,
       "awayPoint": 13.5,
       "book": "draftkings",
-      "snapshotTime": "2026-11-28T22:35:36Z"
+      "snapshotTime": "2026-11-29T04:00:37Z"
     }
   ]
 }
