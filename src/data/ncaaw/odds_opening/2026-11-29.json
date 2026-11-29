@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-29",
+  "captured_at": "2026-11-29T22:13:57.745Z",
+  "ratings_updated_at": "2026-11-29T19:34:40.557Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "8555ce79d6b453b5a6ecc27419c3a224",
+      "commence_time": "2026-11-29T23:00:00Z",
+      "home_team": "SMU Mustangs",
+      "away_team": "Virginia Cavaliers",
+      "home_espnTeamId": "2567",
+      "away_espnTeamId": "258",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-11-29T22:13:33Z",
+        "homePoint": 12.5,
+        "awayPoint": -12.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 5,
+        "medianHomePoint": 10.5,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": 12.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "circasports",
+          "homePoint": 10.5,
+          "price": -110
+        }
+      },
+      "model": null
+    },
+    {
+      "oddsEventId": "51691ea2db1c39f85f24a3b2636a4eb8",
+      "commence_time": "2026-11-29T23:30:00Z",
+      "home_team": "San Diego St Aztecs",
+      "away_team": "Columbia Lions",
+      "home_espnTeamId": "21",
+      "away_espnTeamId": "171",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": null,
+      "market": null,
+      "model": null
+    },
+    {
+      "oddsEventId": "7b019b0af01c56d9ce3b94f0f82abcaf",
+      "commence_time": "2026-11-29T23:30:00Z",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Houston Cougars",
+      "home_espnTeamId": "2633",
+      "away_espnTeamId": "248",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "fanduel",
+        "last_update": "2026-11-29T22:13:35Z",
+        "homePoint": -18.5,
+        "awayPoint": 18.5,
+        "homePrice": -114,
+        "awayPrice": -114
+      },
+      "market": {
+        "books": 3,
+        "medianHomePoint": -19.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -18.5,
+          "price": -114
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -19.5,
+          "price": -132
+        }
+      },
+      "model": {
+        "homeTeamId": "team-tennessee",
+        "awayTeamId": "team-houston",
+        "modelSpread": -11.6,
+        "edge": 6.9,
+        "signal": "STRONG"
+      }
+    }
+  ]
+}
