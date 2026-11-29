@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "last_updated": "2026-11-29T22:55:41.334Z",
+  "snapshot_times": [
+    "2026-11-29T22:50:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "8555ce79d6b453b5a6ecc27419c3a224",
+      "home_team": "SMU Mustangs",
+      "away_team": "Virginia Cavaliers",
+      "commence_time": "2026-11-29T23:00:00Z",
+      "homePoint": 12.5,
+      "awayPoint": -12.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-11-29T22:50:36Z"
+    },
+    {
+      "oddsEventId": "51691ea2db1c39f85f24a3b2636a4eb8",
+      "home_team": "San Diego St Aztecs",
+      "away_team": "Columbia Lions",
+      "commence_time": "2026-11-29T23:30:00Z",
+      "homePoint": null,
+      "awayPoint": null,
+      "book": null,
+      "snapshotTime": "2026-11-29T22:50:36Z"
+    },
+    {
+      "oddsEventId": "7b019b0af01c56d9ce3b94f0f82abcaf",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Houston Cougars",
+      "commence_time": "2026-11-29T23:30:00Z",
+      "homePoint": -18.5,
+      "awayPoint": 18.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-11-29T22:50:36Z"
+    }
+  ]
+}
