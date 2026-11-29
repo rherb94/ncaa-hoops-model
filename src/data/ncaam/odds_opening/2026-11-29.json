@@ -1,0 +1,208 @@
+{
+  "date": "2026-11-29",
+  "captured_at": "2026-11-29T22:12:06.320Z",
+  "ratings_updated_at": "2026-11-29T19:34:07.276Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "33df35f47bd149098cd898b120c91ea5",
+      "commence_time": "2026-11-29T22:30:00Z",
+      "home_team": "Ohio State Buckeyes",
+      "away_team": "Lipscomb Bisons",
+      "home_espnTeamId": "194",
+      "away_espnTeamId": "288",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-11-29T22:12:04Z",
+        "homePoint": -25.5,
+        "awayPoint": 25.5,
+        "homePrice": -104,
+        "awayPrice": -116
+      },
+      "market": {
+        "books": 9,
+        "medianHomePoint": -25.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -25,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": -25.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-ohio-st",
+        "awayTeamId": "team-lipscomb",
+        "modelSpread": -20.5,
+        "edge": 5,
+        "signal": "CAUTION"
+      }
+    },
+    {
+      "oddsEventId": "bc36d47e7b1529ac7cad7834ff113dfc",
+      "commence_time": "2026-11-29T23:00:00Z",
+      "home_team": "Fresno St Bulldogs",
+      "away_team": "South Dakota St Jackrabbits",
+      "home_espnTeamId": "278",
+      "away_espnTeamId": "2571",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-11-29T22:12:04Z",
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "homePrice": -111,
+        "awayPrice": -108
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -1.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -1.5,
+          "price": -111
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": -2,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-fresno-st",
+        "awayTeamId": "team-south-dakota-st",
+        "modelSpread": -4.6,
+        "edge": -3.1,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "6806538a8cb9486a624500a9e35f4e43",
+      "commence_time": "2026-11-29T23:30:00Z",
+      "home_team": "North Texas Mean Green",
+      "away_team": "Drake Bulldogs",
+      "home_espnTeamId": "249",
+      "away_espnTeamId": "2181",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-11-29T22:12:04Z",
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "homePrice": -104,
+        "awayPrice": -116
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -1,
+        "bestHome": {
+          "book": "circasports",
+          "homePoint": 0,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -1.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-north-texas",
+        "awayTeamId": "team-drake",
+        "modelSpread": -1.2,
+        "edge": 0.3,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "1980e98252fe236d7b6ba297643dc8de",
+      "commence_time": "2026-11-30T00:30:00Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Norfolk St Spartans",
+      "home_espnTeamId": "264",
+      "away_espnTeamId": "2450",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-11-29T22:12:04Z",
+        "homePoint": -22.5,
+        "awayPoint": 22.5,
+        "homePrice": -108,
+        "awayPrice": -112
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -22.5,
+        "bestHome": {
+          "book": "circasports",
+          "homePoint": -22,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -22.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-washington",
+        "awayTeamId": "team-norfolk-st",
+        "modelSpread": -22.5,
+        "edge": 0,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "b7e390fab133d61c3b77dc3d080068c1",
+      "commence_time": "2026-11-30T01:00:00Z",
+      "home_team": "Grand Canyon Antelopes",
+      "away_team": "Incarnate Word Cardinals",
+      "home_espnTeamId": "2253",
+      "away_espnTeamId": "2916",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-11-29T22:12:04Z",
+        "homePoint": -30.5,
+        "awayPoint": 30.5,
+        "homePrice": -108,
+        "awayPrice": -112
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -30.5,
+        "bestHome": {
+          "book": "bovada",
+          "homePoint": -30,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -30.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-grand-canyon",
+        "awayTeamId": "team-incarnate-word",
+        "modelSpread": -26.4,
+        "edge": 4.1,
+        "signal": "CAUTION"
+      }
+    }
+  ]
+}
