@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "last_updated": "2026-11-29T22:55:40.345Z",
+  "snapshot_times": [
+    "2026-11-29T22:50:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "bc36d47e7b1529ac7cad7834ff113dfc",
+      "home_team": "Fresno St Bulldogs",
+      "away_team": "South Dakota St Jackrabbits",
+      "commence_time": "2026-11-29T23:00:00Z",
+      "homePoint": -1.5,
+      "awayPoint": 1.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-11-29T22:50:36Z"
+    },
+    {
+      "oddsEventId": "6806538a8cb9486a624500a9e35f4e43",
+      "home_team": "North Texas Mean Green",
+      "away_team": "Drake Bulldogs",
+      "commence_time": "2026-11-29T23:30:00Z",
+      "homePoint": -1.5,
+      "awayPoint": 1.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-11-29T22:50:36Z"
+    },
+    {
+      "oddsEventId": "1980e98252fe236d7b6ba297643dc8de",
+      "home_team": "Washington Huskies",
+      "away_team": "Norfolk St Spartans",
+      "commence_time": "2026-11-30T00:30:00Z",
+      "homePoint": -21.5,
+      "awayPoint": 21.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-11-29T22:50:36Z"
+    },
+    {
+      "oddsEventId": "b7e390fab133d61c3b77dc3d080068c1",
+      "home_team": "Grand Canyon Antelopes",
+      "away_team": "Incarnate Word Cardinals",
+      "commence_time": "2026-11-30T01:00:00Z",
+      "homePoint": -30.5,
+      "awayPoint": 30.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-11-29T22:50:36Z"
+    }
+  ]
+}
