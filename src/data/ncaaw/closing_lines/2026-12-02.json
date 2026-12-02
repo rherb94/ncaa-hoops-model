@@ -1,6 +1,119 @@
 {
   "date": "2026-12-02",
-  "last_updated": "2026-12-02T14:11:22.757Z",
-  "snapshot_times": [],
-  "games": []
+  "last_updated": "2026-12-02T18:36:55.939Z",
+  "snapshot_times": [
+    "2026-12-02T18:35:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "1ee0aa834d9627d4f0586e610247a26e",
+      "home_team": "Pacific Tigers",
+      "away_team": "UC Davis Aggies",
+      "commence_time": "2026-12-02T19:00:00Z",
+      "homePoint": 2.5,
+      "awayPoint": -2.5,
+      "book": "williamhill_us",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "f3e7e5fdc163e6ba14b989d423715257",
+      "home_team": "Florida Gators",
+      "away_team": "Miami Hurricanes",
+      "commence_time": "2026-12-02T22:00:00Z",
+      "homePoint": 10.5,
+      "awayPoint": -10.5,
+      "book": "williamhill_us",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "628c2fac1c0904a1cfd5d00519373119",
+      "home_team": "Ohio State Buckeyes",
+      "away_team": "Akron Zips",
+      "commence_time": "2026-12-02T23:30:00Z",
+      "homePoint": -41.5,
+      "awayPoint": 41.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "e555250a05524c87c1def04fc2434e41",
+      "home_team": "UConn Huskies",
+      "away_team": "UNLV Rebels",
+      "commence_time": "2026-12-02T23:30:00Z",
+      "homePoint": -36.5,
+      "awayPoint": 36.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "82560a6a49760a9f83a1d4af6c566102",
+      "home_team": "Auburn Tigers",
+      "away_team": "Stanford Cardinal",
+      "commence_time": "2026-12-03T00:15:00Z",
+      "homePoint": -7.5,
+      "awayPoint": 7.5,
+      "book": "williamhill_us",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "c056af959904a7b45a471e97598739a9",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "LSU Tigers",
+      "commence_time": "2026-12-03T00:15:00Z",
+      "homePoint": 13.5,
+      "awayPoint": -13.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "244888b17158ce9f3d11293f2ee787cb",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "NC State Wolfpack",
+      "commence_time": "2026-12-03T00:15:00Z",
+      "homePoint": 1.5,
+      "awayPoint": -1.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "837248c37ea061f44a7f2616bef657b6",
+      "home_team": "North Texas Mean Green",
+      "away_team": "Baylor Bears",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "homePoint": 23.5,
+      "awayPoint": -23.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "8089ebf44a02fa40959654809304b0b7",
+      "home_team": "Minnesota Golden Gophers",
+      "away_team": "St. Thomas (MN) Tommies",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "homePoint": -31.5,
+      "awayPoint": 31.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "01ed501188bc3c6b7d0df7ef4c33be2d",
+      "home_team": "SMU Mustangs",
+      "away_team": "Georgia Bulldogs",
+      "commence_time": "2026-12-03T02:15:00Z",
+      "homePoint": 7.5,
+      "awayPoint": -7.5,
+      "book": "williamhill_us",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    },
+    {
+      "oddsEventId": "40ae36ad2434abce35c82b81f953addc",
+      "home_team": "Texas Longhorns",
+      "away_team": "Louisville Cardinals",
+      "commence_time": "2026-12-03T02:15:00Z",
+      "homePoint": -8.5,
+      "awayPoint": 8.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-02T18:35:36Z"
+    }
+  ]
 }
