@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-03",
+  "last_updated": "2026-12-03T18:31:39.448Z",
+  "snapshot_times": [
+    "2026-12-03T18:30:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "caff3b30ad7422d583a5ab49af4467d5",
+      "home_team": "Alabama Crimson Tide",
+      "away_team": "Georgia Tech Yellow Jackets",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": -15.5,
+      "awayPoint": 15.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "3554d85f000f8f20ca9eb7fbd3629f01",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Clemson Tigers",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": -17.5,
+      "awayPoint": 17.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "b496270b7e36799d1221ac43c1de18aa",
+      "home_team": "Villanova Wildcats",
+      "away_team": "DePaul Blue Demons",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": -13.5,
+      "awayPoint": 13.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "54e0810caa64152d0c18b2338f1bdccc",
+      "home_team": "Duke Blue Devils",
+      "away_team": "South Carolina Gamecocks",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": 9.5,
+      "awayPoint": -9.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "8d37ed0776f323f1b6905da783596518",
+      "home_team": "Florida St Seminoles",
+      "away_team": "Missouri Tigers",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": -6.5,
+      "awayPoint": 6.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "7cae83df4ab6ba33973190ccbdfee2ae",
+      "home_team": "Memphis Tigers",
+      "away_team": "TCU Horned Frogs",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": 18.5,
+      "awayPoint": -18.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "ddb054e80e6606fb5d97f3cf84dfd0fa",
+      "home_team": "West Virginia Mountaineers",
+      "away_team": "Mt. St. Mary's Mountaineers",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": -51.5,
+      "awayPoint": 51.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "d0b0318f1b454131dd89fddba30563a8",
+      "home_team": "Syracuse Orange",
+      "away_team": "Oklahoma Sooners",
+      "commence_time": "2026-12-04T00:00:00Z",
+      "homePoint": 14.5,
+      "awayPoint": -14.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "1bb96c14276505faf4840206ad57419e",
+      "home_team": "Arkansas Razorbacks",
+      "away_team": "Wake Forest Demon Deacons",
+      "commence_time": "2026-12-04T02:00:00Z",
+      "homePoint": -9.5,
+      "awayPoint": 9.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "b21e8c93b8483f5850cd703f5b4879d1",
+      "home_team": "California Golden Bears",
+      "away_team": "Texas A&M Aggies",
+      "commence_time": "2026-12-04T02:00:00Z",
+      "homePoint": -15.5,
+      "awayPoint": 15.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "ef362f074ef4c57cf14f98b791c71fb2",
+      "home_team": "Mississippi St Bulldogs",
+      "away_team": "Virginia Cavaliers",
+      "commence_time": "2026-12-04T02:00:00Z",
+      "homePoint": -8.5,
+      "awayPoint": 8.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "c7b66457525e314b25f6b13dd5fe20fd",
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Notre Dame Fighting Irish",
+      "commence_time": "2026-12-04T02:00:00Z",
+      "homePoint": -2.5,
+      "awayPoint": 2.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    },
+    {
+      "oddsEventId": "b681627bf4cdae57247b45b31285e21c",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Tennessee Volunteers",
+      "commence_time": "2026-12-04T02:00:00Z",
+      "homePoint": 5.5,
+      "awayPoint": -5.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-03T18:30:36Z"
+    }
+  ]
+}
