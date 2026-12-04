@@ -1,6 +1,29 @@
 {
   "date": "2026-12-04",
-  "last_updated": "2026-12-04T11:41:58.595Z",
-  "snapshot_times": [],
-  "games": []
+  "last_updated": "2026-12-04T23:35:12.844Z",
+  "snapshot_times": [
+    "2026-12-04T23:30:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "f7b93c152208f25353d9a593ab9c133e",
+      "home_team": "West Virginia Mountaineers",
+      "away_team": "Harvard Crimson",
+      "commence_time": "2026-12-05T00:00:00Z",
+      "homePoint": -10.5,
+      "awayPoint": 10.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-04T23:30:36Z"
+    },
+    {
+      "oddsEventId": "fd108be456a33867ec7d1b2523c4df48",
+      "home_team": "Gonzaga Bulldogs",
+      "away_team": "Yale Bulldogs",
+      "commence_time": "2026-12-05T02:00:00Z",
+      "homePoint": null,
+      "awayPoint": null,
+      "book": null,
+      "snapshotTime": "2026-12-04T23:30:36Z"
+    }
+  ]
 }
