@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-05",
+  "captured_at": "2026-12-05T22:24:29.483Z",
+  "ratings_updated_at": "2026-12-05T18:50:52.778Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "95fd102b4a525d900e4ef4991a705bba",
+      "commence_time": "2026-12-06T01:00:00Z",
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCLA Bruins",
+      "home_espnTeamId": "84",
+      "away_espnTeamId": "26",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-05T22:24:16Z",
+        "homePoint": -14,
+        "awayPoint": 14,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -14,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -13.5,
+          "price": -124
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -14.5,
+          "price": -113
+        }
+      },
+      "model": {
+        "homeTeamId": "team-indiana",
+        "awayTeamId": "team-ucla",
+        "modelSpread": -4.9,
+        "edge": 9.1,
+        "signal": "STRONG"
+      }
+    },
+    {
+      "oddsEventId": "12e7bc89aa0d4e8b7670d859e27b4aa2",
+      "commence_time": "2026-12-06T01:00:00Z",
+      "home_team": "UTSA Roadrunners",
+      "away_team": "North Texas Mean Green",
+      "home_espnTeamId": "2636",
+      "away_espnTeamId": "249",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-05T22:24:16Z",
+        "homePoint": -4.5,
+        "awayPoint": 4.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -4.5,
+        "bestHome": {
+          "book": "mybookieag",
+          "homePoint": -4,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -4.5,
+          "price": -112
+        }
+      },
+      "model": {
+        "homeTeamId": "team-utsa",
+        "awayTeamId": "team-north-texas",
+        "modelSpread": -4.9,
+        "edge": -0.4,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
