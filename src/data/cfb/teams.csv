@@ -11,7 +11,7 @@ team-army,Army,American Athletic,-1.500,3,28.100,30.000,64.545,,76,59,101,6,5
 team-auburn,Auburn,SEC,10.500,3,28.700,19.300,68.667,,31,50,29,8,4
 team-ball-state,Ball State,Mid-American,-21.600,3,16.100,36.700,65.417,,130,124,132,3,9
 team-baylor,Baylor,Big 12,8.700,3,27.700,19.200,74.583,,37,62,27,6,6
-team-boise-state,Boise State,Pac-12,14.400,3,39.400,26.400,70.500,,23,6,74,10,2
+team-boise-state,Boise State,Pac-12,14.400,3,39.400,26.400,70.923,,23,6,74,11,2
 team-boston-college,Boston College,ACC,-11.500,3,19.300,29.500,63.167,,115,107,97,5,7
 team-bowling-green,Bowling Green,Mid-American,-17.800,3,13.200,30.000,58.500,,128,133,101,3,9
 team-buffalo,Buffalo,Mid-American,-5.700,3,19.800,25.700,71.667,,94,104,67,9,3
@@ -34,7 +34,7 @@ team-florida-international,Florida International,Conference USA,-9.900,3,17.900,
 team-florida-state,Florida State,ACC,2.000,3,27.600,26.300,65.500,,66,63,72,5,7
 team-fresno-state,Fresno State,Pac-12,1.100,3,28.200,27.200,63.000,,69,56,80,6,6
 team-georgia,Georgia,SEC,35.700,3,42.400,7.400,64.667,,1,2,1,11,1
-team-georgia-southern,Georgia Southern,Sun Belt,7.800,3,30.300,21.400,67.417,,41,37,41,8,4
+team-georgia-southern,Georgia Southern,Sun Belt,7.800,3,30.300,21.400,66.846,,41,37,41,9,4
 team-georgia-state,Georgia State,Sun Belt,-8.100,3,27.200,34.400,70.083,,101,67,123,5,7
 team-georgia-tech,Georgia Tech,ACC,-11.400,3,22.500,32.900,63.083,,114,91,113,3,9
 team-hawaii,Hawai'i,Mountain West,-11.300,3,14.600,25.200,72.167,,113,129,60,4,8
@@ -43,16 +43,16 @@ team-illinois,Illinois,Big Ten,3.700,3,27.100,24.500,63.333,,54,68,53,6,6
 team-indiana,Indiana,Big Ten,22.200,3,33.500,10.600,61.917,,10,26,3,10,2
 team-iowa,Iowa,Big Ten,20.100,3,30.400,11.000,64.917,,13,36,5,10,2
 team-iowa-state,Iowa State,Big 12,-0.800,3,28.700,29.400,64.750,,75,50,96,6,6
-team-jacksonville-state,Jacksonville State,Conference USA,5.100,3,28.200,23.900,62.250,,49,56,49,9,3
+team-jacksonville-state,Jacksonville State,Conference USA,5.100,3,28.200,23.900,62.769,,49,56,49,10,3
 team-james-madison,James Madison,Sun Belt,13.800,3,34.000,21.100,70.917,,25,23,38,9,3
 team-kansas,Kansas,Big 12,3.100,3,28.800,25.500,75.167,,59,49,63,4,8
 team-kansas-state,Kansas State,Big 12,2.100,3,28.000,26.800,68.917,,65,60,76,4,8
 team-kennesaw-state,Kennesaw State,Conference USA,-6.100,3,24.200,29.700,66.250,,96,87,99,6,6
 team-kent-state,Kent State,Mid-American,-23.100,3,10.400,31.800,62.000,,132,136,109,3,9
 team-kentucky,Kentucky,SEC,6.700,3,29.800,22.900,65.083,,45,41,45,8,4
-team-liberty,Liberty,Conference USA,19.700,3,35.600,16.500,65.417,,14,18,19,11,1
+team-liberty,Liberty,Conference USA,19.700,3,35.600,16.500,64.077,,14,18,19,11,2
 team-louisiana,Louisiana,Sun Belt,6.100,3,32.200,25.800,64.083,,48,30,69,9,3
-team-louisiana-tech,Louisiana Tech,Sun Belt,3.800,3,29.300,24.300,66.333,,53,46,52,9,3
+team-louisiana-tech,Louisiana Tech,Sun Belt,3.800,3,29.300,24.300,66.231,,53,46,52,9,4
 team-louisville,Louisville,ACC,16.700,3,38.600,20.900,66.083,,21,9,36,8,4
 team-lsu,LSU,SEC,19.700,3,34.000,12.800,79.417,,14,23,6,7,5
 team-marshall,Marshall,Sun Belt,-9.900,3,22.300,32.400,70.417,,107,92,112,7,5
@@ -72,10 +72,10 @@ team-navy,Navy,American Athletic,-2.500,3,31.100,33.300,67.455,,80,33,116,5,6
 team-nc-state,NC State,ACC,-2.600,3,26.900,30.100,68.583,,81,70,104,5,7
 team-nebraska,Nebraska,Big Ten,12.800,3,29.600,16.000,72.083,,28,43,17,7,5
 team-nevada,Nevada,Mountain West,-3.700,3,18.200,23.400,62.917,,86,118,47,5,7
-team-new-mexico,New Mexico,Mountain West,15.000,3,28.500,13.200,65.083,,22,54,8,10,2
+team-new-mexico,New Mexico,Mountain West,15.000,3,28.500,13.200,65.923,,22,54,8,11,2
 team-new-mexico-state,New Mexico State,Conference USA,-18.500,3,17.600,34.500,65.750,,129,121,124,3,9
 team-north-carolina,North Carolina,ACC,3.400,3,28.500,23.500,64.167,,56,54,48,6,6
-team-north-dakota-state,North Dakota State,Mountain West,11.200,3,27.000,16.300,64.833,,29,69,18,10,2
+team-north-dakota-state,North Dakota State,Mountain West,11.200,3,27.000,16.300,65.154,,29,69,18,10,3
 team-northern-illinois,Northern Illinois,Mountain West,-27.200,3,14.200,39.600,64.750,,137,131,136,1,11
 team-north-texas,North Texas,American Athletic,2.000,3,34.700,31.500,73.333,,66,20,108,8,4
 team-northwestern,Northwestern,Big Ten,10.500,3,31.000,20.000,65.000,,31,34,33,7,5
@@ -95,7 +95,7 @@ team-rice,Rice,American Athletic,-16.700,3,19.400,34.700,65.083,,124,106,125,2,1
 team-rutgers,Rutgers,Big Ten,-11.000,3,22.200,34.300,62.167,,112,94,122,3,9
 team-sacramento-state,Sacramento State,Mid-American,-26.200,3,8.900,34.000,62.667,,136,138,121,2,10
 team-sam-houston,Sam Houston,Conference USA,-22.800,3,11.600,32.900,63.583,,131,135,113,1,11
-team-san-diego-state,San Diego State,Pac-12,-4.800,3,22.200,28.300,63.750,,89,94,90,6,6
+team-san-diego-state,San Diego State,Pac-12,-4.800,3,22.200,28.300,63.308,,89,94,90,6,7
 team-san-jose-state,San José State,Mountain West,-13.000,3,14.800,27.200,64.462,,118,127,80,5,8
 team-smu,SMU,ACC,7.300,3,32.300,24.700,68.833,,42,29,56,7,5
 team-south-alabama,South Alabama,Sun Belt,-8.700,3,26.400,34.700,70.750,,103,72,125,7,5
@@ -110,7 +110,7 @@ team-tennessee,Tennessee,SEC,23.700,3,32.800,10.800,70.750,,8,28,4,10,2
 team-texas,Texas,SEC,25.300,3,33.900,10.100,66.333,,5,25,2,10,2
 team-texas-aandm,Texas A&M,SEC,4.300,3,22.200,19.400,67.167,,50,94,30,4,8
 team-texas-state,Texas State,Pac-12,7.200,3,37.800,28.900,76.167,,44,11,94,7,5
-team-texas-tech,Texas Tech,Big 12,22.100,3,39.200,18.600,68.583,,11,7,25,11,1
+team-texas-tech,Texas Tech,Big 12,22.100,3,39.200,18.600,68.538,,11,7,25,11,2
 team-toledo,Toledo,Mid-American,6.200,3,27.400,21.500,70.000,,47,64,42,10,2
 team-troy,Troy,Sun Belt,-17.700,3,13.700,30.000,67.833,,127,132,101,4,8
 team-tulane,Tulane,American Athletic,-8.900,3,19.800,29.500,62.750,,104,104,97,6,6
@@ -122,7 +122,7 @@ team-uconn,UConn,FBS Independents,0.100,3,30.100,29.100,66.417,,72,40,95,7,5
 team-ul-monroe,UL Monroe,Sun Belt,-23.600,3,14.700,36.400,66.917,,133,128,131,2,10
 team-unlv,UNLV,Mountain West,0.600,3,25.900,26.300,66.250,,70,77,72,8,4
 team-usc,USC,Big Ten,17.400,3,37.100,19.800,69.833,,19,15,32,9,3
-team-utah,Utah,Big 12,24.400,3,41.400,17.100,69.250,,7,3,21,12,0
+team-utah,Utah,Big 12,24.400,3,41.400,17.100,70.231,,7,3,21,13,0
 team-utah-state,Utah State,Pac-12,-7.100,3,19.100,24.700,64.750,,97,112,56,5,7
 team-utep,UTEP,Mountain West,-29.400,3,9.700,37.600,58.000,,138,137,134,1,11
 team-utsa,UTSA,American Athletic,3.900,3,30.700,26.500,68.333,,52,35,75,10,2
