@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "last_updated": "2026-12-05T22:52:26.529Z",
+  "snapshot_times": [
+    "2026-12-05T22:50:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "ae321157b0538779c337495103b211cb",
+      "home_team": "Iowa Hawkeyes",
+      "away_team": "Nebraska Cornhuskers",
+      "commence_time": "2026-12-05T23:00:00Z",
+      "homePoint": -5.5,
+      "awayPoint": 5.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-05T22:50:36Z"
+    },
+    {
+      "oddsEventId": "de88b778ae010aba56ca32b05d8911c0",
+      "home_team": "Washington Huskies",
+      "away_team": "USC Trojans",
+      "commence_time": "2026-12-05T23:00:00Z",
+      "homePoint": 6.5,
+      "awayPoint": -6.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-05T22:50:36Z"
+    }
+  ]
+}
