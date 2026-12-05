@@ -1,33 +1,33 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-04T14:49:00.220Z",
+  "updated_at": "2026-12-05T15:35:58.241Z",
   "days_tracked": 15,
   "first_date": "2026-11-11",
   "last_date": "2026-12-04",
   "total_picks": 46,
-  "decided": 40,
-  "wins": 21,
-  "losses": 19,
+  "decided": 43,
+  "wins": 22,
+  "losses": 21,
   "pushes": 2,
-  "win_pct": 53,
-  "units": 0.21,
-  "roi_pct": 0.5,
+  "win_pct": 51,
+  "units": -0.9,
+  "roi_pct": -2,
   "plays": {
-    "wins": 21,
-    "losses": 19,
+    "wins": 22,
+    "losses": 21,
     "pushes": 2,
-    "units": 0.21,
-    "roi_pct": 0.5,
-    "win_pct": 52.5
+    "units": -0.9,
+    "roi_pct": -2,
+    "win_pct": 51.2
   },
   "lean": {
-    "wins": 12,
-    "losses": 11,
+    "wins": 13,
+    "losses": 13,
     "pushes": 1,
-    "units": -0.06,
-    "roi_pct": -0.2,
-    "win_pct": 52.2
+    "units": -1.17,
+    "roi_pct": -4.3,
+    "win_pct": 50
   },
   "strong": {
     "wins": 9,
@@ -38,12 +38,12 @@
     "win_pct": 52.9
   },
   "favorite": {
-    "wins": 17,
-    "losses": 15,
+    "wins": 18,
+    "losses": 17,
     "pushes": 1,
-    "units": 0.55,
-    "roi_pct": 1.7,
-    "win_pct": 53.1
+    "units": -0.56,
+    "roi_pct": -1.6,
+    "win_pct": 51.4
   },
   "underdog": {
     "wins": 4,
@@ -54,8 +54,8 @@
     "win_pct": 50
   },
   "all_games": {
-    "wins": 52,
-    "losses": 53,
+    "wins": 54,
+    "losses": 55,
     "win_pct": 49.5
   },
   "caution": {
@@ -63,9 +63,9 @@
     "losses": 4,
     "win_pct": 42.9
   },
-  "avg_clv": -0.08,
+  "avg_clv": -0.09,
   "clv_games": 33,
-  "pending": 4,
+  "pending": 1,
   "daily": [
     {
       "date": "2026-11-11",
@@ -266,15 +266,15 @@
     {
       "date": "2026-12-04",
       "plays": 3,
-      "wins": 0,
-      "losses": 0,
+      "wins": 1,
+      "losses": 2,
       "pushes": 0,
-      "units": 0,
+      "units": -1.11,
       "cumulative": {
-        "wins": 21,
-        "losses": 19,
+        "wins": 22,
+        "losses": 21,
         "pushes": 2,
-        "units": 0.21
+        "units": -0.9
       }
     }
   ]

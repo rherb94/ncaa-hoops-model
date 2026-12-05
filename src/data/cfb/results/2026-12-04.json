@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-05T15:35:56.675Z",
+  "total_games": 5,
+  "completed_games": 5,
+  "games": [
+    {
+      "espnEventId": "401869533",
+      "commence_time": "2026-12-05T01:00Z",
+      "home_team": "Utah Utes",
+      "away_team": "Texas Tech Red Raiders",
+      "home_espnTeamId": "254",
+      "away_espnTeamId": "2641",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 34,
+      "awayScore": 33,
+      "actualSpread": -1,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401869535",
+      "commence_time": "2026-12-04T23:00Z",
+      "home_team": "Liberty Flames",
+      "away_team": "Jacksonville State Gamecocks",
+      "home_espnTeamId": "2335",
+      "away_espnTeamId": "55",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 17,
+      "awayScore": 20,
+      "actualSpread": 3,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401869546",
+      "commence_time": "2026-12-05T00:00Z",
+      "home_team": "Georgia Southern Eagles",
+      "away_team": "Louisiana Tech Bulldogs",
+      "home_espnTeamId": "290",
+      "away_espnTeamId": "2348",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 41,
+      "awayScore": 17,
+      "actualSpread": -24,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401869542",
+      "commence_time": "2026-12-05T01:00Z",
+      "home_team": "Boise State Broncos",
+      "away_team": "San Diego State Aztecs",
+      "home_espnTeamId": "68",
+      "away_espnTeamId": "21",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 28,
+      "awayScore": 17,
+      "actualSpread": -11,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874049",
+      "commence_time": "2026-12-05T02:00Z",
+      "home_team": "New Mexico Lobos",
+      "away_team": "North Dakota State Bison",
+      "home_espnTeamId": "167",
+      "away_espnTeamId": "2449",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 30,
+      "awayScore": 27,
+      "actualSpread": -3,
+      "winner": "HOME"
+    }
+  ]
+}
