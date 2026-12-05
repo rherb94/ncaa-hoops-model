@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-05",
+  "captured_at": "2026-12-05T22:26:22.237Z",
+  "ratings_updated_at": "2026-12-05T19:33:42.852Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "ae321157b0538779c337495103b211cb",
+      "commence_time": "2026-12-05T23:00:00Z",
+      "home_team": "Iowa Hawkeyes",
+      "away_team": "Nebraska Cornhuskers",
+      "home_espnTeamId": "2294",
+      "away_espnTeamId": "158",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "fanduel",
+        "last_update": "2026-12-05T22:26:21Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 7,
+        "medianHomePoint": -6,
+        "bestHome": {
+          "book": "williamhill_us",
+          "homePoint": -5.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "betmgm",
+          "homePoint": -6.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-iowa",
+        "awayTeamId": "team-nebraska",
+        "modelSpread": -6.8,
+        "edge": -1.3,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "de88b778ae010aba56ca32b05d8911c0",
+      "commence_time": "2026-12-05T23:00:00Z",
+      "home_team": "Washington Huskies",
+      "away_team": "USC Trojans",
+      "home_espnTeamId": "264",
+      "away_espnTeamId": "30",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-05T22:26:21Z",
+        "homePoint": 6.5,
+        "awayPoint": -6.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 7,
+        "medianHomePoint": 6,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": 6.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": 5.5,
+          "price": -122
+        }
+      },
+      "model": {
+        "homeTeamId": "team-washington",
+        "awayTeamId": "team-usc",
+        "modelSpread": 2.5,
+        "edge": -4,
+        "signal": "LEAN"
+      }
+    }
+  ]
+}
