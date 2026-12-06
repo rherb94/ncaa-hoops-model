@@ -1,25 +1,25 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-05T15:35:58.241Z",
-  "days_tracked": 15,
+  "updated_at": "2026-12-06T15:38:13.729Z",
+  "days_tracked": 16,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-04",
-  "total_picks": 46,
-  "decided": 43,
-  "wins": 22,
+  "last_date": "2026-12-05",
+  "total_picks": 47,
+  "decided": 44,
+  "wins": 23,
   "losses": 21,
   "pushes": 2,
-  "win_pct": 51,
-  "units": -0.9,
-  "roi_pct": -2,
+  "win_pct": 52,
+  "units": 0.01,
+  "roi_pct": 0,
   "plays": {
-    "wins": 22,
+    "wins": 23,
     "losses": 21,
     "pushes": 2,
-    "units": -0.9,
-    "roi_pct": -2,
-    "win_pct": 51.2
+    "units": 0.01,
+    "roi_pct": 0,
+    "win_pct": 52.3
   },
   "lean": {
     "wins": 13,
@@ -30,12 +30,12 @@
     "win_pct": 50
   },
   "strong": {
-    "wins": 9,
+    "wins": 10,
     "losses": 8,
     "pushes": 1,
-    "units": 0.27,
-    "roi_pct": 1.5,
-    "win_pct": 52.9
+    "units": 1.18,
+    "roi_pct": 6.2,
+    "win_pct": 55.6
   },
   "favorite": {
     "wins": 18,
@@ -46,16 +46,16 @@
     "win_pct": 51.4
   },
   "underdog": {
-    "wins": 4,
+    "wins": 5,
     "losses": 4,
     "pushes": 1,
-    "units": -0.34,
-    "roi_pct": -3.8,
-    "win_pct": 50
+    "units": 0.57,
+    "roi_pct": 5.7,
+    "win_pct": 55.6
   },
   "all_games": {
-    "wins": 54,
-    "losses": 55,
+    "wins": 55,
+    "losses": 56,
     "win_pct": 49.5
   },
   "caution": {
@@ -64,7 +64,7 @@
     "win_pct": 42.9
   },
   "avg_clv": -0.09,
-  "clv_games": 33,
+  "clv_games": 34,
   "pending": 1,
   "daily": [
     {
@@ -275,6 +275,20 @@
         "losses": 21,
         "pushes": 2,
         "units": -0.9
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "plays": 1,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0.91,
+      "cumulative": {
+        "wins": 23,
+        "losses": 21,
+        "pushes": 2,
+        "units": 0.01
       }
     }
   ]

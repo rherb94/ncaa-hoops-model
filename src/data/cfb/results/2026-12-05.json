@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-06T15:38:11.369Z",
+  "total_games": 5,
+  "completed_games": 5,
+  "games": [
+    {
+      "espnEventId": "401869545",
+      "commence_time": "2026-12-05T21:00Z",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Texas Longhorns",
+      "home_espnTeamId": "61",
+      "away_espnTeamId": "251",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 34,
+      "awayScore": 17,
+      "actualSpread": -17,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401858318",
+      "commence_time": "2026-12-05T17:00Z",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Wake Forest Demon Deacons",
+      "home_espnTeamId": "2390",
+      "away_espnTeamId": "154",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 31,
+      "awayScore": 34,
+      "actualSpread": 3,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401869534",
+      "commence_time": "2026-12-06T01:00Z",
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCLA Bruins",
+      "home_espnTeamId": "84",
+      "away_espnTeamId": "26",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 31,
+      "awayScore": 21,
+      "actualSpread": -10,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401869536",
+      "commence_time": "2026-12-05T17:00Z",
+      "home_team": "Buffalo Bulls",
+      "away_team": "Toledo Rockets",
+      "home_espnTeamId": "2084",
+      "away_espnTeamId": "2649",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 16,
+      "awayScore": 17,
+      "actualSpread": 1,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401869532",
+      "commence_time": "2026-12-06T01:00Z",
+      "home_team": "UTSA Roadrunners",
+      "away_team": "North Texas Mean Green",
+      "home_espnTeamId": "2636",
+      "away_espnTeamId": "249",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 39,
+      "awayScore": 38,
+      "actualSpread": -1,
+      "winner": "HOME"
+    }
+  ]
+}
