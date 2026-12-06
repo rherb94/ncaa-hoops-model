@@ -1,70 +1,70 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-05T15:30:44.644Z",
-  "days_tracked": 23,
+  "updated_at": "2026-12-06T15:33:58.427Z",
+  "days_tracked": 24,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-04",
-  "total_picks": 122,
-  "decided": 116,
-  "wins": 57,
-  "losses": 59,
+  "last_date": "2026-12-05",
+  "total_picks": 128,
+  "decided": 122,
+  "wins": 60,
+  "losses": 62,
   "pushes": 0,
   "win_pct": 49,
-  "units": -7.35,
+  "units": -7.63,
   "roi_pct": -6.3,
   "plays": {
-    "wins": 57,
-    "losses": 59,
+    "wins": 60,
+    "losses": 62,
     "pushes": 0,
-    "units": -7.35,
+    "units": -7.63,
     "roi_pct": -6.3,
-    "win_pct": 49.1
+    "win_pct": 49.2
   },
   "lean": {
-    "wins": 44,
-    "losses": 49,
-    "pushes": 0,
-    "units": -9.15,
-    "roi_pct": -9.8,
-    "win_pct": 47.3
-  },
-  "strong": {
-    "wins": 13,
-    "losses": 10,
-    "pushes": 0,
-    "units": 1.8,
-    "roi_pct": 7.8,
-    "win_pct": 56.5
-  },
-  "favorite": {
-    "wins": 8,
-    "losses": 7,
-    "pushes": 0,
-    "units": 0.15,
-    "roi_pct": 1,
-    "win_pct": 53.3
-  },
-  "underdog": {
-    "wins": 49,
+    "wins": 46,
     "losses": 52,
     "pushes": 0,
-    "units": -7.5,
-    "roi_pct": -7.4,
-    "win_pct": 48.5
+    "units": -10.37,
+    "roi_pct": -10.6,
+    "win_pct": 46.9
+  },
+  "strong": {
+    "wins": 14,
+    "losses": 10,
+    "pushes": 0,
+    "units": 2.74,
+    "roi_pct": 11.4,
+    "win_pct": 58.3
+  },
+  "favorite": {
+    "wins": 9,
+    "losses": 7,
+    "pushes": 0,
+    "units": 1.04,
+    "roi_pct": 6.5,
+    "win_pct": 56.3
+  },
+  "underdog": {
+    "wins": 51,
+    "losses": 55,
+    "pushes": 0,
+    "units": -8.67,
+    "roi_pct": -8.2,
+    "win_pct": 48.1
   },
   "all_games": {
-    "wins": 332,
-    "losses": 295,
+    "wins": 352,
+    "losses": 312,
     "win_pct": 53
   },
   "caution": {
-    "wins": 62,
+    "wins": 63,
     "losses": 49,
-    "win_pct": 55.9
+    "win_pct": 56.3
   },
-  "avg_clv": 0.15,
-  "clv_games": 109,
+  "avg_clv": 0.14,
+  "clv_games": 115,
   "pending": 6,
   "daily": [
     {
@@ -387,6 +387,20 @@
         "losses": 59,
         "pushes": 0,
         "units": -7.35
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "plays": 6,
+      "wins": 3,
+      "losses": 3,
+      "pushes": 0,
+      "units": -0.28,
+      "cumulative": {
+        "wins": 60,
+        "losses": 62,
+        "pushes": 0,
+        "units": -7.63
       }
     }
   ]
