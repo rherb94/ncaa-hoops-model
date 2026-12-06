@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "last_updated": "2026-12-06T22:58:43.193Z",
+  "snapshot_times": [
+    "2026-12-06T22:55:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "060dd02666d2ef4023093aa2774d6529",
+      "home_team": "Missouri St Bears",
+      "away_team": "Tulsa Golden Hurricane",
+      "commence_time": "2026-12-07T00:00:00Z",
+      "homePoint": 11.5,
+      "awayPoint": -11.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-06T22:55:36Z"
+    },
+    {
+      "oddsEventId": "5397f77906b07dc8d4f9f6ff01330db8",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "NC State Wolfpack",
+      "commence_time": "2026-12-07T00:00:00Z",
+      "homePoint": -4.5,
+      "awayPoint": 4.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-06T22:55:36Z"
+    },
+    {
+      "oddsEventId": "4b623e9b4f63cef0f5a8d05d8656e5ef",
+      "home_team": "California Golden Bears",
+      "away_team": "Vanderbilt Commodores",
+      "commence_time": "2026-12-07T01:00:00Z",
+      "homePoint": 9.5,
+      "awayPoint": -9.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-06T22:55:36Z"
+    }
+  ]
+}
