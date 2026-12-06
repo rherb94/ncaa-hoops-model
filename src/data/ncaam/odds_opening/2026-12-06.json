@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-06",
+  "captured_at": "2026-12-06T22:25:27.760Z",
+  "ratings_updated_at": "2026-12-06T19:30:38.133Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "060dd02666d2ef4023093aa2774d6529",
+      "commence_time": "2026-12-07T00:00:00Z",
+      "home_team": "Missouri St Bears",
+      "away_team": "Tulsa Golden Hurricane",
+      "home_espnTeamId": "2623",
+      "away_espnTeamId": "202",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-06T22:25:17Z",
+        "homePoint": 11.5,
+        "awayPoint": -11.5,
+        "homePrice": -117,
+        "awayPrice": -103
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 11,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": 11.5,
+          "price": -117
+        },
+        "bestAway": {
+          "book": "betmgm",
+          "homePoint": 10.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-missouri-st",
+        "awayTeamId": "team-tulsa",
+        "modelSpread": 10.6,
+        "edge": -0.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "5397f77906b07dc8d4f9f6ff01330db8",
+      "commence_time": "2026-12-07T00:00:00Z",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "NC State Wolfpack",
+      "home_espnTeamId": "2633",
+      "away_espnTeamId": "152",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-06T22:25:17Z",
+        "homePoint": -4.5,
+        "awayPoint": 4.5,
+        "homePrice": -115,
+        "awayPrice": -105
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -5,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": -4.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -5.5,
+          "price": -118
+        }
+      },
+      "model": {
+        "homeTeamId": "team-tennessee",
+        "awayTeamId": "team-n-c-state",
+        "modelSpread": -2.4,
+        "edge": 2.1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "4b623e9b4f63cef0f5a8d05d8656e5ef",
+      "commence_time": "2026-12-07T01:00:00Z",
+      "home_team": "California Golden Bears",
+      "away_team": "Vanderbilt Commodores",
+      "home_espnTeamId": "25",
+      "away_espnTeamId": "238",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-06T22:25:17Z",
+        "homePoint": 9.5,
+        "awayPoint": -9.5,
+        "homePrice": -108,
+        "awayPrice": -112
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 9,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": 9.5,
+          "price": -108
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 8.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-california",
+        "awayTeamId": "team-vanderbilt",
+        "modelSpread": 7.6,
+        "edge": -1.9,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
