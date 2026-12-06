@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "last_updated": "2026-12-06T22:58:48.501Z",
+  "snapshot_times": [
+    "2026-12-06T22:55:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "a70ebe0d9f71a7bf1f2c98e934b490a1",
+      "home_team": "NC State Wolfpack",
+      "away_team": "Davidson Wildcats",
+      "commence_time": "2026-12-06T23:05:00Z",
+      "homePoint": -18.5,
+      "awayPoint": 18.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-06T22:55:36Z"
+    },
+    {
+      "oddsEventId": "d0bdd145799582ab2037150fda709226",
+      "home_team": "Mississippi St Bulldogs",
+      "away_team": "Sam Houston St Bearkats",
+      "commence_time": "2026-12-06T23:05:00Z",
+      "homePoint": -30.5,
+      "awayPoint": 30.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-06T22:55:36Z"
+    },
+    {
+      "oddsEventId": "e59a27fa969146d538ac5b2cdd9a1035",
+      "home_team": "Oregon Ducks",
+      "away_team": "UCLA Bruins",
+      "commence_time": "2026-12-06T23:05:00Z",
+      "homePoint": 10.5,
+      "awayPoint": -10.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-06T22:55:36Z"
+    },
+    {
+      "oddsEventId": "8ac3ae3443ec9d1e09f257468229dbb0",
+      "home_team": "Auburn Tigers",
+      "away_team": "Wake Forest Demon Deacons",
+      "commence_time": "2026-12-07T00:00:00Z",
+      "homePoint": -10.5,
+      "awayPoint": 10.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-06T22:55:36Z"
+    }
+  ]
+}
