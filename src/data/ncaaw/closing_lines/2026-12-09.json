@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "last_updated": "2026-12-09T08:01:51.458Z",
+  "snapshot_times": [
+    "2026-12-09T08:00:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "464e353a03f5bf6f9472e4db17e33634",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "UConn Huskies",
+      "commence_time": "2026-12-10T00:00:00Z",
+      "homePoint": 4.5,
+      "awayPoint": -4.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-09T08:00:36Z"
+    },
+    {
+      "oddsEventId": "f6b2d69f6eb358a0806096220e86f3f1",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Louisville Cardinals",
+      "commence_time": "2026-12-10T02:00:00Z",
+      "homePoint": -5.5,
+      "awayPoint": 5.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-09T08:00:36Z"
+    }
+  ]
+}
