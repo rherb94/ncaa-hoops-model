@@ -1,8 +1,9 @@
 {
   "date": "2026-12-08",
-  "last_updated": "2026-12-08T08:41:58.509Z",
+  "last_updated": "2026-12-09T02:11:53.948Z",
   "snapshot_times": [
-    "2026-12-08T08:40:36Z"
+    "2026-12-08T08:40:36Z",
+    "2026-12-09T02:10:36Z"
   ],
   "games": [
     {
@@ -14,6 +15,16 @@
       "awayPoint": 11.5,
       "book": "betonlineag",
       "snapshotTime": "2026-12-08T08:40:36Z"
+    },
+    {
+      "oddsEventId": "93d62f985ba5618a338511308be848c6",
+      "home_team": "USC Trojans",
+      "away_team": "Grambling St Tigers",
+      "commence_time": "2026-12-09T03:00:00Z",
+      "homePoint": -63.5,
+      "awayPoint": 63.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-09T02:10:36Z"
     }
   ]
 }
