@@ -1,71 +1,71 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-08T18:09:16.805Z",
+  "updated_at": "2026-12-09T13:29:41.911Z",
   "days_tracked": 26,
   "first_date": "2026-11-11",
   "last_date": "2026-12-08",
   "total_picks": 134,
-  "decided": 122,
-  "wins": 60,
-  "losses": 62,
+  "decided": 128,
+  "wins": 61,
+  "losses": 67,
   "pushes": 0,
-  "win_pct": 49,
-  "units": -7.63,
-  "roi_pct": -6.3,
+  "win_pct": 48,
+  "units": -11.77,
+  "roi_pct": -9.2,
   "plays": {
-    "wins": 60,
-    "losses": 62,
+    "wins": 61,
+    "losses": 67,
     "pushes": 0,
-    "units": -7.63,
-    "roi_pct": -6.3,
-    "win_pct": 49.2
+    "units": -11.77,
+    "roi_pct": -9.2,
+    "win_pct": 47.7
   },
   "lean": {
-    "wins": 46,
-    "losses": 52,
+    "wins": 47,
+    "losses": 55,
     "pushes": 0,
-    "units": -10.37,
-    "roi_pct": -10.6,
-    "win_pct": 46.9
+    "units": -12.51,
+    "roi_pct": -12.3,
+    "win_pct": 46.1
   },
   "strong": {
     "wins": 14,
-    "losses": 10,
+    "losses": 12,
     "pushes": 0,
-    "units": 2.74,
-    "roi_pct": 11.4,
-    "win_pct": 58.3
+    "units": 0.74,
+    "roi_pct": 2.8,
+    "win_pct": 53.8
   },
   "favorite": {
     "wins": 9,
-    "losses": 7,
+    "losses": 8,
     "pushes": 0,
-    "units": 1.04,
-    "roi_pct": 6.5,
-    "win_pct": 56.3
-  },
-  "underdog": {
-    "wins": 51,
-    "losses": 55,
-    "pushes": 0,
-    "units": -8.67,
-    "roi_pct": -8.2,
-    "win_pct": 48.1
-  },
-  "all_games": {
-    "wins": 353,
-    "losses": 314,
+    "units": 0.04,
+    "roi_pct": 0.2,
     "win_pct": 52.9
   },
-  "caution": {
-    "wins": 63,
-    "losses": 49,
-    "win_pct": 56.3
+  "underdog": {
+    "wins": 52,
+    "losses": 59,
+    "pushes": 0,
+    "units": -11.81,
+    "roi_pct": -10.6,
+    "win_pct": 46.8
   },
-  "avg_clv": 0.14,
+  "all_games": {
+    "wins": 381,
+    "losses": 336,
+    "win_pct": 53.1
+  },
+  "caution": {
+    "wins": 69,
+    "losses": 55,
+    "win_pct": 55.6
+  },
+  "avg_clv": 0.15,
   "clv_games": 121,
-  "pending": 12,
+  "pending": 6,
   "daily": [
     {
       "date": "2026-11-11",
@@ -336,15 +336,15 @@
     {
       "date": "2026-12-01",
       "plays": 6,
-      "wins": 0,
-      "losses": 0,
+      "wins": 1,
+      "losses": 5,
       "pushes": 0,
-      "units": 0,
+      "units": -4.14,
       "cumulative": {
-        "wins": 50,
-        "losses": 51,
+        "wins": 51,
+        "losses": 56,
         "pushes": 0,
-        "units": -5.68
+        "units": -9.82
       }
     },
     {
@@ -355,10 +355,10 @@
       "pushes": 0,
       "units": 1.43,
       "cumulative": {
-        "wins": 56,
-        "losses": 55,
+        "wins": 57,
+        "losses": 60,
         "pushes": 0,
-        "units": -4.25
+        "units": -8.39
       }
     },
     {
@@ -369,10 +369,10 @@
       "pushes": 0,
       "units": -1.1,
       "cumulative": {
-        "wins": 57,
-        "losses": 57,
+        "wins": 58,
+        "losses": 62,
         "pushes": 0,
-        "units": -5.35
+        "units": -9.49
       }
     },
     {
@@ -383,10 +383,10 @@
       "pushes": 0,
       "units": -2,
       "cumulative": {
-        "wins": 57,
-        "losses": 59,
+        "wins": 58,
+        "losses": 64,
         "pushes": 0,
-        "units": -7.35
+        "units": -11.49
       }
     },
     {
@@ -397,10 +397,10 @@
       "pushes": 0,
       "units": -0.28,
       "cumulative": {
-        "wins": 60,
-        "losses": 62,
+        "wins": 61,
+        "losses": 67,
         "pushes": 0,
-        "units": -7.63
+        "units": -11.77
       }
     },
     {
@@ -411,10 +411,10 @@
       "pushes": 0,
       "units": 0,
       "cumulative": {
-        "wins": 60,
-        "losses": 62,
+        "wins": 61,
+        "losses": 67,
         "pushes": 0,
-        "units": -7.63
+        "units": -11.77
       }
     },
     {
@@ -425,10 +425,10 @@
       "pushes": 0,
       "units": 0,
       "cumulative": {
-        "wins": 60,
-        "losses": 62,
+        "wins": 61,
+        "losses": 67,
         "pushes": 0,
-        "units": -7.63
+        "units": -11.77
       }
     }
   ]
