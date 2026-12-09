@@ -44,11 +44,25 @@ jobs:
           VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
         run: npx tsx src/scripts/updateTeamsFromTorvik.ts
 
+      - name: Refresh today's picks with the new ratings
+        # Ratings can land after the day's lines were captured. Re-run the
+        # model for today's games that haven't started (started games are
+        # never touched — see recomputeModel.ts).
+        env:
+          LEAGUE: ncaaw
+        run: |
+          export DATE="$(TZ=America/New_York date +%Y-%m-%d)"
+          if [ -f "src/data/ncaaw/odds_opening/$DATE.json" ]; then
+            npx tsx src/scripts/recomputeModel.ts
+          else
+            echo "No snapshot for $DATE yet; the opener will use these ratings."
+          fi
+
       - name: Commit updated teams.csv if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add src/data/ncaaw/teams.csv src/data/ncaaw/teamAliases.csv src/data/ncaaw/ratingsMeta.json
+          git add src/data/ncaaw/odds_opening/ src/data/ncaaw/teams.csv src/data/ncaaw/teamAliases.csv src/data/ncaaw/ratingsMeta.json
           if git diff --cached --quiet; then
             echo "No changes."
           else
