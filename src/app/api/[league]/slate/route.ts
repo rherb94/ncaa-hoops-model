@@ -180,7 +180,7 @@ async function buildSlateGames(
     const hca = neutralSite ? 0 : (home?.hca ?? 2);
 
     const eff =
-      home && away ? computeAnyEfficiencyModel(league.id, home, away, hca) : undefined;
+      home && away ? computeAnyEfficiencyModel(league.id, home, away, hca, g.startTimeISO ?? date) : undefined;
 
     if (home && away && !eff) {
       console.warn(`⚠️  SLATE EFFICIENCY FALLBACK: ${g.awayTeam} @ ${g.homeTeam} — missing adjO/adjD/tempo, using power rating spread`);

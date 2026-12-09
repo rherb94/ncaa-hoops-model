@@ -7,6 +7,7 @@
 // - "spread" is Vegas "home spread" convention:
 //    home favored => negative number (e.g. -6.5)
 
+import { marginStretchFor } from "./marginStretch";
 import type { Team } from "@/data/teams";
 import type { LeagueId } from "@/lib/leagues";
 export type Side = "HOME" | "AWAY" | "NONE";
@@ -89,7 +90,9 @@ export function getEfficiencyMathBreakdown(
 export function computeEfficiencyModel(
   home: Team,
   away: Team,
-  hca?: number
+  hca?: number,
+  /** Multiplier on the neutral-court margin (see marginStretch.ts). Default 1. */
+  marginStretch = 1
 ): EfficiencyModelOut | undefined {
   // Require torvik fields
   if (
@@ -125,7 +128,7 @@ export function computeEfficiencyModel(
 
   // Margin math
   const marginPer100 = homePP100 - awayPP100;
-  const scaledMargin = marginPer100 * ep; // points before HCA
+  const scaledMargin = marginPer100 * ep * marginStretch; // points before HCA
   const homeMarginPts = scaledMargin + HCA;
 
   // Convert to "home spread" convention
@@ -246,10 +249,12 @@ export function computeAnyEfficiencyModel(
   leagueId: LeagueId,
   home: Team,
   away: Team,
-  hca?: number
+  hca?: number,
+  /** Game start (ISO) or date (YYYY-MM-DD); sets the early-season NCAAM margin stretch. */
+  when?: string | null
 ): { modelSpread: number; modelTotal?: number } | undefined {
   if (leagueId === "cfb") return computeFootballModel(home, away, hca);
-  return computeEfficiencyModel(home, away, hca);
+  return computeEfficiencyModel(home, away, hca, marginStretchFor(leagueId, when));
 }
 
 // ------------------------------

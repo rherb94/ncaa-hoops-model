@@ -85,7 +85,7 @@ function recomputeGame(
 
   const neutralSite = g.neutralSite ?? false;
   const hca = neutralSite ? 0 : (homeTeam.hca ?? 2);
-  const eff = computeAnyEfficiencyModel(LEAGUE as LeagueId, homeTeam, awayTeam, hca);
+  const eff = computeAnyEfficiencyModel(LEAGUE as LeagueId, homeTeam, awayTeam, hca, (g as any).commence_time);
 
   const rawModelSpread =
     eff?.modelSpread ??

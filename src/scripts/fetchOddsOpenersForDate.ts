@@ -449,7 +449,7 @@ async function main() {
 
     if (homeTeam && awayTeam) {
       const hca = neutralSite ? 0 : (homeTeam.hca ?? 2);
-      const eff = computeAnyEfficiencyModel(LEAGUE as LeagueId, homeTeam, awayTeam, hca);
+      const eff = computeAnyEfficiencyModel(LEAGUE as LeagueId, homeTeam, awayTeam, hca, g.commence_time ?? DATE);
 
       // Warn if efficiency model couldn't run (missing adjO/adjD/tempo in Torvik data)
       if (!eff) {

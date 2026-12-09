@@ -146,7 +146,7 @@ async function main() {
     const hca = neutralSite ? 0 : (home.hca ?? 2);
 
     // Compute model
-    const eff = computeAnyEfficiencyModel(LEAGUE, home, away, hca);
+    const eff = computeAnyEfficiencyModel(LEAGUE, home, away, hca, game.startTimeISO);
     const rawModelSpread =
       eff?.modelSpread ?? computeModelSpread(home.powerRating, away.powerRating, hca);
 
