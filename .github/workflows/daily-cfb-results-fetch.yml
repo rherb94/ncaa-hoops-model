@@ -30,9 +30,21 @@ jobs:
 
       - name: Fetch game results from ESPN (CFB)
         env:
-          DATE: ${{ inputs.date || '' }}
+          INPUT_DATE: ${{ inputs.date || '' }}
           LEAGUE: cfb
-        run: npx tsx src/scripts/fetchGameResults.ts
+        run: |
+          # A run that starts late (or early) used to grade only "yesterday" by
+          # the clock at run time, which skipped days. Grade the last 3 days,
+          # plus any day in the last 14 that has a snapshot but no results.
+          if [ -n "$INPUT_DATE" ]; then
+            DATES="$INPUT_DATE"
+          else
+            DATES=""
+            for n in 1 2 3; do DATES="$DATES $(TZ=America/New_York date -d "-$n day" +%Y-%m-%d)"; done
+            for n in $(seq 4 14); do
+              d=$(TZ=America/New_York date -d "-$n day" +%Y-%m-%d)
+              if [ -f "src/data/$LEAGUE/odds_opening/$d.json" ] && [ ! -f "src/data/$LEAGUE/results/$d.json" ]; then DATES="$DATES $d"; fi
+            done
 
       - name: Update stored season record
         env:

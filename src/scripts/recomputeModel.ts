@@ -79,7 +79,7 @@ function recomputeGame(
   const homeTeam   = homeTeamId ? teamsMap.get(homeTeamId) : undefined;
   const awayTeam   = awayTeamId ? teamsMap.get(awayTeamId) : undefined;
 
-  if (!homeTeam || !awayTeam || !g.opening?.homePoint == null) {
+  if (!homeTeam || !awayTeam || g.opening?.homePoint == null) {
     return { changed: false, oldModel: g.model, newModel: g.model };
   }
 
