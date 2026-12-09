@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-09",
+  "captured_at": "2026-12-09T05:59:51.489Z",
+  "ratings_updated_at": "2026-12-08T22:39:41.877Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "464e353a03f5bf6f9472e4db17e33634",
+      "commence_time": "2026-12-10T00:00:00Z",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "UConn Huskies",
+      "home_espnTeamId": "87",
+      "away_espnTeamId": "41",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "fanduel",
+        "last_update": "2026-12-09T05:58:40Z",
+        "homePoint": 5.5,
+        "awayPoint": -5.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 1,
+        "medianHomePoint": 5.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 5.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 5.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-notre-dame",
+        "awayTeamId": "team-connecticut",
+        "modelSpread": 6.4,
+        "edge": 0.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "f6b2d69f6eb358a0806096220e86f3f1",
+      "commence_time": "2026-12-10T02:00:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Louisville Cardinals",
+      "home_espnTeamId": "96",
+      "away_espnTeamId": "97",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "fanduel",
+        "last_update": "2026-12-09T05:58:40Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 1,
+        "medianHomePoint": -5.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -5.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -5.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-kentucky",
+        "awayTeamId": "team-louisville",
+        "modelSpread": -2.3,
+        "edge": 3.2,
+        "signal": "LEAN"
+      }
+    }
+  ]
+}
