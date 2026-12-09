@@ -45,6 +45,12 @@ jobs:
               d=$(TZ=America/New_York date -d "-$n day" +%Y-%m-%d)
               if [ -f "src/data/$LEAGUE/odds_opening/$d.json" ] && [ ! -f "src/data/$LEAGUE/results/$d.json" ]; then DATES="$DATES $d"; fi
             done
+          fi
+          for d in $DATES; do
+            echo "::group::results $d"
+            DATE="$d" npx tsx src/scripts/fetchGameResults.ts || echo "results for $d failed; continuing"
+            echo "::endgroup::"
+          done
 
       - name: Update stored season record
         env:
