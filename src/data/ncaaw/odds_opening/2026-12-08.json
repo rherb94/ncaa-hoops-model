@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "captured_at": "2026-12-09T01:24:35.984Z",
+  "ratings_updated_at": "2026-12-08T22:39:41.877Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "93d62f985ba5618a338511308be848c6",
+      "commence_time": "2026-12-09T03:00:00Z",
+      "home_team": "USC Trojans",
+      "away_team": "Grambling St Tigers",
+      "home_espnTeamId": "30",
+      "away_espnTeamId": "2755",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-09T01:23:06Z",
+        "homePoint": -63.5,
+        "awayPoint": 63.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 4,
+        "medianHomePoint": -63.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -60.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -64.5,
+          "price": -121
+        }
+      },
+      "model": null
+    }
+  ]
+}
