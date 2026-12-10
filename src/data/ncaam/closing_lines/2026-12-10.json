@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "last_updated": "2026-12-10T11:36:18.898Z",
+  "last_updated": "2026-12-10T16:16:08.470Z",
   "snapshot_times": [
-    "2026-12-10T11:35:36Z"
+    "2026-12-10T16:15:36Z"
   ],
   "games": [
     {
@@ -13,17 +13,17 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "53f18257c0219e8f468a6aff140e1151",
       "home_team": "Fordham Rams",
       "away_team": "Bryant Bulldogs",
       "commence_time": "2026-12-11T00:00:00Z",
-      "homePoint": -12.5,
-      "awayPoint": 12.5,
+      "homePoint": -13.5,
+      "awayPoint": 13.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "cc7d5fcf5c26cb9d3b694fbcca6e113d",
@@ -33,7 +33,7 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "6cfc245aadc665d8bde91bb99f490f98",
@@ -43,7 +43,7 @@
       "homePoint": 2.5,
       "awayPoint": -2.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "d7044aba4d9de311772232d21adc1c6d",
@@ -53,7 +53,7 @@
       "homePoint": -14.5,
       "awayPoint": 14.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "c5131f1a4e61b2edece6b7856fe6b436",
@@ -63,27 +63,27 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "6538a93d10703a79b28ccf86563ba9e0",
       "home_team": "Virginia Tech Hokies",
       "away_team": "Maryland-Eastern Shore Hawks",
       "commence_time": "2026-12-11T00:00:00Z",
-      "homePoint": -36.5,
-      "awayPoint": 36.5,
+      "homePoint": -34.5,
+      "awayPoint": 34.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "c47ba9c9849d50bcec7c95d234f5556f",
       "home_team": "Merrimack Warriors",
       "away_team": "Vermont Catamounts",
       "commence_time": "2026-12-11T00:00:00Z",
-      "homePoint": -4.5,
-      "awayPoint": 4.5,
+      "homePoint": -5.5,
+      "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "074fd7650b4925f14ffd91fff3591d8a",
@@ -93,7 +93,7 @@
       "homePoint": -11.5,
       "awayPoint": 11.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "16b1acc06d3c7493818831bfb6267448",
@@ -103,7 +103,7 @@
       "homePoint": -7.5,
       "awayPoint": 7.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "e17dfd6791c0bf6bbf7790c53de7e8a8",
@@ -113,7 +113,7 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "6eb259ed76d97a5e5d263f4400819556",
@@ -123,7 +123,7 @@
       "homePoint": -11.5,
       "awayPoint": 11.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "fceb8757285326e90ddbfb5aa613efc9",
@@ -133,7 +133,7 @@
       "homePoint": -11.5,
       "awayPoint": 11.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "a528f019105cba71fb6a67d56709ce62",
@@ -143,17 +143,17 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     },
     {
       "oddsEventId": "39926cfa22ec023ed55e8b1f81db6b2b",
       "home_team": "California Golden Bears",
       "away_team": "SE Louisiana Lions",
       "commence_time": "2026-12-11T03:00:00Z",
-      "homePoint": -20.5,
-      "awayPoint": 20.5,
+      "homePoint": -19.5,
+      "awayPoint": 19.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T11:35:36Z"
+      "snapshotTime": "2026-12-10T16:15:36Z"
     }
   ]
 }
