@@ -39,8 +39,8 @@
       "model": {
         "homeTeamId": "team-portland",
         "awayTeamId": "team-lamar",
-        "modelSpread": 0.6,
-        "edge": 2.1,
+        "modelSpread": 0.4,
+        "edge": 1.9,
         "signal": "NONE"
       }
     },
@@ -239,8 +239,8 @@
       "model": {
         "homeTeamId": "team-iowa",
         "awayTeamId": "team-iowa-st",
-        "modelSpread": 0.2,
-        "edge": -1.3,
+        "modelSpread": 0.1,
+        "edge": -1.4,
         "signal": "NONE"
       }
     },
@@ -279,8 +279,8 @@
       "model": {
         "homeTeamId": "team-virginia-tech",
         "awayTeamId": "team-maryland-eastern-shore",
-        "modelSpread": -39.1,
-        "edge": -2.6,
+        "modelSpread": -39.2,
+        "edge": -2.7,
         "signal": "NONE"
       }
     },
@@ -399,8 +399,8 @@
       "model": {
         "homeTeamId": "team-austin-peay",
         "awayTeamId": "team-air-force",
-        "modelSpread": -8.8,
-        "edge": -1.3,
+        "modelSpread": -8.7,
+        "edge": -1.2,
         "signal": "NONE"
       }
     },
@@ -519,8 +519,8 @@
       "model": {
         "homeTeamId": "team-st-thomas",
         "awayTeamId": "team-unc-asheville",
-        "modelSpread": -10.3,
-        "edge": 1.2,
+        "modelSpread": -10.2,
+        "edge": 1.3,
         "signal": "NONE"
       }
     },
@@ -559,8 +559,8 @@
       "model": {
         "homeTeamId": "team-idaho-st",
         "awayTeamId": "team-cal-st-fullerton",
-        "modelSpread": 2.4,
-        "edge": 0.9,
+        "modelSpread": 2.3,
+        "edge": 0.8,
         "signal": "NONE"
       }
     },
@@ -599,8 +599,8 @@
       "model": {
         "homeTeamId": "team-california",
         "awayTeamId": "team-southeastern-louisiana",
-        "modelSpread": -18.5,
-        "edge": 2,
+        "modelSpread": -18.4,
+        "edge": 2.1,
         "signal": "NONE"
       }
     }
