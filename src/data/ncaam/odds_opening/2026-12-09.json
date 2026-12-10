@@ -1079,8 +1079,8 @@
       "model": {
         "homeTeamId": "team-duquesne",
         "awayTeamId": "team-robert-morris",
-        "modelSpread": -9.2,
-        "edge": 0.3,
+        "modelSpread": -9.1,
+        "edge": 0.4,
         "signal": "NONE"
       }
     },
@@ -1199,8 +1199,8 @@
       "model": {
         "homeTeamId": "team-fresno-st",
         "awayTeamId": "team-cal-st-northridge",
-        "modelSpread": -4.4,
-        "edge": -2.9,
+        "modelSpread": -4.3,
+        "edge": -2.8,
         "signal": "NONE"
       }
     },
@@ -1319,8 +1319,8 @@
       "model": {
         "homeTeamId": "team-pepperdine",
         "awayTeamId": "team-prairie-view-aandm",
-        "modelSpread": -12.3,
-        "edge": 6.2,
+        "modelSpread": -12.4,
+        "edge": 6.1,
         "signal": "STRONG"
       }
     },
@@ -1399,8 +1399,8 @@
       "model": {
         "homeTeamId": "team-nevada",
         "awayTeamId": "team-loyola-marymount",
-        "modelSpread": -13,
-        "edge": -0.5,
+        "modelSpread": -13.1,
+        "edge": -0.6,
         "signal": "NONE"
       }
     },
