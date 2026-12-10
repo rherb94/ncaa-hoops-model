@@ -1,6 +1,89 @@
 {
   "date": "2026-12-10",
-  "last_updated": "2026-12-10T11:36:56.962Z",
-  "snapshot_times": [],
-  "games": []
+  "last_updated": "2026-12-10T16:16:06.347Z",
+  "snapshot_times": [
+    "2026-12-10T16:10:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "5bfe5366c726c3d68bb166e4deac81c2",
+      "home_team": "DePaul Blue Demons",
+      "away_team": "Butler Bulldogs",
+      "commence_time": "2026-12-11T00:00:00Z",
+      "homePoint": 7.5,
+      "awayPoint": -7.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    },
+    {
+      "oddsEventId": "e00c26632724eab015279fea806cb98a",
+      "home_team": "St. John's Red Storm",
+      "away_team": "Georgetown Hoyas",
+      "commence_time": "2026-12-11T00:00:00Z",
+      "homePoint": -9.5,
+      "awayPoint": 9.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    },
+    {
+      "oddsEventId": "051a445666b7d600f179232e6e88b8f9",
+      "home_team": "TCU Horned Frogs",
+      "away_team": "UTSA Roadrunners",
+      "commence_time": "2026-12-11T00:30:00Z",
+      "homePoint": -28.5,
+      "awayPoint": 28.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    },
+    {
+      "oddsEventId": "35dc0af03b3ce7e53baa14a39ada7b78",
+      "home_team": "Texas Longhorns",
+      "away_team": "Arkansas St Red Wolves",
+      "commence_time": "2026-12-11T01:00:00Z",
+      "homePoint": -49.5,
+      "awayPoint": 49.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    },
+    {
+      "oddsEventId": "ca3cd0e72c6b6be8869d666d800b23a3",
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Missouri Tigers",
+      "commence_time": "2026-12-11T01:00:00Z",
+      "homePoint": -21.5,
+      "awayPoint": 21.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    },
+    {
+      "oddsEventId": "c7d6a9d077d2801b1ea7acec73348d5d",
+      "home_team": "Gonzaga Bulldogs",
+      "away_team": "Loyola Marymount Lions",
+      "commence_time": "2026-12-11T02:00:00Z",
+      "homePoint": -6.5,
+      "awayPoint": 6.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    },
+    {
+      "oddsEventId": "8aaa1a2c73d6d03e844d7693f6be93a6",
+      "home_team": "Marquette Golden Eagles",
+      "away_team": "Villanova Wildcats",
+      "commence_time": "2026-12-11T02:00:00Z",
+      "homePoint": 5.5,
+      "awayPoint": -5.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    },
+    {
+      "oddsEventId": "0eb5b0dd77e562dc4dea4e011ddf22ac",
+      "home_team": "Washington Huskies",
+      "away_team": "Southern Jaguars",
+      "commence_time": "2026-12-11T03:00:00Z",
+      "homePoint": -39.5,
+      "awayPoint": 39.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-10T16:10:36Z"
+    }
+  ]
 }
