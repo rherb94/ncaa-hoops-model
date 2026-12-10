@@ -1159,8 +1159,8 @@
       "model": {
         "homeTeamId": "team-boston-college",
         "awayTeamId": "team-northeastern",
-        "modelSpread": -12.1,
-        "edge": 3.4,
+        "modelSpread": -12.2,
+        "edge": 3.3,
         "signal": "LEAN"
       }
     },
