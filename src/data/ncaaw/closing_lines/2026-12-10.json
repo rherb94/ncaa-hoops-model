@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "last_updated": "2026-12-10T16:16:06.347Z",
+  "last_updated": "2026-12-10T23:05:39.586Z",
   "snapshot_times": [
-    "2026-12-10T16:10:36Z"
+    "2026-12-10T23:00:36Z"
   ],
   "games": [
     {
@@ -13,7 +13,7 @@
       "homePoint": 7.5,
       "awayPoint": -7.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     },
     {
       "oddsEventId": "e00c26632724eab015279fea806cb98a",
@@ -23,17 +23,17 @@
       "homePoint": -9.5,
       "awayPoint": 9.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     },
     {
       "oddsEventId": "051a445666b7d600f179232e6e88b8f9",
       "home_team": "TCU Horned Frogs",
       "away_team": "UTSA Roadrunners",
       "commence_time": "2026-12-11T00:30:00Z",
-      "homePoint": -28.5,
-      "awayPoint": 28.5,
+      "homePoint": -30.5,
+      "awayPoint": 30.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     },
     {
       "oddsEventId": "35dc0af03b3ce7e53baa14a39ada7b78",
@@ -43,7 +43,7 @@
       "homePoint": -49.5,
       "awayPoint": 49.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     },
     {
       "oddsEventId": "ca3cd0e72c6b6be8869d666d800b23a3",
@@ -53,7 +53,7 @@
       "homePoint": -21.5,
       "awayPoint": 21.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     },
     {
       "oddsEventId": "c7d6a9d077d2801b1ea7acec73348d5d",
@@ -63,7 +63,7 @@
       "homePoint": -6.5,
       "awayPoint": 6.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     },
     {
       "oddsEventId": "8aaa1a2c73d6d03e844d7693f6be93a6",
@@ -73,7 +73,7 @@
       "homePoint": 5.5,
       "awayPoint": -5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     },
     {
       "oddsEventId": "0eb5b0dd77e562dc4dea4e011ddf22ac",
@@ -83,7 +83,7 @@
       "homePoint": -39.5,
       "awayPoint": 39.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-10T16:10:36Z"
+      "snapshotTime": "2026-12-10T23:00:36Z"
     }
   ]
 }
