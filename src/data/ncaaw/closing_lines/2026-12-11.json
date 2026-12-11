@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "last_updated": "2026-12-11T08:15:44.912Z",
+  "snapshot_times": [
+    "2026-12-11T08:10:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "76368920b42d1c3312d5d26e542d93fc",
+      "home_team": "Maryland Terrapins",
+      "away_team": "Michigan Wolverines",
+      "commence_time": "2026-12-12T00:00:00Z",
+      "homePoint": 9.5,
+      "awayPoint": -9.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-11T08:10:36Z"
+    }
+  ]
+}
