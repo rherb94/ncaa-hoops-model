@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "last_updated": "2026-12-11T08:15:44.912Z",
+  "last_updated": "2026-12-11T12:22:31.595Z",
   "snapshot_times": [
-    "2026-12-11T08:10:36Z"
+    "2026-12-11T12:20:36Z"
   ],
   "games": [
     {
@@ -13,7 +13,7 @@
       "homePoint": 9.5,
       "awayPoint": -9.5,
       "book": "fanduel",
-      "snapshotTime": "2026-12-11T08:10:36Z"
+      "snapshotTime": "2026-12-11T12:20:36Z"
     }
   ]
 }
