@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "captured_at": "2026-12-11T07:44:24.794Z",
+  "ratings_updated_at": "2026-12-11T04:48:12.412Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "76368920b42d1c3312d5d26e542d93fc",
+      "commence_time": "2026-12-12T00:00:00Z",
+      "home_team": "Maryland Terrapins",
+      "away_team": "Michigan Wolverines",
+      "home_espnTeamId": "120",
+      "away_espnTeamId": "130",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "fanduel",
+        "last_update": "2026-12-11T07:43:51Z",
+        "homePoint": 9.5,
+        "awayPoint": -9.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 1,
+        "medianHomePoint": 9.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 9.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 9.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-maryland",
+        "awayTeamId": "team-michigan",
+        "modelSpread": 7.6,
+        "edge": -1.9,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
