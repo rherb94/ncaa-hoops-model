@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "last_updated": "2026-12-11T12:22:31.595Z",
+  "last_updated": "2026-12-11T16:16:05.071Z",
   "snapshot_times": [
-    "2026-12-11T12:20:36Z"
+    "2026-12-11T16:15:36Z"
   ],
   "games": [
     {
@@ -10,10 +10,30 @@
       "home_team": "Maryland Terrapins",
       "away_team": "Michigan Wolverines",
       "commence_time": "2026-12-12T00:00:00Z",
-      "homePoint": 9.5,
-      "awayPoint": -9.5,
+      "homePoint": 7.5,
+      "awayPoint": -7.5,
       "book": "fanduel",
-      "snapshotTime": "2026-12-11T12:20:36Z"
+      "snapshotTime": "2026-12-11T16:15:36Z"
+    },
+    {
+      "oddsEventId": "44c4158dc4aa5703540168b555168696",
+      "home_team": "Rice Owls",
+      "away_team": "Houston Cougars",
+      "commence_time": "2026-12-11T17:15:00Z",
+      "homePoint": -3.5,
+      "awayPoint": 3.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-11T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ef877c5c2af017ad92c50654418fd178",
+      "home_team": "UCLA Bruins",
+      "away_team": "CSU Bakersfield Roadrunners",
+      "commence_time": "2026-12-12T03:00:00Z",
+      "homePoint": -53.5,
+      "awayPoint": 53.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-11T16:15:36Z"
     }
   ]
 }
