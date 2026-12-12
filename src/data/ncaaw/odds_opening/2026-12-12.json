@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "captured_at": "2026-12-12T07:47:59.060Z",
+  "ratings_updated_at": "2026-12-12T04:33:03.752Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "e4646a1d279f4e4b7f294384abcf56a1",
+      "commence_time": "2026-12-12T17:00:00Z",
+      "home_team": "Oklahoma Sooners",
+      "away_team": "Oklahoma St Cowgirls",
+      "home_espnTeamId": "201",
+      "away_espnTeamId": "197",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": null,
+      "market": null,
+      "model": {
+        "homeTeamId": "team-oklahoma",
+        "awayTeamId": "team-oklahoma-st",
+        "modelSpread": 0,
+        "edge": null,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "e161a2e9cc61b9950e022082baf57754",
+      "commence_time": "2026-12-12T19:30:00Z",
+      "home_team": "UConn Huskies",
+      "away_team": "Tennessee Volunteers",
+      "home_espnTeamId": "41",
+      "away_espnTeamId": "2633",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": null,
+      "market": null,
+      "model": {
+        "homeTeamId": "team-connecticut",
+        "awayTeamId": "team-tennessee",
+        "modelSpread": -15.2,
+        "edge": null,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
