@@ -479,8 +479,8 @@
       "model": {
         "homeTeamId": "team-tarleton-st",
         "awayTeamId": "team-missouri-st",
-        "modelSpread": -10.9,
-        "edge": -3.4,
+        "modelSpread": -11,
+        "edge": -3.5,
         "signal": "LEAN"
       }
     },
@@ -519,8 +519,8 @@
       "model": {
         "homeTeamId": "team-wagner",
         "awayTeamId": "team-umbc",
-        "modelSpread": 1.9,
-        "edge": 0.4,
+        "modelSpread": 2,
+        "edge": 0.5,
         "signal": "NONE"
       }
     },
@@ -959,8 +959,8 @@
       "model": {
         "homeTeamId": "team-south-dakota",
         "awayTeamId": "team-north-florida",
-        "modelSpread": -4.8,
-        "edge": 3.7,
+        "modelSpread": -4.7,
+        "edge": 3.8,
         "signal": "LEAN"
       }
     },
@@ -1599,8 +1599,8 @@
       "model": {
         "homeTeamId": "team-tulsa",
         "awayTeamId": "team-florida-aandm",
-        "modelSpread": -30.6,
-        "edge": 1.9,
+        "modelSpread": -30.7,
+        "edge": 1.8,
         "signal": "NONE"
       }
     },
@@ -2159,8 +2159,8 @@
       "model": {
         "homeTeamId": "team-byu",
         "awayTeamId": "team-cal-st-fullerton",
-        "modelSpread": -22.4,
-        "edge": -0.9,
+        "modelSpread": -22.3,
+        "edge": -0.8,
         "signal": "NONE"
       }
     },
@@ -2239,8 +2239,8 @@
       "model": {
         "homeTeamId": "team-fresno-st",
         "awayTeamId": "team-san-francisco",
-        "modelSpread": -4,
-        "edge": -1.5,
+        "modelSpread": -3.9,
+        "edge": -1.4,
         "signal": "NONE"
       }
     },
@@ -3639,8 +3639,8 @@
       "model": {
         "homeTeamId": "team-hawaii",
         "awayTeamId": "team-southeastern-louisiana",
-        "modelSpread": -9.1,
-        "edge": 2.4,
+        "modelSpread": -9.2,
+        "edge": 2.3,
         "signal": "NONE"
       }
     }
