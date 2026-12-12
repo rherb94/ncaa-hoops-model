@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "last_updated": "2026-12-12T08:29:29.179Z",
+  "snapshot_times": [
+    "2026-12-12T08:25:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "e4646a1d279f4e4b7f294384abcf56a1",
+      "home_team": "Oklahoma Sooners",
+      "away_team": "Oklahoma St Cowgirls",
+      "commence_time": "2026-12-12T17:00:00Z",
+      "homePoint": null,
+      "awayPoint": null,
+      "book": null,
+      "snapshotTime": "2026-12-12T08:25:36Z"
+    },
+    {
+      "oddsEventId": "e161a2e9cc61b9950e022082baf57754",
+      "home_team": "UConn Huskies",
+      "away_team": "Tennessee Volunteers",
+      "commence_time": "2026-12-12T19:30:00Z",
+      "homePoint": null,
+      "awayPoint": null,
+      "book": null,
+      "snapshotTime": "2026-12-12T08:25:36Z"
+    }
+  ]
+}
