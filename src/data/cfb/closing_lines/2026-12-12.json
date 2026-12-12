@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "last_updated": "2026-12-12T12:34:32.775Z",
+  "last_updated": "2026-12-12T16:16:05.213Z",
   "snapshot_times": [
-    "2026-12-12T12:30:36Z"
+    "2026-12-12T16:15:36Z"
   ],
   "games": [
     {
@@ -10,10 +10,10 @@
       "home_team": "Navy Midshipmen",
       "away_team": "Army Black Knights",
       "commence_time": "2026-12-12T20:00:00Z",
-      "homePoint": -2.5,
-      "awayPoint": 2.5,
+      "homePoint": -3,
+      "awayPoint": 3,
       "book": "draftkings",
-      "snapshotTime": "2026-12-12T12:30:36Z"
+      "snapshotTime": "2026-12-12T16:15:36Z"
     }
   ]
 }
