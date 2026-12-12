@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "last_updated": "2026-12-12T08:29:29.179Z",
+  "last_updated": "2026-12-12T12:31:19.735Z",
   "snapshot_times": [
-    "2026-12-12T08:25:36Z"
+    "2026-12-12T12:30:36Z"
   ],
   "games": [
     {
@@ -10,10 +10,10 @@
       "home_team": "Oklahoma Sooners",
       "away_team": "Oklahoma St Cowgirls",
       "commence_time": "2026-12-12T17:00:00Z",
-      "homePoint": null,
-      "awayPoint": null,
-      "book": null,
-      "snapshotTime": "2026-12-12T08:25:36Z"
+      "homePoint": -2.5,
+      "awayPoint": 2.5,
+      "book": "betrivers",
+      "snapshotTime": "2026-12-12T12:30:36Z"
     },
     {
       "oddsEventId": "e161a2e9cc61b9950e022082baf57754",
@@ -23,7 +23,7 @@
       "homePoint": null,
       "awayPoint": null,
       "book": null,
-      "snapshotTime": "2026-12-12T08:25:36Z"
+      "snapshotTime": "2026-12-12T12:30:36Z"
     }
   ]
 }
