@@ -1,10 +1,10 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-12T07:32:40.980Z",
-  "days_tracked": 16,
+  "updated_at": "2026-12-12T22:08:39.181Z",
+  "days_tracked": 17,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-05",
+  "last_date": "2026-12-12",
   "total_picks": 47,
   "decided": 44,
   "wins": 23,
@@ -284,6 +284,20 @@
       "losses": 0,
       "pushes": 0,
       "units": 0.91,
+      "cumulative": {
+        "wins": 23,
+        "losses": 21,
+        "pushes": 2,
+        "units": 0.01
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "plays": 0,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0,
       "cumulative": {
         "wins": 23,
         "losses": 21,
