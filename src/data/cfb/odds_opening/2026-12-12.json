@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "captured_at": "2026-12-12T07:46:36.762Z",
+  "ratings_updated_at": "2026-12-12T03:31:16.598Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "ea19c798fc1f9c5f8c38a3a60be9448f",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "home_team": "Navy Midshipmen",
+      "away_team": "Army Black Knights",
+      "home_espnTeamId": "2426",
+      "away_espnTeamId": "349",
+      "home_resolve": "MAP",
+      "away_resolve": "ESPN_BY_NAME",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-12T07:45:45Z",
+        "homePoint": -3,
+        "awayPoint": 3,
+        "homePrice": 100,
+        "awayPrice": -120
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -3,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -2.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -3,
+          "price": -120
+        }
+      },
+      "model": {
+        "homeTeamId": "team-navy",
+        "awayTeamId": "team-army",
+        "modelSpread": 0.6,
+        "edge": 3.6,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
