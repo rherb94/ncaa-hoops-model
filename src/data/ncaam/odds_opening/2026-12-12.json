@@ -3399,8 +3399,8 @@
       "model": {
         "homeTeamId": "team-colorado",
         "awayTeamId": "team-central-arkansas",
-        "modelSpread": -11.3,
-        "edge": 0.2,
+        "modelSpread": -11.4,
+        "edge": 0.1,
         "signal": "NONE"
       }
     },
@@ -3479,8 +3479,8 @@
       "model": {
         "homeTeamId": "team-cal-st-northridge",
         "awayTeamId": "team-north-dakota",
-        "modelSpread": -7.8,
-        "edge": 1.7,
+        "modelSpread": -7.7,
+        "edge": 1.8,
         "signal": "NONE"
       }
     },
@@ -3559,8 +3559,8 @@
       "model": {
         "homeTeamId": "team-nevada",
         "awayTeamId": "team-sam-houston-st",
-        "modelSpread": -10,
-        "edge": 3.5,
+        "modelSpread": -9.8,
+        "edge": 3.7,
         "signal": "LEAN"
       }
     },
@@ -3599,8 +3599,8 @@
       "model": {
         "homeTeamId": "team-utah-st",
         "awayTeamId": "team-winthrop",
-        "modelSpread": -33.8,
-        "edge": -2.3,
+        "modelSpread": -33.9,
+        "edge": -2.4,
         "signal": "NONE"
       }
     },
