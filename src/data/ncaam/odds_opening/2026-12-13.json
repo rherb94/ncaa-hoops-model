@@ -319,8 +319,8 @@
       "model": {
         "homeTeamId": "team-robert-morris",
         "awayTeamId": "team-monmouth",
-        "modelSpread": 0.9,
-        "edge": -0.6,
+        "modelSpread": 0.8,
+        "edge": -0.7,
         "signal": "NONE"
       }
     },
@@ -399,8 +399,8 @@
       "model": {
         "homeTeamId": "team-utah",
         "awayTeamId": "team-abilene-christian",
-        "modelSpread": -12.1,
-        "edge": 0.4,
+        "modelSpread": -12.2,
+        "edge": 0.3,
         "signal": "NONE"
       }
     },
@@ -519,8 +519,8 @@
       "model": {
         "homeTeamId": "team-houston",
         "awayTeamId": "team-lsu",
-        "modelSpread": -10.5,
-        "edge": 1,
+        "modelSpread": -10.6,
+        "edge": 0.9,
         "signal": "NONE"
       }
     },
@@ -559,8 +559,8 @@
       "model": {
         "homeTeamId": "team-auburn",
         "awayTeamId": "team-alabama-st",
-        "modelSpread": -29.9,
-        "edge": 6.6,
+        "modelSpread": -29.8,
+        "edge": 6.7,
         "signal": "CAUTION"
       }
     },
@@ -679,8 +679,8 @@
       "model": {
         "homeTeamId": "team-portland",
         "awayTeamId": "team-eastern-washington",
-        "modelSpread": -5.8,
-        "edge": -2.3,
+        "modelSpread": -5.9,
+        "edge": -2.4,
         "signal": "NONE"
       }
     },
@@ -759,8 +759,8 @@
       "model": {
         "homeTeamId": "team-north-texas",
         "awayTeamId": "team-texas-st",
-        "modelSpread": 5.8,
-        "edge": 2.3,
+        "modelSpread": 5.9,
+        "edge": 2.4,
         "signal": "NONE"
       }
     },
@@ -799,8 +799,8 @@
       "model": {
         "homeTeamId": "team-arkansas",
         "awayTeamId": "team-ut-arlington",
-        "modelSpread": -21.9,
-        "edge": 1.6,
+        "modelSpread": -22,
+        "edge": 1.5,
         "signal": "NONE"
       }
     },
@@ -999,8 +999,8 @@
       "model": {
         "homeTeamId": "team-iowa",
         "awayTeamId": "team-western-illinois",
-        "modelSpread": -30.9,
-        "edge": 2.6,
+        "modelSpread": -31,
+        "edge": 2.5,
         "signal": "NONE"
       }
     },
@@ -1079,8 +1079,8 @@
       "model": {
         "homeTeamId": "team-loyola-marymount",
         "awayTeamId": "team-mcneese-st",
-        "modelSpread": 4,
-        "edge": 1.5,
+        "modelSpread": 3.9,
+        "edge": 1.4,
         "signal": "NONE"
       }
     },
@@ -1119,8 +1119,8 @@
       "model": {
         "homeTeamId": "team-washington",
         "awayTeamId": "team-ucla",
-        "modelSpread": 9.8,
-        "edge": 0.3,
+        "modelSpread": 9.9,
+        "edge": 0.4,
         "signal": "NONE"
       }
     }
