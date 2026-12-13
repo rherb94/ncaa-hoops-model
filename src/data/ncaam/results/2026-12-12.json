@@ -1,23 +1,9 @@
 {
   "date": "2026-12-12",
-  "fetched_at": "2026-12-13T07:32:42.387Z",
+  "fetched_at": "2026-12-13T21:22:11.403Z",
   "total_games": 102,
   "completed_games": 102,
   "games": [
-    {
-      "espnEventId": "401917570",
-      "commence_time": "2026-12-13T04:59Z",
-      "home_team": "Murray State Racers",
-      "away_team": "Santa Clara Broncos",
-      "home_espnTeamId": "93",
-      "away_espnTeamId": "2541",
-      "completed": true,
-      "status": "Final",
-      "homeScore": 83,
-      "awayScore": 65,
-      "actualSpread": -18,
-      "winner": "HOME"
-    },
     {
       "espnEventId": "401921888",
       "commence_time": "2026-12-12T19:00Z",
@@ -1430,6 +1416,20 @@
       "homeScore": 81,
       "awayScore": 55,
       "actualSpread": -26,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401917570",
+      "commence_time": "2026-12-13T04:59Z",
+      "home_team": "Murray State Racers",
+      "away_team": "Santa Clara Broncos",
+      "home_espnTeamId": "93",
+      "away_espnTeamId": "2541",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 83,
+      "awayScore": 65,
+      "actualSpread": -18,
       "winner": "HOME"
     }
   ]
