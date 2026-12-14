@@ -1,19 +1,19 @@
 {
   "date": "2026-12-14",
-  "last_updated": "2026-12-14T16:16:11.314Z",
+  "last_updated": "2026-12-14T23:05:37.469Z",
   "snapshot_times": [
-    "2026-12-14T16:15:36Z"
+    "2026-12-14T23:00:36Z"
   ],
   "games": [
     {
       "oddsEventId": "b6ea7490816378ee57be282003a1c9fe",
       "home_team": "Florida Gators",
       "away_team": "Bethune-Cookman Wildcats",
-      "commence_time": "2026-12-14T23:00:00Z",
-      "homePoint": -26.5,
-      "awayPoint": 26.5,
+      "commence_time": "2026-12-14T23:05:00Z",
+      "homePoint": -25.5,
+      "awayPoint": 25.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-14T16:15:36Z"
+      "snapshotTime": "2026-12-14T23:00:36Z"
     },
     {
       "oddsEventId": "b80f509dfa86d4a4e1286964cf2fd6f0",
@@ -23,7 +23,7 @@
       "homePoint": -26.5,
       "awayPoint": 26.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-14T16:15:36Z"
+      "snapshotTime": "2026-12-14T23:00:36Z"
     }
   ]
 }
