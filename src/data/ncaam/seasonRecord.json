@@ -1,41 +1,41 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-15T01:25:07.690Z",
+  "updated_at": "2026-12-15T07:32:40.744Z",
   "days_tracked": 32,
   "first_date": "2026-11-11",
   "last_date": "2026-12-14",
   "total_picks": 162,
-  "decided": 160,
-  "wins": 75,
-  "losses": 85,
+  "decided": 162,
+  "wins": 76,
+  "losses": 86,
   "pushes": 0,
   "win_pct": 47,
-  "units": -17.39,
+  "units": -17.62,
   "roi_pct": -10.9,
   "plays": {
-    "wins": 75,
-    "losses": 85,
+    "wins": 76,
+    "losses": 86,
     "pushes": 0,
-    "units": -17.39,
+    "units": -17.62,
     "roi_pct": -10.9,
     "win_pct": 46.9
   },
   "lean": {
     "wins": 60,
-    "losses": 70,
+    "losses": 71,
     "pushes": 0,
-    "units": -16.08,
-    "roi_pct": -12.4,
-    "win_pct": 46.2
+    "units": -17.08,
+    "roi_pct": -13,
+    "win_pct": 45.8
   },
   "strong": {
-    "wins": 15,
+    "wins": 16,
     "losses": 15,
     "pushes": 0,
-    "units": -1.31,
-    "roi_pct": -4.4,
-    "win_pct": 50
+    "units": -0.54,
+    "roi_pct": -1.7,
+    "win_pct": 51.6
   },
   "favorite": {
     "wins": 12,
@@ -46,26 +46,26 @@
     "win_pct": 50
   },
   "underdog": {
-    "wins": 63,
-    "losses": 73,
+    "wins": 64,
+    "losses": 74,
     "pushes": 0,
-    "units": -16.17,
+    "units": -16.4,
     "roi_pct": -11.9,
-    "win_pct": 46.3
+    "win_pct": 46.4
   },
   "all_games": {
-    "wins": 495,
-    "losses": 448,
-    "win_pct": 52.5
+    "wins": 502,
+    "losses": 452,
+    "win_pct": 52.6
   },
   "caution": {
-    "wins": 79,
+    "wins": 80,
     "losses": 69,
-    "win_pct": 53.4
+    "win_pct": 53.7
   },
   "avg_clv": 0.08,
   "clv_games": 149,
-  "pending": 2,
+  "pending": 0,
   "daily": [
     {
       "date": "2026-11-11",
@@ -504,15 +504,15 @@
     {
       "date": "2026-12-14",
       "plays": 2,
-      "wins": 0,
-      "losses": 0,
+      "wins": 1,
+      "losses": 1,
       "pushes": 0,
-      "units": 0,
+      "units": -0.23,
       "cumulative": {
-        "wins": 75,
-        "losses": 85,
+        "wins": 76,
+        "losses": 86,
         "pushes": 0,
-        "units": -17.39
+        "units": -17.62
       }
     }
   ]
