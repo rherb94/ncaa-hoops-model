@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "last_updated": "2026-12-15T16:16:12.298Z",
+  "last_updated": "2026-12-15T17:10:08.784Z",
   "snapshot_times": [
-    "2026-12-15T16:15:36Z"
+    "2026-12-15T17:05:36Z"
   ],
   "games": [
     {
@@ -13,7 +13,7 @@
       "homePoint": -4,
       "awayPoint": 4,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "snapshotTime": "2026-12-15T17:05:36Z"
     },
     {
       "oddsEventId": "8530fca72fafd8feddc42d15f3300f63",
@@ -23,7 +23,7 @@
       "homePoint": -12.5,
       "awayPoint": 12.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "snapshotTime": "2026-12-15T17:05:36Z"
     }
   ]
 }
