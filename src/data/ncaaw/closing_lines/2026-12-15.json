@@ -1,9 +1,10 @@
 {
   "date": "2026-12-15",
-  "last_updated": "2026-12-15T17:05:36.959Z",
+  "last_updated": "2026-12-15T23:05:37.592Z",
   "snapshot_times": [
     "2026-12-15T16:15:36Z",
-    "2026-12-15T17:00:36Z"
+    "2026-12-15T17:00:36Z",
+    "2026-12-15T23:00:36Z"
   ],
   "games": [
     {
@@ -20,11 +21,11 @@
       "oddsEventId": "946fc1fb9122365e314274168e7ddf39",
       "home_team": "Norfolk St Spartans",
       "away_team": "Ole Miss Rebels",
-      "commence_time": "2026-12-16T00:00:00Z",
+      "commence_time": "2026-12-16T00:05:00Z",
       "homePoint": 36.5,
       "awayPoint": -36.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T17:00:36Z"
+      "snapshotTime": "2026-12-15T23:00:36Z"
     },
     {
       "oddsEventId": "f84d07fd163682845070e230f8400b77",
@@ -34,7 +35,7 @@
       "homePoint": -32.5,
       "awayPoint": 32.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T17:00:36Z"
+      "snapshotTime": "2026-12-15T23:00:36Z"
     },
     {
       "oddsEventId": "846561423e67ce465274a803a8d24fd7",
@@ -44,7 +45,7 @@
       "homePoint": -42.5,
       "awayPoint": 42.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T17:00:36Z"
+      "snapshotTime": "2026-12-15T23:00:36Z"
     },
     {
       "oddsEventId": "c6f9bb427acaacce73e086a78135f8e0",
@@ -74,7 +75,7 @@
       "homePoint": -2.5,
       "awayPoint": 2.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T17:00:36Z"
+      "snapshotTime": "2026-12-15T23:00:36Z"
     },
     {
       "oddsEventId": "ffa90c1dc7c7a9d4b2913b2cc6cbe39a",
@@ -84,7 +85,17 @@
       "homePoint": -55.5,
       "awayPoint": 55.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T17:00:36Z"
+      "snapshotTime": "2026-12-15T23:00:36Z"
+    },
+    {
+      "oddsEventId": "684d0fac6514498f3f66a2d1c448bbdc",
+      "home_team": "UCF Knights",
+      "away_team": "Florida Atlantic Owls",
+      "commence_time": "2026-12-15T23:30:00Z",
+      "homePoint": -11.5,
+      "awayPoint": 11.5,
+      "book": "betrivers",
+      "snapshotTime": "2026-12-15T23:00:36Z"
     }
   ]
 }
