@@ -1,7 +1,22 @@
 {
   "date": "2026-12-12",
-  "fetched_at": "2026-12-14T07:32:36.050Z",
-  "total_games": 0,
-  "completed_games": 0,
-  "games": []
+  "fetched_at": "2026-12-15T01:36:54.618Z",
+  "total_games": 1,
+  "completed_games": 1,
+  "games": [
+    {
+      "espnEventId": "401862844",
+      "commence_time": "2026-12-12T20:00Z",
+      "home_team": "Army Black Knights",
+      "away_team": "Navy Midshipmen",
+      "home_espnTeamId": "349",
+      "away_espnTeamId": "2426",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 27,
+      "awayScore": 24,
+      "actualSpread": -3,
+      "winner": "HOME"
+    }
+  ]
 }
