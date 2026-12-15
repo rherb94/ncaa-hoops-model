@@ -1,8 +1,9 @@
 {
   "date": "2026-12-15",
-  "last_updated": "2026-12-15T16:16:10.462Z",
+  "last_updated": "2026-12-15T17:05:36.959Z",
   "snapshot_times": [
-    "2026-12-15T16:15:36Z"
+    "2026-12-15T16:15:36Z",
+    "2026-12-15T17:00:36Z"
   ],
   "games": [
     {
@@ -23,7 +24,7 @@
       "homePoint": 36.5,
       "awayPoint": -36.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "snapshotTime": "2026-12-15T17:00:36Z"
     },
     {
       "oddsEventId": "f84d07fd163682845070e230f8400b77",
@@ -33,7 +34,7 @@
       "homePoint": -32.5,
       "awayPoint": 32.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "snapshotTime": "2026-12-15T17:00:36Z"
     },
     {
       "oddsEventId": "846561423e67ce465274a803a8d24fd7",
@@ -43,7 +44,7 @@
       "homePoint": -42.5,
       "awayPoint": 42.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "snapshotTime": "2026-12-15T17:00:36Z"
     },
     {
       "oddsEventId": "c6f9bb427acaacce73e086a78135f8e0",
@@ -52,8 +53,8 @@
       "commence_time": "2026-12-15T21:00:00Z",
       "homePoint": -34.5,
       "awayPoint": 34.5,
-      "book": "fanduel",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "book": "draftkings",
+      "snapshotTime": "2026-12-15T17:00:36Z"
     },
     {
       "oddsEventId": "ac6ec9445848b389cb2a7660246e8bb0",
@@ -62,8 +63,8 @@
       "commence_time": "2026-12-15T23:00:00Z",
       "homePoint": -42.5,
       "awayPoint": 42.5,
-      "book": "fanduel",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "book": "draftkings",
+      "snapshotTime": "2026-12-15T17:00:36Z"
     },
     {
       "oddsEventId": "83b53d2ea4769d2325deaa7e752fe9a5",
@@ -73,7 +74,7 @@
       "homePoint": -2.5,
       "awayPoint": 2.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "snapshotTime": "2026-12-15T17:00:36Z"
     },
     {
       "oddsEventId": "ffa90c1dc7c7a9d4b2913b2cc6cbe39a",
@@ -83,7 +84,7 @@
       "homePoint": -55.5,
       "awayPoint": 55.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T16:15:36Z"
+      "snapshotTime": "2026-12-15T17:00:36Z"
     }
   ]
 }
