@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "last_updated": "2026-12-15T13:04:37.450Z",
+  "last_updated": "2026-12-15T16:16:10.462Z",
   "snapshot_times": [
-    "2026-12-15T13:00:36Z"
+    "2026-12-15T16:15:36Z"
   ],
   "games": [
     {
@@ -10,30 +10,30 @@
       "home_team": "LSU Tigers",
       "away_team": "Stonehill Skyhawks",
       "commence_time": "2026-12-15T17:00:00Z",
-      "homePoint": -72.5,
-      "awayPoint": 72.5,
+      "homePoint": -73.5,
+      "awayPoint": 73.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T13:00:36Z"
+      "snapshotTime": "2026-12-15T16:15:36Z"
     },
     {
       "oddsEventId": "946fc1fb9122365e314274168e7ddf39",
       "home_team": "Norfolk St Spartans",
       "away_team": "Ole Miss Rebels",
       "commence_time": "2026-12-16T00:00:00Z",
-      "homePoint": 32.5,
-      "awayPoint": -32.5,
+      "homePoint": 36.5,
+      "awayPoint": -36.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T13:00:36Z"
+      "snapshotTime": "2026-12-15T16:15:36Z"
     },
     {
       "oddsEventId": "f84d07fd163682845070e230f8400b77",
       "home_team": "West Virginia Mountaineers",
       "away_team": "Robert Morris Colonials",
       "commence_time": "2026-12-16T00:00:00Z",
-      "homePoint": -31.5,
-      "awayPoint": 31.5,
+      "homePoint": -32.5,
+      "awayPoint": 32.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T13:00:36Z"
+      "snapshotTime": "2026-12-15T16:15:36Z"
     },
     {
       "oddsEventId": "846561423e67ce465274a803a8d24fd7",
@@ -43,7 +43,47 @@
       "homePoint": -42.5,
       "awayPoint": 42.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T13:00:36Z"
+      "snapshotTime": "2026-12-15T16:15:36Z"
+    },
+    {
+      "oddsEventId": "c6f9bb427acaacce73e086a78135f8e0",
+      "home_team": "BYU Cougars",
+      "away_team": "Weber State Wildcats",
+      "commence_time": "2026-12-15T21:00:00Z",
+      "homePoint": -34.5,
+      "awayPoint": 34.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-15T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ac6ec9445848b389cb2a7660246e8bb0",
+      "home_team": "Colorado Buffaloes",
+      "away_team": "Utah Tech Trailblazers",
+      "commence_time": "2026-12-15T23:00:00Z",
+      "homePoint": -42.5,
+      "awayPoint": 42.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-15T16:15:36Z"
+    },
+    {
+      "oddsEventId": "83b53d2ea4769d2325deaa7e752fe9a5",
+      "home_team": "Xavier Musketeers",
+      "away_team": "Cincinnati Bearcats",
+      "commence_time": "2026-12-15T23:30:00Z",
+      "homePoint": -2.5,
+      "awayPoint": 2.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-15T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ffa90c1dc7c7a9d4b2913b2cc6cbe39a",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Alabama A&M Bulldogs",
+      "commence_time": "2026-12-16T00:00:00Z",
+      "homePoint": -55.5,
+      "awayPoint": 55.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-15T16:15:36Z"
     }
   ]
 }
