@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "last_updated": "2026-12-15T13:03:55.396Z",
+  "last_updated": "2026-12-15T16:16:12.298Z",
   "snapshot_times": [
-    "2026-12-15T13:00:36Z"
+    "2026-12-15T16:15:36Z"
   ],
   "games": [
     {
@@ -10,10 +10,10 @@
       "home_team": "Tulsa Golden Hurricane",
       "away_team": "Kennesaw State Owls",
       "commence_time": "2026-12-15T22:30:00Z",
-      "homePoint": -3.5,
-      "awayPoint": 3.5,
+      "homePoint": -4,
+      "awayPoint": 4,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T13:00:36Z"
+      "snapshotTime": "2026-12-15T16:15:36Z"
     },
     {
       "oddsEventId": "8530fca72fafd8feddc42d15f3300f63",
@@ -23,7 +23,7 @@
       "homePoint": -12.5,
       "awayPoint": 12.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-15T13:00:36Z"
+      "snapshotTime": "2026-12-15T16:15:36Z"
     }
   ]
 }
