@@ -1,11 +1,11 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-15T07:32:40.744Z",
-  "days_tracked": 32,
+  "updated_at": "2026-12-16T02:13:39.775Z",
+  "days_tracked": 33,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-14",
-  "total_picks": 162,
+  "last_date": "2026-12-15",
+  "total_picks": 166,
   "decided": 162,
   "wins": 76,
   "losses": 86,
@@ -64,8 +64,8 @@
     "win_pct": 53.7
   },
   "avg_clv": 0.08,
-  "clv_games": 149,
-  "pending": 0,
+  "clv_games": 153,
+  "pending": 4,
   "daily": [
     {
       "date": "2026-11-11",
@@ -508,6 +508,20 @@
       "losses": 1,
       "pushes": 0,
       "units": -0.23,
+      "cumulative": {
+        "wins": 76,
+        "losses": 86,
+        "pushes": 0,
+        "units": -17.62
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "plays": 4,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0,
       "cumulative": {
         "wins": 76,
         "losses": 86,
