@@ -39,8 +39,8 @@
       "model": {
         "homeTeamId": "team-columbia",
         "awayTeamId": "team-norfolk-st",
-        "modelSpread": -15.2,
-        "edge": -4.7,
+        "modelSpread": -15.1,
+        "edge": -4.6,
         "signal": "LEAN"
       }
     },
@@ -879,8 +879,8 @@
       "model": {
         "homeTeamId": "team-marshall",
         "awayTeamId": "team-old-dominion",
-        "modelSpread": -1.7,
-        "edge": 0.8,
+        "modelSpread": -1.6,
+        "edge": 0.9,
         "signal": "NONE"
       }
     },
