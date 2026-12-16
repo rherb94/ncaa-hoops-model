@@ -1,7 +1,7 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-16T07:32:43.718Z",
+  "updated_at": "2026-12-16T17:13:00.615Z",
   "days_tracked": 19,
   "first_date": "2026-11-11",
   "last_date": "2026-12-16",
@@ -63,8 +63,8 @@
     "losses": 4,
     "win_pct": 42.9
   },
-  "avg_clv": -0.09,
-  "clv_games": 35,
+  "avg_clv": -0.1,
+  "clv_games": 36,
   "pending": 2,
   "daily": [
     {
