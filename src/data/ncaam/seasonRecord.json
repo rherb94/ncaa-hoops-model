@@ -1,7 +1,7 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-16T07:32:38.769Z",
+  "updated_at": "2026-12-16T17:04:37.064Z",
   "days_tracked": 34,
   "first_date": "2026-11-11",
   "last_date": "2026-12-16",
@@ -64,7 +64,7 @@
     "win_pct": 52.3
   },
   "avg_clv": 0.08,
-  "clv_games": 153,
+  "clv_games": 158,
   "pending": 5,
   "daily": [
     {
