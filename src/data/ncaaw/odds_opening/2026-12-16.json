@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "captured_at": "2026-12-16T07:26:06.762Z",
+  "ratings_updated_at": "2026-12-16T05:16:11.005Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "3cb042b582b85a15f44b3dd29a83144b",
+      "commence_time": "2026-12-17T00:00:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "Duke Blue Devils",
+      "home_espnTeamId": "26",
+      "away_espnTeamId": "150",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "fanduel",
+        "last_update": "2026-12-16T07:25:17Z",
+        "homePoint": -3.5,
+        "awayPoint": 3.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 1,
+        "medianHomePoint": -3.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -3.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -3.5,
+          "price": -110
+        }
+      },
+      "model": null
+    }
+  ]
+}
