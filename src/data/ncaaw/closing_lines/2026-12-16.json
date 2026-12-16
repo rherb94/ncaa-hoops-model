@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-16",
+  "last_updated": "2026-12-16T07:48:38.235Z",
+  "snapshot_times": [
+    "2026-12-16T07:45:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "3cb042b582b85a15f44b3dd29a83144b",
+      "home_team": "UCLA Bruins",
+      "away_team": "Duke Blue Devils",
+      "commence_time": "2026-12-17T00:00:00Z",
+      "homePoint": -3.5,
+      "awayPoint": 3.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-16T07:45:36Z"
+    }
+  ]
+}
