@@ -1,33 +1,33 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-16T02:18:16.206Z",
-  "days_tracked": 18,
+  "updated_at": "2026-12-16T07:32:43.718Z",
+  "days_tracked": 19,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-15",
-  "total_picks": 48,
-  "decided": 44,
-  "wins": 23,
+  "last_date": "2026-12-16",
+  "total_picks": 49,
+  "decided": 45,
+  "wins": 24,
   "losses": 21,
   "pushes": 2,
-  "win_pct": 52,
-  "units": 0.01,
-  "roi_pct": 0,
+  "win_pct": 53,
+  "units": 0.94,
+  "roi_pct": 2,
   "plays": {
-    "wins": 23,
+    "wins": 24,
     "losses": 21,
     "pushes": 2,
-    "units": 0.01,
-    "roi_pct": 0,
-    "win_pct": 52.3
+    "units": 0.94,
+    "roi_pct": 2,
+    "win_pct": 53.3
   },
   "lean": {
-    "wins": 13,
+    "wins": 14,
     "losses": 13,
     "pushes": 1,
-    "units": -1.17,
-    "roi_pct": -4.3,
-    "win_pct": 50
+    "units": -0.24,
+    "roi_pct": -0.9,
+    "win_pct": 51.9
   },
   "strong": {
     "wins": 10,
@@ -38,12 +38,12 @@
     "win_pct": 55.6
   },
   "favorite": {
-    "wins": 18,
+    "wins": 19,
     "losses": 17,
     "pushes": 1,
-    "units": -0.56,
-    "roi_pct": -1.6,
-    "win_pct": 51.4
+    "units": 0.37,
+    "roi_pct": 1,
+    "win_pct": 52.8
   },
   "underdog": {
     "wins": 5,
@@ -54,9 +54,9 @@
     "win_pct": 55.6
   },
   "all_games": {
-    "wins": 56,
+    "wins": 58,
     "losses": 56,
-    "win_pct": 50
+    "win_pct": 50.9
   },
   "caution": {
     "wins": 3,
@@ -308,15 +308,29 @@
     {
       "date": "2026-12-15",
       "plays": 1,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0.93,
+      "cumulative": {
+        "wins": 24,
+        "losses": 21,
+        "pushes": 2,
+        "units": 0.94
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "plays": 1,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
       "units": 0,
       "cumulative": {
-        "wins": 23,
+        "wins": 24,
         "losses": 21,
         "pushes": 2,
-        "units": 0.01
+        "units": 0.94
       }
     }
   ]

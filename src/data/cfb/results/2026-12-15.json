@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-16T07:32:40.737Z",
+  "total_games": 2,
+  "completed_games": 2,
+  "games": [
+    {
+      "espnEventId": "401874403",
+      "commence_time": "2026-12-15T22:30Z",
+      "home_team": "Tulsa Golden Hurricane",
+      "away_team": "Kennesaw State Owls",
+      "home_espnTeamId": "202",
+      "away_espnTeamId": "338",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 29,
+      "awayScore": 23,
+      "actualSpread": -6,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874404",
+      "commence_time": "2026-12-16T02:00Z",
+      "home_team": "North Texas Mean Green",
+      "away_team": "Buffalo Bulls",
+      "home_espnTeamId": "249",
+      "away_espnTeamId": "2084",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 44,
+      "awayScore": 35,
+      "actualSpread": -9,
+      "winner": "HOME"
+    }
+  ]
+}
