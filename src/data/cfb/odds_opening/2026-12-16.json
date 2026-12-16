@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "captured_at": "2026-12-16T07:24:56.454Z",
+  "ratings_updated_at": "2026-12-16T04:48:03.050Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "9f52fe1752290861f138520867512ec2",
+      "commence_time": "2026-12-17T00:30:00Z",
+      "home_team": "South Alabama Jaguars",
+      "away_team": "Fresno State Bulldogs",
+      "home_espnTeamId": "6",
+      "away_espnTeamId": "278",
+      "home_resolve": "MAP",
+      "away_resolve": "ESPN_BY_NAME",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-16T07:22:42Z",
+        "homePoint": 4,
+        "awayPoint": -4,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 4,
+        "bestHome": {
+          "book": "lowvig",
+          "homePoint": 4,
+          "price": -113
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 3.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-south-alabama",
+        "awayTeamId": "team-fresno-state",
+        "modelSpread": 9.9,
+        "edge": 5.9,
+        "signal": "LEAN"
+      }
+    }
+  ]
+}
