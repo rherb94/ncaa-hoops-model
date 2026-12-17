@@ -1,8 +1,9 @@
 {
   "date": "2026-12-17",
-  "last_updated": "2026-12-17T16:16:05.041Z",
+  "last_updated": "2026-12-17T20:50:52.912Z",
   "snapshot_times": [
-    "2026-12-17T16:15:36Z"
+    "2026-12-17T16:15:36Z",
+    "2026-12-17T20:45:36Z"
   ],
   "games": [
     {
@@ -33,7 +34,7 @@
       "homePoint": -23.5,
       "awayPoint": 23.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "snapshotTime": "2026-12-17T20:45:36Z"
     },
     {
       "oddsEventId": "884325d59461fef02074617ec9abcb99",
@@ -43,7 +44,7 @@
       "homePoint": 5.5,
       "awayPoint": -5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "snapshotTime": "2026-12-17T20:45:36Z"
     },
     {
       "oddsEventId": "e0ddbc4e210b64208d3d0fd9be1d6fe2",
@@ -53,17 +54,17 @@
       "homePoint": -15.5,
       "awayPoint": 15.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "snapshotTime": "2026-12-17T20:45:36Z"
     },
     {
       "oddsEventId": "e9ac455f7062352afdc6cc51650853b0",
       "home_team": "Oklahoma Sooners",
       "away_team": "Southern Jaguars",
       "commence_time": "2026-12-17T23:00:00Z",
-      "homePoint": -40.5,
-      "awayPoint": 40.5,
+      "homePoint": -42.5,
+      "awayPoint": 42.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "snapshotTime": "2026-12-17T20:45:36Z"
     },
     {
       "oddsEventId": "d8426d9d79bbb7a2af1537c73a63a41c",
@@ -73,17 +74,17 @@
       "homePoint": -1.5,
       "awayPoint": 1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "snapshotTime": "2026-12-17T20:45:36Z"
     },
     {
       "oddsEventId": "03f6e4e299884b4d9d1ba2c2bb7b6eee",
       "home_team": "Louisville Cardinals",
       "away_team": "Northern Kentucky Norse",
       "commence_time": "2026-12-18T00:00:00Z",
-      "homePoint": -54.5,
-      "awayPoint": 54.5,
+      "homePoint": -55.5,
+      "awayPoint": 55.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "snapshotTime": "2026-12-17T20:45:36Z"
     },
     {
       "oddsEventId": "20995621a6a99f1dd3acad51ae8f0dbf",
@@ -92,18 +93,48 @@
       "commence_time": "2026-12-18T03:00:00Z",
       "homePoint": 9.5,
       "awayPoint": -9.5,
-      "book": "fanduel",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "book": "draftkings",
+      "snapshotTime": "2026-12-17T20:45:36Z"
     },
     {
       "oddsEventId": "857a1858d6907671745b04af780bc1ce",
       "home_team": "Washington Huskies",
       "away_team": "Santa Clara Broncos",
       "commence_time": "2026-12-18T03:00:00Z",
-      "homePoint": -20.5,
-      "awayPoint": 20.5,
+      "homePoint": -21.5,
+      "awayPoint": 21.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T16:15:36Z"
+      "snapshotTime": "2026-12-17T20:45:36Z"
+    },
+    {
+      "oddsEventId": "5f616f1134908fef940bd8bc369a19cb",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Jacksonville Dolphins",
+      "commence_time": "2026-12-17T21:00:00Z",
+      "homePoint": -23.5,
+      "awayPoint": 23.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-17T20:45:36Z"
+    },
+    {
+      "oddsEventId": "d7266085e1d1f541c81a941fba497b1b",
+      "home_team": "Auburn Tigers",
+      "away_team": "Jackson St Tigers",
+      "commence_time": "2026-12-17T22:00:00Z",
+      "homePoint": -31.5,
+      "awayPoint": 31.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-17T20:45:36Z"
+    },
+    {
+      "oddsEventId": "519f566b5086878b3fa6d9a9a290274c",
+      "home_team": "Missouri Tigers",
+      "away_team": "Jacksonville St Gamecocks",
+      "commence_time": "2026-12-18T00:30:00Z",
+      "homePoint": -30.5,
+      "awayPoint": 30.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-17T20:45:36Z"
     }
   ]
 }
