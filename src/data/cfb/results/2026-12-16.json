@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-17T07:32:35.388Z",
+  "total_games": 1,
+  "completed_games": 1,
+  "games": [
+    {
+      "espnEventId": "401932016",
+      "commence_time": "2026-12-17T00:30Z",
+      "home_team": "Fresno State Bulldogs",
+      "away_team": "South Alabama Jaguars",
+      "home_espnTeamId": "278",
+      "away_espnTeamId": "6",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 38,
+      "awayScore": 7,
+      "actualSpread": -31,
+      "winner": "HOME"
+    }
+  ]
+}
