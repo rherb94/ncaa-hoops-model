@@ -1,8 +1,9 @@
 {
   "date": "2026-12-17",
-  "last_updated": "2026-12-17T20:50:38.486Z",
+  "last_updated": "2026-12-17T23:05:44.881Z",
   "snapshot_times": [
-    "2026-12-17T20:45:36Z"
+    "2026-12-17T20:45:36Z",
+    "2026-12-17T23:00:36Z"
   ],
   "games": [
     {
@@ -23,17 +24,17 @@
       "homePoint": -20.5,
       "awayPoint": 20.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "6c152f6e11106982e42f4eb900bb70cf",
       "home_team": "Texas A&M Aggies",
       "away_team": "Holy Cross Crusaders",
       "commence_time": "2026-12-18T00:00:00Z",
-      "homePoint": -43.5,
-      "awayPoint": 43.5,
+      "homePoint": -44.5,
+      "awayPoint": 44.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "b073759c046ab523e4ab20bf76781c0d",
@@ -43,7 +44,7 @@
       "homePoint": -2.5,
       "awayPoint": 2.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "6600bacaef64592b07b9b4ab7112e001",
@@ -53,7 +54,7 @@
       "homePoint": -35.5,
       "awayPoint": 35.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "91065d73bb0760d7f2758c95207ba0bc",
@@ -63,7 +64,7 @@
       "homePoint": -5.5,
       "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "1c0eebde831ae38f4f0f4fefc3ad108c",
@@ -73,7 +74,7 @@
       "homePoint": -35.5,
       "awayPoint": 35.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "5dc483657b85ab36080abe90f40b9672",
@@ -83,7 +84,7 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "c52ccafedcf0cd491e822e00775c5f08",
@@ -93,7 +94,7 @@
       "homePoint": -6.5,
       "awayPoint": 6.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "9b72e676273c1fcced1a1edf8cc8996f",
@@ -103,7 +104,7 @@
       "homePoint": -9.5,
       "awayPoint": 9.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "c937745da5a3c509c6d75c6ce89e129f",
@@ -113,7 +114,7 @@
       "homePoint": -24.5,
       "awayPoint": 24.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "fd67c0711e036023974b3aa49c537106",
@@ -123,7 +124,7 @@
       "homePoint": -5.5,
       "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "36a4c02c3755ecee271b6cafce6ec777",
@@ -133,7 +134,7 @@
       "homePoint": -24.5,
       "awayPoint": 24.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     },
     {
       "oddsEventId": "2e39a0488f2eebbb3af4e406e50660a6",
@@ -143,7 +144,7 @@
       "homePoint": -22.5,
       "awayPoint": 22.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-17T20:45:36Z"
+      "snapshotTime": "2026-12-17T23:00:36Z"
     }
   ]
 }
