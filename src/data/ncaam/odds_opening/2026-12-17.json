@@ -279,8 +279,8 @@
       "model": {
         "homeTeamId": "team-duke",
         "awayTeamId": "team-grambling-st",
-        "modelSpread": -34.3,
-        "edge": 1.2,
+        "modelSpread": -34.4,
+        "edge": 1.1,
         "signal": "NONE"
       }
     },
@@ -439,8 +439,8 @@
       "model": {
         "homeTeamId": "team-iowa",
         "awayTeamId": "team-bethune-cookman",
-        "modelSpread": -19.4,
-        "edge": 5.1,
+        "modelSpread": -19.5,
+        "edge": 5,
         "signal": "CAUTION"
       }
     },
