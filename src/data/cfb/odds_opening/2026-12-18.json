@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "captured_at": "2026-12-18T15:51:49.936Z",
+  "ratings_updated_at": "2026-12-18T09:01:44.143Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "bb3628c3e954ea7dfbb3b4469b7a1259",
+      "commence_time": "2026-12-18T16:10:00Z",
+      "home_team": "Florida Atlantic Owls",
+      "away_team": "UConn Huskies",
+      "home_espnTeamId": "2226",
+      "away_espnTeamId": "41",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-18T15:51:43Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -115,
+        "awayPrice": -105
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 1,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "bovada",
+          "homePoint": -1,
+          "price": -117
+        }
+      },
+      "model": {
+        "homeTeamId": "team-florida-atlantic",
+        "awayTeamId": "team-uconn",
+        "modelSpread": -6.9,
+        "edge": -8.4,
+        "signal": "STRONG"
+      }
+    },
+    {
+      "oddsEventId": "8e52a80ab735764d2b74aa0eeeac9978",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "home_team": "Alabama Crimson Tide",
+      "away_team": "Cincinnati Bearcats",
+      "home_espnTeamId": "333",
+      "away_espnTeamId": "2132",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-18T15:51:43Z",
+        "homePoint": -15.5,
+        "awayPoint": 15.5,
+        "homePrice": -108,
+        "awayPrice": -112
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -15,
+        "bestHome": {
+          "book": "lowvig",
+          "homePoint": -15,
+          "price": -106
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -16.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-alabama",
+        "awayTeamId": "team-cincinnati",
+        "modelSpread": -26,
+        "edge": -10.5,
+        "signal": "CAUTION"
+      }
+    },
+    {
+      "oddsEventId": "3a3e2a092374bb4b00bc443f3feb8abc",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "home_team": "BYU Cougars",
+      "away_team": "Indiana Hoosiers",
+      "home_espnTeamId": "252",
+      "away_espnTeamId": "84",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-18T15:51:43Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -118,
+        "awayPrice": -102
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 1,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -7.5,
+          "price": -340
+        }
+      },
+      "model": {
+        "homeTeamId": "team-byu",
+        "awayTeamId": "team-indiana",
+        "modelSpread": -0.6,
+        "edge": -2.1,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
