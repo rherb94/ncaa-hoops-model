@@ -439,8 +439,8 @@
       "model": {
         "homeTeamId": "team-davidson",
         "awayTeamId": "team-drake",
-        "modelSpread": -6.9,
-        "edge": -3.4,
+        "modelSpread": -7,
+        "edge": -3.5,
         "signal": "LEAN"
       }
     },
@@ -919,8 +919,8 @@
       "model": {
         "homeTeamId": "team-southern-illinois",
         "awayTeamId": "team-northern-iowa",
-        "modelSpread": -3.6,
-        "edge": 4.9,
+        "modelSpread": -3.7,
+        "edge": 4.8,
         "signal": "LEAN"
       }
     },
@@ -999,8 +999,8 @@
       "model": {
         "homeTeamId": "team-air-force",
         "awayTeamId": "team-alabama-st",
-        "modelSpread": -2,
-        "edge": 7.5,
+        "modelSpread": -2.1,
+        "edge": 7.4,
         "signal": "STRONG"
       }
     },
@@ -1279,8 +1279,8 @@
       "model": {
         "homeTeamId": "team-pacific",
         "awayTeamId": "team-southern",
-        "modelSpread": -12.9,
-        "edge": 1.6,
+        "modelSpread": -13,
+        "edge": 1.5,
         "signal": "NONE"
       }
     }
