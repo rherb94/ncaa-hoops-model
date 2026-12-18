@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-18",
+  "captured_at": "2026-12-18T15:51:51.020Z",
+  "ratings_updated_at": "2026-12-18T09:00:40.472Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "bed53df810fbb9ad2336227d8b8c5b38",
+      "commence_time": "2026-12-18T16:00:00Z",
+      "home_team": "Maryland Terrapins",
+      "away_team": "UMBC Retrievers",
+      "home_espnTeamId": "120",
+      "away_espnTeamId": "2378",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-18T15:51:06Z",
+        "homePoint": -33.5,
+        "awayPoint": 33.5,
+        "homePrice": -108,
+        "awayPrice": -112
+      },
+      "market": {
+        "books": 3,
+        "medianHomePoint": -33.5,
+        "bestHome": {
+          "book": "betrivers",
+          "homePoint": -27.5,
+          "price": -118
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -33.5,
+          "price": -112
+        }
+      },
+      "model": null
+    },
+    {
+      "oddsEventId": "bc7965b5825819419c02f43af5639d32",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "home_team": "Northwestern Wildcats",
+      "away_team": "GW Revolutionaries",
+      "home_espnTeamId": "77",
+      "away_espnTeamId": "45",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": null,
+      "market": null,
+      "model": {
+        "homeTeamId": "team-northwestern",
+        "awayTeamId": "team-george-washington",
+        "modelSpread": -3.5,
+        "edge": null,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "3a157a75ee5d0817f0ab7d7010fc8098",
+      "commence_time": "2026-12-18T23:00:00Z",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Baylor Bears",
+      "home_espnTeamId": "2633",
+      "away_espnTeamId": "239",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-18T15:51:06Z",
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "homePrice": -115,
+        "awayPrice": -105
+      },
+      "market": {
+        "books": 7,
+        "medianHomePoint": -2,
+        "bestHome": {
+          "book": "betrivers",
+          "homePoint": 0.5,
+          "price": -141
+        },
+        "bestAway": {
+          "book": "circasports",
+          "homePoint": -2.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-tennessee",
+        "awayTeamId": "team-baylor",
+        "modelSpread": -1.4,
+        "edge": 0.1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "f82dbd0dd56e3a77e754762da6d74a32",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Western Illinois Leathernecks",
+      "home_espnTeamId": "356",
+      "away_espnTeamId": "2710",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-18T15:51:06Z",
+        "homePoint": -36.5,
+        "awayPoint": 36.5,
+        "homePrice": -108,
+        "awayPrice": -112
+      },
+      "market": {
+        "books": 3,
+        "medianHomePoint": -36.5,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": -36.5,
+          "price": -108
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -36.5,
+          "price": -112
+        }
+      },
+      "model": null
+    },
+    {
+      "oddsEventId": "572a40f6399406cb5213b6897457ac1b",
+      "commence_time": "2026-12-19T01:30:00Z",
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Belmont Bruins",
+      "home_espnTeamId": "238",
+      "away_espnTeamId": "2057",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-18T15:51:06Z",
+        "homePoint": -32.5,
+        "awayPoint": 32.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 3,
+        "medianHomePoint": -32.5,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": -32.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -32.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-vanderbilt",
+        "awayTeamId": "team-belmont",
+        "modelSpread": -20.6,
+        "edge": 11.9,
+        "signal": "CAUTION"
+      }
+    }
+  ]
+}
