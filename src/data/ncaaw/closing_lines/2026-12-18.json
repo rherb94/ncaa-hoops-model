@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-18",
+  "last_updated": "2026-12-18T16:16:16.471Z",
+  "snapshot_times": [
+    "2026-12-18T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "bc7965b5825819419c02f43af5639d32",
+      "home_team": "Northwestern Wildcats",
+      "away_team": "GW Revolutionaries",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "homePoint": null,
+      "awayPoint": null,
+      "book": null,
+      "snapshotTime": "2026-12-18T16:15:36Z"
+    },
+    {
+      "oddsEventId": "3a157a75ee5d0817f0ab7d7010fc8098",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Baylor Bears",
+      "commence_time": "2026-12-18T23:00:00Z",
+      "homePoint": -1.5,
+      "awayPoint": 1.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-18T16:15:36Z"
+    },
+    {
+      "oddsEventId": "f82dbd0dd56e3a77e754762da6d74a32",
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Western Illinois Leathernecks",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "homePoint": -36.5,
+      "awayPoint": 36.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-18T16:15:36Z"
+    },
+    {
+      "oddsEventId": "572a40f6399406cb5213b6897457ac1b",
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Belmont Bruins",
+      "commence_time": "2026-12-19T01:30:00Z",
+      "homePoint": -32.5,
+      "awayPoint": 32.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-18T16:15:36Z"
+    }
+  ]
+}
