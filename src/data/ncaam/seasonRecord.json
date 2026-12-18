@@ -1,33 +1,33 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-17T12:53:15.592Z",
-  "days_tracked": 34,
+  "updated_at": "2026-12-18T07:32:57.789Z",
+  "days_tracked": 35,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-16",
-  "total_picks": 171,
-  "decided": 171,
+  "last_date": "2026-12-17",
+  "total_picks": 172,
+  "decided": 172,
   "wins": 78,
-  "losses": 93,
+  "losses": 94,
   "pushes": 0,
-  "win_pct": 46,
-  "units": -22.87,
-  "roi_pct": -13.4,
+  "win_pct": 45,
+  "units": -23.87,
+  "roi_pct": -13.9,
   "plays": {
     "wins": 78,
-    "losses": 93,
+    "losses": 94,
     "pushes": 0,
-    "units": -22.87,
-    "roi_pct": -13.4,
-    "win_pct": 45.6
+    "units": -23.87,
+    "roi_pct": -13.9,
+    "win_pct": 45.3
   },
   "lean": {
     "wins": 61,
-    "losses": 78,
+    "losses": 79,
     "pushes": 0,
-    "units": -23.19,
-    "roi_pct": -16.7,
-    "win_pct": 43.9
+    "units": -24.19,
+    "roi_pct": -17.3,
+    "win_pct": 43.6
   },
   "strong": {
     "wins": 17,
@@ -47,24 +47,24 @@
   },
   "underdog": {
     "wins": 65,
-    "losses": 78,
+    "losses": 79,
     "pushes": 0,
-    "units": -19.54,
-    "roi_pct": -13.7,
-    "win_pct": 45.5
+    "units": -20.54,
+    "roi_pct": -14.3,
+    "win_pct": 45.1
   },
   "all_games": {
-    "wins": 541,
-    "losses": 490,
-    "win_pct": 52.5
+    "wins": 550,
+    "losses": 495,
+    "win_pct": 52.6
   },
   "caution": {
-    "wins": 83,
-    "losses": 76,
-    "win_pct": 52.2
+    "wins": 86,
+    "losses": 77,
+    "win_pct": 52.8
   },
-  "avg_clv": 0.08,
-  "clv_games": 158,
+  "avg_clv": 0.09,
+  "clv_games": 159,
   "pending": 0,
   "daily": [
     {
@@ -541,6 +541,20 @@
         "losses": 93,
         "pushes": 0,
         "units": -22.87
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "plays": 1,
+      "wins": 0,
+      "losses": 1,
+      "pushes": 0,
+      "units": -1,
+      "cumulative": {
+        "wins": 78,
+        "losses": 94,
+        "pushes": 0,
+        "units": -23.87
       }
     }
   ]
