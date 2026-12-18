@@ -1,9 +1,9 @@
 {
   "date": "2026-12-18",
-  "last_updated": "2026-12-18T20:51:17.503Z",
+  "last_updated": "2026-12-18T23:05:41.856Z",
   "snapshot_times": [
     "2026-12-18T16:15:36Z",
-    "2026-12-18T20:50:36Z"
+    "2026-12-18T23:05:36Z"
   ],
   "games": [
     {
@@ -21,10 +21,10 @@
       "home_team": "BYU Cougars",
       "away_team": "Indiana Hoosiers",
       "commence_time": "2026-12-19T01:00:00Z",
-      "homePoint": 1.5,
-      "awayPoint": -1.5,
+      "homePoint": -1.5,
+      "awayPoint": 1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-18T20:50:36Z"
+      "snapshotTime": "2026-12-18T23:05:36Z"
     }
   ]
 }
