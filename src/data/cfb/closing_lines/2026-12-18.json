@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-18",
+  "last_updated": "2026-12-18T16:16:15.339Z",
+  "snapshot_times": [
+    "2026-12-18T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "8e52a80ab735764d2b74aa0eeeac9978",
+      "home_team": "Alabama Crimson Tide",
+      "away_team": "Cincinnati Bearcats",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "homePoint": -15.5,
+      "awayPoint": 15.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-18T16:15:36Z"
+    },
+    {
+      "oddsEventId": "3a3e2a092374bb4b00bc443f3feb8abc",
+      "home_team": "BYU Cougars",
+      "away_team": "Indiana Hoosiers",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "homePoint": 1.5,
+      "awayPoint": -1.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-18T16:15:36Z"
+    }
+  ]
+}
