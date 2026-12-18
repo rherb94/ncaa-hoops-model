@@ -1,8 +1,9 @@
 {
   "date": "2026-12-18",
-  "last_updated": "2026-12-18T16:16:15.339Z",
+  "last_updated": "2026-12-18T20:51:17.503Z",
   "snapshot_times": [
-    "2026-12-18T16:15:36Z"
+    "2026-12-18T16:15:36Z",
+    "2026-12-18T20:50:36Z"
   ],
   "games": [
     {
@@ -23,7 +24,7 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-18T16:15:36Z"
+      "snapshotTime": "2026-12-18T20:50:36Z"
     }
   ]
 }
