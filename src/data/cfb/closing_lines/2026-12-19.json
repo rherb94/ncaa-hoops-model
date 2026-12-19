@@ -1,9 +1,10 @@
 {
   "date": "2026-12-19",
-  "last_updated": "2026-12-19T19:58:51.013Z",
+  "last_updated": "2026-12-19T23:05:41.387Z",
   "snapshot_times": [
     "2026-12-19T16:15:36Z",
-    "2026-12-19T19:55:36Z"
+    "2026-12-19T19:55:36Z",
+    "2026-12-19T23:05:36Z"
   ],
   "games": [
     {
@@ -31,10 +32,10 @@
       "home_team": "Miami Hurricanes",
       "away_team": "Texas Tech Red Raiders",
       "commence_time": "2026-12-20T00:30:00Z",
-      "homePoint": -7.5,
-      "awayPoint": 7.5,
+      "homePoint": -8.5,
+      "awayPoint": 8.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:05:36Z"
     }
   ]
 }
