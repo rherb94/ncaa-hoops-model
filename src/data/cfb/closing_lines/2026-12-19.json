@@ -1,8 +1,9 @@
 {
   "date": "2026-12-19",
-  "last_updated": "2026-12-19T16:16:25.081Z",
+  "last_updated": "2026-12-19T19:58:51.013Z",
   "snapshot_times": [
-    "2026-12-19T16:15:36Z"
+    "2026-12-19T16:15:36Z",
+    "2026-12-19T19:55:36Z"
   ],
   "games": [
     {
@@ -20,10 +21,10 @@
       "home_team": "Texas Longhorns",
       "away_team": "Boise State Broncos",
       "commence_time": "2026-12-19T20:30:00Z",
-      "homePoint": -17.5,
-      "awayPoint": 17.5,
+      "homePoint": -18.5,
+      "awayPoint": 18.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T16:15:36Z"
+      "snapshotTime": "2026-12-19T19:55:36Z"
     },
     {
       "oddsEventId": "caa5491e80a29e45e2c769070ec1c5eb",
@@ -33,7 +34,7 @@
       "homePoint": -7.5,
       "awayPoint": 7.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T16:15:36Z"
+      "snapshotTime": "2026-12-19T19:55:36Z"
     }
   ]
 }
