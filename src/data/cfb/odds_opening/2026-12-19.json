@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "captured_at": "2026-12-19T15:52:05.424Z",
+  "ratings_updated_at": "2026-12-19T15:31:27.996Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "d94a023332980f94da087d07618884ff",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Iowa Hawkeyes",
+      "home_espnTeamId": "2633",
+      "away_espnTeamId": "2294",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-19T15:51:40Z",
+        "homePoint": -3.5,
+        "awayPoint": 3.5,
+        "homePrice": -112,
+        "awayPrice": -108
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -3.5,
+        "bestHome": {
+          "book": "lowvig",
+          "homePoint": 3.5,
+          "price": -320
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -3.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-tennessee",
+        "awayTeamId": "team-iowa",
+        "modelSpread": -6.4,
+        "edge": -2.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "72454370ae4133ce910736bd79a3035c",
+      "commence_time": "2026-12-19T20:30:00Z",
+      "home_team": "Texas Longhorns",
+      "away_team": "Boise State Broncos",
+      "home_espnTeamId": "251",
+      "away_espnTeamId": "68",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-19T15:51:40Z",
+        "homePoint": -17.5,
+        "awayPoint": 17.5,
+        "homePrice": -112,
+        "awayPrice": -108
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -17.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -17.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "lowvig",
+          "homePoint": -24.5,
+          "price": -240
+        }
+      },
+      "model": {
+        "homeTeamId": "team-texas",
+        "awayTeamId": "team-boise-state",
+        "modelSpread": -11.3,
+        "edge": 6.2,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "caa5491e80a29e45e2c769070ec1c5eb",
+      "commence_time": "2026-12-20T00:30:00Z",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Texas Tech Red Raiders",
+      "home_espnTeamId": "2390",
+      "away_espnTeamId": "2641",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-19T15:51:40Z",
+        "homePoint": -7.5,
+        "awayPoint": 7.5,
+        "homePrice": -110,
+        "awayPrice": -110
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -7.5,
+        "bestHome": {
+          "book": "circasports",
+          "homePoint": -7,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "lowvig",
+          "homePoint": -14.5,
+          "price": -225
+        }
+      },
+      "model": {
+        "homeTeamId": "team-miami",
+        "awayTeamId": "team-texas-tech",
+        "modelSpread": -6.6,
+        "edge": 0.9,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
