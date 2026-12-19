@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-19T07:32:44.408Z",
+  "total_games": 3,
+  "completed_games": 3,
+  "games": [
+    {
+      "espnEventId": "401874295",
+      "commence_time": "2026-12-19T01:00Z",
+      "home_team": "BYU Cougars",
+      "away_team": "Indiana Hoosiers",
+      "home_espnTeamId": "252",
+      "away_espnTeamId": "84",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 31,
+      "awayScore": 21,
+      "actualSpread": -10,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874406",
+      "commence_time": "2026-12-18T19:30Z",
+      "home_team": "Alabama Crimson Tide",
+      "away_team": "Cincinnati Bearcats",
+      "home_espnTeamId": "333",
+      "away_espnTeamId": "2132",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 37,
+      "awayScore": 27,
+      "actualSpread": -10,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874405",
+      "commence_time": "2026-12-18T16:00Z",
+      "home_team": "Florida Atlantic Owls",
+      "away_team": "UConn Huskies",
+      "home_espnTeamId": "2226",
+      "away_espnTeamId": "41",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 17,
+      "awayScore": 42,
+      "actualSpread": 25,
+      "winner": "AWAY"
+    }
+  ]
+}
