@@ -1,9 +1,10 @@
 {
   "date": "2026-12-19",
-  "last_updated": "2026-12-19T19:59:04.602Z",
+  "last_updated": "2026-12-19T23:05:48.336Z",
   "snapshot_times": [
     "2026-12-19T16:15:36Z",
-    "2026-12-19T19:55:36Z"
+    "2026-12-19T19:55:36Z",
+    "2026-12-19T23:00:36Z"
   ],
   "games": [
     {
@@ -704,7 +705,7 @@
       "homePoint": -6.5,
       "awayPoint": 6.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "606809700711c93d523da429d3d35126",
@@ -714,7 +715,7 @@
       "homePoint": -6.5,
       "awayPoint": 6.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "59c91a721ead513c9949ca3a2eacfa7c",
@@ -724,7 +725,7 @@
       "homePoint": -5.5,
       "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "f2b1785fd856b66d8bff2c9364f218e8",
@@ -734,7 +735,7 @@
       "homePoint": -5.5,
       "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "2f07b7208d77f22614baef264f513077",
@@ -744,7 +745,7 @@
       "homePoint": 4.5,
       "awayPoint": -4.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "9b9141165bbce18afa92e74ec2892f33",
@@ -754,7 +755,7 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "e6ed928130252638407b7dde781839b5",
@@ -764,7 +765,7 @@
       "homePoint": -5.5,
       "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "a88feb1fb8e4fc39980da10d59015011",
@@ -774,7 +775,7 @@
       "homePoint": 10.5,
       "awayPoint": -10.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "8d2b8a4f6fafa458986e1322c0e36b36",
@@ -784,7 +785,7 @@
       "homePoint": -11.5,
       "awayPoint": 11.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "39fe4c8836cc7668408387bf7569f3e0",
@@ -794,7 +795,7 @@
       "homePoint": 12.5,
       "awayPoint": -12.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "12826bc53ebfa857870fe9a8d3d58c88",
@@ -804,7 +805,7 @@
       "homePoint": -7.5,
       "awayPoint": 7.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "b942d607b9ca489a11174df88b40d56a",
@@ -814,17 +815,17 @@
       "homePoint": 7.5,
       "awayPoint": -7.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "7dc75447d34388632fb0c1557ee919d0",
       "home_team": "San Diego St Aztecs",
       "away_team": "BYU Cougars",
       "commence_time": "2026-12-20T03:00:00Z",
-      "homePoint": 5.5,
-      "awayPoint": -5.5,
+      "homePoint": 6.5,
+      "awayPoint": -6.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     },
     {
       "oddsEventId": "1361e6368dd031f64992a6d73986af66",
@@ -834,7 +835,7 @@
       "homePoint": 7.5,
       "awayPoint": -7.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T19:55:36Z"
+      "snapshotTime": "2026-12-19T23:00:36Z"
     }
   ]
 }
