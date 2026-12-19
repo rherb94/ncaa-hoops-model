@@ -1,8 +1,9 @@
 {
   "date": "2026-12-19",
-  "last_updated": "2026-12-19T16:16:06.408Z",
+  "last_updated": "2026-12-19T19:58:46.657Z",
   "snapshot_times": [
-    "2026-12-19T16:10:36Z"
+    "2026-12-19T16:10:36Z",
+    "2026-12-19T19:55:36Z"
   ],
   "games": [
     {
@@ -33,7 +34,7 @@
       "homePoint": -8.5,
       "awayPoint": 8.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T16:10:36Z"
+      "snapshotTime": "2026-12-19T19:55:36Z"
     },
     {
       "oddsEventId": "8a2b5cf6f13e06ba9eb37ad94b9aaf92",
@@ -43,7 +44,7 @@
       "homePoint": 13.5,
       "awayPoint": -13.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T16:10:36Z"
+      "snapshotTime": "2026-12-19T19:55:36Z"
     },
     {
       "oddsEventId": "3d79da970e15fa2c60e76638f5d5668f",
@@ -53,7 +54,27 @@
       "homePoint": -4.5,
       "awayPoint": 4.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T16:10:36Z"
+      "snapshotTime": "2026-12-19T19:55:36Z"
+    },
+    {
+      "oddsEventId": "726e3f17b012d8e5b9ff26b309a4b733",
+      "home_team": "Arizona Wildcats",
+      "away_team": "BYU Cougars",
+      "commence_time": "2026-12-19T21:00:00Z",
+      "homePoint": 4.5,
+      "awayPoint": -4.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-19T19:55:36Z"
+    },
+    {
+      "oddsEventId": "b937e1f1531a57a18126a27d0193430b",
+      "home_team": "Kansas St Wildcats",
+      "away_team": "Iowa State Cyclones",
+      "commence_time": "2026-12-19T22:00:00Z",
+      "homePoint": -3.5,
+      "awayPoint": 3.5,
+      "book": "fanduel",
+      "snapshotTime": "2026-12-19T19:55:36Z"
     }
   ]
 }
