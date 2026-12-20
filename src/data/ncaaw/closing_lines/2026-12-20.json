@@ -1,8 +1,9 @@
 {
   "date": "2026-12-20",
-  "last_updated": "2026-12-20T16:16:16.498Z",
+  "last_updated": "2026-12-20T20:21:24.718Z",
   "snapshot_times": [
-    "2026-12-20T16:15:36Z"
+    "2026-12-20T16:15:36Z",
+    "2026-12-20T20:20:37Z"
   ],
   "games": [
     {
@@ -130,10 +131,10 @@
       "home_team": "Virginia Cavaliers",
       "away_team": "Kentucky Wildcats",
       "commence_time": "2026-12-20T20:30:00Z",
-      "homePoint": 16.5,
-      "awayPoint": -16.5,
+      "homePoint": 17.5,
+      "awayPoint": -17.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "578dca0903f7abea80351bf50c687965",
@@ -143,7 +144,7 @@
       "homePoint": -3.5,
       "awayPoint": 3.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "16c9b493b36823f6f936f6e7e7cbe16c",
@@ -153,37 +154,37 @@
       "homePoint": -50.5,
       "awayPoint": 50.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "2ef0fc93c43357fcae9107f5a1271f52",
       "home_team": "UCLA Bruins",
       "away_team": "Texas Longhorns",
       "commence_time": "2026-12-20T22:00:00Z",
-      "homePoint": 8.5,
-      "awayPoint": -8.5,
+      "homePoint": 9.5,
+      "awayPoint": -9.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "04add0246a9a050b4175b8eb3218956b",
       "home_team": "Louisville Cardinals",
       "away_team": "Clemson Tigers",
       "commence_time": "2026-12-20T22:30:00Z",
-      "homePoint": -13.5,
-      "awayPoint": 13.5,
+      "homePoint": -14.5,
+      "awayPoint": 14.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "1b78833a5a669a4304be320aff9d096c",
       "home_team": "Missouri Tigers",
       "away_team": "Austin Peay Governors",
       "commence_time": "2026-12-20T23:00:00Z",
-      "homePoint": -11.5,
-      "awayPoint": 11.5,
+      "homePoint": -13.5,
+      "awayPoint": 13.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "5db3a71d49ae565d7a713db2e8280231",
@@ -193,7 +194,7 @@
       "homePoint": 9.5,
       "awayPoint": -9.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "4e8832c8dcea31c8c06e0a32d6b808bd",
@@ -203,7 +204,7 @@
       "homePoint": 14.5,
       "awayPoint": -14.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "e8e5aaca4c1c71fe56db491d4520f4fe",
@@ -213,7 +214,7 @@
       "homePoint": -50.5,
       "awayPoint": 50.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "fe839e37ff75935303f5ad8069d4ff49",
@@ -223,7 +224,7 @@
       "homePoint": 21.5,
       "awayPoint": -21.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     },
     {
       "oddsEventId": "1ae6b51273bc569ef37cca1d58a038cc",
@@ -233,7 +234,7 @@
       "homePoint": -5.5,
       "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-20T16:15:36Z"
+      "snapshotTime": "2026-12-20T20:20:37Z"
     }
   ]
 }
