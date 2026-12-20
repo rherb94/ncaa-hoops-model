@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-20T07:32:41.467Z",
+  "total_games": 3,
+  "completed_games": 3,
+  "games": [
+    {
+      "espnEventId": "401874297",
+      "commence_time": "2026-12-19T20:30Z",
+      "home_team": "Texas Longhorns",
+      "away_team": "Boise State Broncos",
+      "home_espnTeamId": "251",
+      "away_espnTeamId": "68",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 44,
+      "awayScore": 18,
+      "actualSpread": -26,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874296",
+      "commence_time": "2026-12-19T17:00Z",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Iowa Hawkeyes",
+      "home_espnTeamId": "2633",
+      "away_espnTeamId": "2294",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 24,
+      "awayScore": 25,
+      "actualSpread": 1,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401874298",
+      "commence_time": "2026-12-20T00:30Z",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Texas Tech Red Raiders",
+      "home_espnTeamId": "2390",
+      "away_espnTeamId": "2641",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 35,
+      "awayScore": 33,
+      "actualSpread": -2,
+      "winner": "HOME"
+    }
+  ]
+}
