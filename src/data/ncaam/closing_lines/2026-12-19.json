@@ -1,10 +1,11 @@
 {
   "date": "2026-12-19",
-  "last_updated": "2026-12-19T23:05:48.336Z",
+  "last_updated": "2026-12-20T02:26:07.070Z",
   "snapshot_times": [
     "2026-12-19T16:15:36Z",
     "2026-12-19T19:55:36Z",
-    "2026-12-19T23:00:36Z"
+    "2026-12-19T23:00:36Z",
+    "2026-12-20T02:25:36Z"
   ],
   "games": [
     {
@@ -822,10 +823,10 @@
       "home_team": "San Diego St Aztecs",
       "away_team": "BYU Cougars",
       "commence_time": "2026-12-20T03:00:00Z",
-      "homePoint": 6.5,
-      "awayPoint": -6.5,
+      "homePoint": 5.5,
+      "awayPoint": -5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T23:00:36Z"
+      "snapshotTime": "2026-12-20T02:25:36Z"
     },
     {
       "oddsEventId": "1361e6368dd031f64992a6d73986af66",
@@ -835,7 +836,7 @@
       "homePoint": 7.5,
       "awayPoint": -7.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-19T23:00:36Z"
+      "snapshotTime": "2026-12-20T02:25:36Z"
     }
   ]
 }
