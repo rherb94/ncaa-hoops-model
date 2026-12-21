@@ -267,8 +267,8 @@
       "model": {
         "homeTeamId": "team-arizona-st",
         "awayTeamId": "team-utah",
-        "modelSpread": -6.4,
-        "edge": 0.1,
+        "modelSpread": -6.5,
+        "edge": 0,
         "signal": "NONE"
       }
     },
