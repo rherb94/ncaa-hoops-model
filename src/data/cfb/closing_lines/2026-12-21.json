@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "last_updated": "2026-12-21T16:16:15.574Z",
+  "snapshot_times": [
+    "2026-12-21T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "be5b68d6fff3371df67b57000711f8ea",
+      "home_team": "Texas State Bobcats",
+      "away_team": "Western Michigan Broncos",
+      "commence_time": "2026-12-21T19:30:00Z",
+      "homePoint": -13.5,
+      "awayPoint": 13.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-21T16:15:36Z"
+    }
+  ]
+}
