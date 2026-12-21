@@ -439,8 +439,8 @@
       "model": {
         "homeTeamId": "team-michigan",
         "awayTeamId": "team-detroit-mercy",
-        "modelSpread": -32.3,
-        "edge": 3.2,
+        "modelSpread": -32.2,
+        "edge": 3.3,
         "signal": "CAUTION"
       }
     },
@@ -959,8 +959,8 @@
       "model": {
         "homeTeamId": "team-monmouth",
         "awayTeamId": "team-cornell",
-        "modelSpread": 1.7,
-        "edge": 3.2,
+        "modelSpread": 1.8,
+        "edge": 3.3,
         "signal": "LEAN"
       }
     },
@@ -1039,8 +1039,8 @@
       "model": {
         "homeTeamId": "team-florida",
         "awayTeamId": "team-florida-aandm",
-        "modelSpread": -43.8,
-        "edge": 4.7,
+        "modelSpread": -43.7,
+        "edge": 4.8,
         "signal": "CAUTION"
       }
     },
@@ -1399,8 +1399,8 @@
       "model": {
         "homeTeamId": "team-stetson",
         "awayTeamId": "team-tarleton-st",
-        "modelSpread": 1.1,
-        "edge": -0.4,
+        "modelSpread": 1.2,
+        "edge": -0.3,
         "signal": "NONE"
       }
     },
