@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-21",
+  "captured_at": "2026-12-21T15:51:52.845Z",
+  "ratings_updated_at": "2026-12-21T09:01:49.463Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "8bf72d4cb8d7d39f79e05702829dedd9",
+      "commence_time": "2026-12-21T16:00:00Z",
+      "home_team": "Middle Tennessee Blue Raiders",
+      "away_team": "Appalachian State Mountaineers",
+      "home_espnTeamId": "2393",
+      "away_espnTeamId": null,
+      "home_resolve": "MAP",
+      "away_resolve": "MISS",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-21T15:49:05Z",
+        "homePoint": 7,
+        "awayPoint": -7,
+        "homePrice": -105,
+        "awayPrice": -115
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 7,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 7.5,
+          "price": -116
+        },
+        "bestAway": {
+          "book": "williamhill_us",
+          "homePoint": 7,
+          "price": -110
+        }
+      },
+      "model": null
+    },
+    {
+      "oddsEventId": "be5b68d6fff3371df67b57000711f8ea",
+      "commence_time": "2026-12-21T19:30:00Z",
+      "home_team": "Texas State Bobcats",
+      "away_team": "Western Michigan Broncos",
+      "home_espnTeamId": "326",
+      "away_espnTeamId": "2711",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-21T15:49:05Z",
+        "homePoint": -13.5,
+        "awayPoint": 13.5,
+        "homePrice": -115,
+        "awayPrice": -105
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -13.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -13.5,
+          "price": -114
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -14,
+          "price": -112
+        }
+      },
+      "model": {
+        "homeTeamId": "team-texas-state",
+        "awayTeamId": "team-western-michigan",
+        "modelSpread": -4.8,
+        "edge": 8.7,
+        "signal": "STRONG"
+      }
+    }
+  ]
+}
