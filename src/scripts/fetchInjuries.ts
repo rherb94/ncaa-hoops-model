@@ -125,6 +125,20 @@ async function injuredByTeam(games: Game[]): Promise<{ source: string; map: Map<
   const pending = games.filter((g) => !g.started);
   const summaries = await pool(pending, 6, (g) => getJson(`${SITE}/summary?event=${g.eventId}`));
   for (const s of summaries) for (const grp of s?.injuries ?? []) add(grp.team?.id ?? grp.id, grp.injuries);
+
+  if (!map.size) {
+    // Say what ESPN actually sent, so an empty report can be told apart from a parsing miss.
+    const got = summaries.filter(Boolean).length;
+    const first = summaries.find(Boolean);
+    const withKey = summaries.filter((s) => Array.isArray(s?.injuries)).length;
+    const nonEmpty = summaries.filter((s) => (s?.injuries ?? []).some((g: any) => (g.injuries ?? []).length)).length;
+    console.log(
+      `ESPN check: league feed ${league ? `keys [${Object.keys(league).join(",")}]` : "unavailable"}; ` +
+        `summaries ${got}/${pending.length} returned, ${withKey} have an injuries field, ${nonEmpty} list anyone; ` +
+        `first summary keys [${first ? Object.keys(first).join(",") : "-"}]`
+    );
+    if (first?.injuries) console.log(`  first summary injuries: ${JSON.stringify(first.injuries).slice(0, 400)}`);
+  }
   return { source: "espn game summaries", map };
 }
 
