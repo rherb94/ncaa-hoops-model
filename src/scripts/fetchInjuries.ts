@@ -23,6 +23,7 @@ import { basketballSeasonYear } from "@/lib/season";
 import { isOutStatus, isKeyAbsence } from "@/lib/injuryFlag";
 import type { InjuredPlayer, InjuryReport } from "@/lib/injuryFlag";
 import { injuriesFile } from "@/data/injuries";
+import { fetchAvailabilityReports } from "@/data/availabilityReports";
 
 const LEAGUE = (process.env.LEAGUE || "ncaam") as LeagueId;
 const DATE =
@@ -71,7 +72,7 @@ async function pool<T, R>(items: T[], n: number, fn: (t: T) => Promise<R>): Prom
   return out;
 }
 
-type Game = { eventId: string; start: string; started: boolean; teamIds: string[] };
+type Game = { eventId: string; start: string; started: boolean; teamIds: string[]; names: Map<string, string> };
 
 async function todaysGames(): Promise<Game[]> {
   const url = `${SITE}/scoreboard?dates=${DATE.replace(/-/g, "")}&groups=${cfg.espnGroupId ?? "50"}&limit=400`;
@@ -85,8 +86,54 @@ async function todaysGames(): Promise<Game[]> {
       start: e.date,
       started: state ? state !== "pre" : Date.parse(e.date) <= now,
       teamIds: (comp?.competitors ?? []).map((c: any) => String(c.id ?? c.team?.id)),
+      // Every name ESPN uses for each team, normalized → team id (for matching reports).
+      names: new Map(
+        (comp?.competitors ?? []).flatMap((c: any) => {
+          const id = String(c.id ?? c.team?.id);
+          const t = c.team ?? {};
+          return [t.location, t.shortDisplayName, t.displayName, t.name, t.abbreviation, t.nickname]
+            .filter(Boolean)
+            .map((n: string) => [normName(n), id] as [string, string]);
+        })
+      ),
     };
   });
+}
+
+function normName(s: string): string {
+  return s
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/\bst\.?\b/g, "state")
+    .replace(/\buniversity\b|\bof\b|\bthe\b/g, "")
+    .replace(/[^a-z0-9]/g, "");
+}
+
+/** ESPN team id for a report's team name, among teams playing today. */
+function matchTeam(teamName: string, games: Game[]): string | null {
+  const key = normName(teamName);
+  for (const g of games) {
+    const hit = g.names.get(key);
+    if (hit) return hit;
+  }
+  // Loose fallback: a unique team whose name starts with / contains the report's name.
+  const hits = new Set<string>();
+  for (const g of games) for (const [n, id] of g.names) if (n.length > 3 && (n.startsWith(key) || key.startsWith(n))) hits.add(id);
+  return hits.size === 1 ? [...hits][0] : null;
+}
+
+/** athlete id by jersey and by normalized name, from ESPN's team roster. */
+async function rosterIndex(teamId: string): Promise<{ byJersey: Map<string, string>; byName: Map<string, string> }> {
+  const json = await getJson(`${SITE}/teams/${teamId}/roster`);
+  const byJersey = new Map<string, string>();
+  const byName = new Map<string, string>();
+  const athletes: any[] = (json?.athletes ?? []).flatMap((a: any) => (Array.isArray(a?.items) ? a.items : [a]));
+  for (const a of athletes) {
+    if (!a?.id) continue;
+    if (a.jersey != null) byJersey.set(String(a.jersey), String(a.id));
+    for (const n of [a.displayName, a.fullName, `${a.firstName ?? ""} ${a.lastName ?? ""}`]) if (n) byName.set(normName(n), String(a.id));
+  }
+  return { byJersey, byName };
 }
 
 function athleteId(a: any): string | null {
@@ -168,7 +215,35 @@ async function main() {
   const frozen = new Set(games.filter((g) => g.started).flatMap((g) => g.teamIds));
   const open = new Set(games.filter((g) => !g.started).flatMap((g) => g.teamIds));
 
-  const { source, map } = await injuredByTeam(games);
+  const espn = await injuredByTeam(games);
+  const map = espn.map;
+  let source = espn.source;
+
+  // Official conference availability reports win over ESPN for the teams they cover.
+  const reports = await fetchAvailabilityReports(LEAGUE === "ncaaw" ? "wbb" : "mbb", DATE, (m) => console.log(m));
+  let matched = 0;
+  const unmatched: string[] = [];
+  for (const r of reports) {
+    const teamId = matchTeam(r.teamName, games);
+    if (!teamId) {
+      unmatched.push(`${r.teamName} (${r.conference})`);
+      continue;
+    }
+    matched++;
+    const listed = r.players.filter((p) => p.status && !/^available$/i.test(p.status.trim()));
+    const roster = listed.some((p) => isOutStatus(p.status)) ? await rosterIndex(teamId) : null;
+    map.set(
+      teamId,
+      listed.map((p) => ({
+        id: roster ? (p.jersey && roster.byJersey.get(p.jersey)) || roster.byName.get(normName(p.name)) || null : null,
+        name: p.name,
+        status: p.status,
+        detail: `${r.conference} availability report${r.reportType ? ` (${r.reportType})` : ""}`,
+      }))
+    );
+  }
+  if (reports.length) source = `${source} + official availability reports (${matched} teams)`;
+  if (unmatched.length) console.log(`::warning::Availability report teams not matched to today's ESPN games: ${unmatched.join(", ")}`);
   const now = new Date().toISOString();
   const teams: InjuryReport["teams"] = {};
 

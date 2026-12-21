@@ -42,7 +42,11 @@ export type InjuryReport = {
 };
 
 export function isOutStatus(status?: string | null): boolean {
-  return !!status && /^(out|doubtful|suspended|suspension)/i.test(status.trim());
+  if (!status) return false;
+  const st = status.trim();
+  // "Out - (1st Half)" means he plays most of the game: not out.
+  if (/half/i.test(st)) return false;
+  return /^(out|doubtful|suspended|suspension)/i.test(st);
 }
 
 export function isKeyAbsence(p: InjuredPlayer): boolean {
