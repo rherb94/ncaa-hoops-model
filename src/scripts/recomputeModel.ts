@@ -101,7 +101,7 @@ function recomputeGame(
   // A play with a key player out becomes INJURY (shown, not a play).
   const flagged = applyInjuryFlag(
     computeSignal(edge, marketSpread, LEAGUE),
-    injuries, g.home_espnTeamId, g.away_espnTeamId,
+    injuries, g.home_espnTeamId, g.away_espnTeamId, edge,
     { home: g.home_team, away: g.away_team }
   );
   const signal = flagged.signal;

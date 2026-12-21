@@ -165,7 +165,7 @@ async function main() {
     // A play with a key player out becomes INJURY, which is never stored.
     const signal = applyInjuryFlag(
       computeSignal(edge, consensus.spread, LEAGUE),
-      injuryReport, home.espnTeamId, away.espnTeamId
+      injuryReport, home.espnTeamId, away.espnTeamId, edge
     ).signal;
 
     // Only real plays are recorded — CAUTION / INJURY games are never stored as picks.

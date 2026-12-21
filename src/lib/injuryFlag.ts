@@ -67,27 +67,49 @@ function describe(p: InjuredPlayer): string {
 
 /**
  * Applies the injury rule to an already-computed signal. Only plays (LEAN /
- * STRONG) are downgraded; NONE and CAUTION are left alone.
+ * STRONG) are touched, and only absences on the side the model would bet
+ * count:
+ *   • key player out on the PICKED team — the ratings overrate that team and
+ *     the line has likely moved against it, so the "edge" is probably the
+ *     injury → INJURY (not a play).
+ *   • key player out on the OPPONENT — the ratings overrate the opponent and
+ *     the model still likes our side, so the edge holds or grows → the play
+ *     stands; the absence is noted.
+ * Pick side follows the edge: edge < 0 → HOME, edge > 0 → AWAY.
  */
 export function applyInjuryFlag(
   signal: string,
   report: InjuryReport | null | undefined,
-  homeEspnTeamId?: string | null,
-  awayEspnTeamId?: string | null,
+  homeEspnTeamId: string | null | undefined,
+  awayEspnTeamId: string | null | undefined,
+  edge: number | null | undefined,
   teamNames?: { home?: string; away?: string }
 ): { signal: string; note?: string; out: { home: InjuredPlayer[]; away: InjuredPlayer[] } } {
   const out = {
     home: keyAbsences(report, homeEspnTeamId),
     away: keyAbsences(report, awayEspnTeamId),
   };
-  if (signal !== "LEAN" && signal !== "STRONG") return { signal, out };
-  if (!out.home.length && !out.away.length) return { signal, out };
-  const parts: string[] = [];
-  if (out.away.length) parts.push(`${teamNames?.away ?? "Away"}: ${out.away.map(describe).join(", ")}`);
-  if (out.home.length) parts.push(`${teamNames?.home ?? "Home"}: ${out.home.map(describe).join(", ")}`);
-  return {
-    signal: "INJURY",
-    note: `Key player out — ${parts.join("; ")}. The line likely already reflects this, so it isn't a play and isn't tracked.`,
-    out,
-  };
+  if ((signal !== "LEAN" && signal !== "STRONG") || edge == null || edge === 0) return { signal, out };
+  const pickHome = edge < 0;
+  const pickedOut = pickHome ? out.home : out.away;
+  const oppOut = pickHome ? out.away : out.home;
+  const pickedName = (pickHome ? teamNames?.home : teamNames?.away) ?? "Picked team";
+  const oppName = (pickHome ? teamNames?.away : teamNames?.home) ?? "Opponent";
+  if (pickedOut.length) {
+    return {
+      signal: "INJURY",
+      note:
+        `Key player out on the side the model likes — ${pickedName}: ${pickedOut.map(describe).join(", ")}. ` +
+        `The ratings still count him and the line likely already reflects the absence, so this isn't a play and isn't tracked.`,
+      out,
+    };
+  }
+  if (oppOut.length) {
+    return {
+      signal,
+      note: `${oppName} is missing ${oppOut.map(describe).join(", ")} — works in this pick's favor.`,
+      out,
+    };
+  }
+  return { signal, out };
 }

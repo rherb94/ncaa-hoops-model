@@ -502,7 +502,7 @@ async function main() {
       // A play with a key player out becomes INJURY (shown, not a play).
       const flagged = applyInjuryFlag(
         computeSignal(edge, marketSpread, LEAGUE),
-        injuryReport, homeRes.espnTeamId, awayRes.espnTeamId,
+        injuryReport, homeRes.espnTeamId, awayRes.espnTeamId, edge,
         { home: g.home_team, away: g.away_team }
       );
       const signal = flagged.signal;

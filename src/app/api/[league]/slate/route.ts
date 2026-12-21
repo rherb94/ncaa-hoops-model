@@ -202,7 +202,7 @@ async function buildSlateGames(
     // A play with a key player out becomes INJURY (shown, not a play).
     const flagged = applyInjuryFlag(
       computeSignal(edge, marketSpread, league.id),
-      injuryReport, home?.espnTeamId, away?.espnTeamId,
+      injuryReport, home?.espnTeamId, away?.espnTeamId, edge,
       { home: g.homeTeam, away: g.awayTeam }
     );
     const rawSignal = flagged.signal as ModelSignal;
