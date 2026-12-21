@@ -22,6 +22,9 @@ import path from "node:path";
 import { loadTeams } from "@/data/teams";
 import { resolveTeamId } from "@/data/teamAliases";
 import type { LeagueId } from "@/lib/leagues";
+import { applyInjuryFlag } from "@/lib/injuryFlag";
+import type { InjuryReport } from "@/lib/injuryFlag";
+import { loadInjuryReport } from "@/data/injuries";
 import {
   computeAnyEfficiencyModel,
   computeModelSpread,
@@ -72,7 +75,8 @@ type SnapshotFile = {
 
 function recomputeGame(
   g: SnapshotGame,
-  teamsMap: ReturnType<typeof loadTeams>
+  teamsMap: ReturnType<typeof loadTeams>,
+  injuries: InjuryReport | null = null
 ): { changed: boolean; oldModel: unknown; newModel: unknown } {
   const homeTeamId = resolveTeamId({ provider: "theoddsapi", teamName: g.home_team, league: LEAGUE as LeagueId });
   const awayTeamId = resolveTeamId({ provider: "theoddsapi", teamName: g.away_team, league: LEAGUE as LeagueId });
@@ -94,7 +98,13 @@ function recomputeGame(
   const marketSpread = g.opening?.homePoint;
   const edgeRaw      = computeEdge(rawModelSpread, marketSpread);
   const edge         = edgeRaw === undefined ? null : edgeRaw;
-  const signal       = computeSignal(edge, marketSpread, LEAGUE);
+  // A play with a key player out becomes INJURY (shown, not a play).
+  const flagged = applyInjuryFlag(
+    computeSignal(edge, marketSpread, LEAGUE),
+    injuries, g.home_espnTeamId, g.away_espnTeamId,
+    { home: g.home_team, away: g.away_team }
+  );
+  const signal = flagged.signal;
 
   const newModel = {
     homeTeamId: homeTeamId ?? null,
@@ -102,6 +112,7 @@ function recomputeGame(
     modelSpread: rawModelSpread,
     edge,
     signal,
+    ...(flagged.note ? { injuryNote: flagged.note } : {}),
   };
 
   const changed =
@@ -112,6 +123,7 @@ function recomputeGame(
 
 async function processFile(filePath: string, teamsMap: ReturnType<typeof loadTeams>) {
   const snap = loadJson<SnapshotFile>(filePath);
+  const injuries = loadInjuryReport(LEAGUE, snap.date ?? path.basename(filePath, ".json"));
   let changes = 0;
   let skippedStarted = 0;
 
@@ -123,7 +135,7 @@ async function processFile(filePath: string, teamsMap: ReturnType<typeof loadTea
       skippedStarted++;
       continue;
     }
-    const { changed, oldModel, newModel } = recomputeGame(g, teamsMap);
+    const { changed, oldModel, newModel } = recomputeGame(g, teamsMap, injuries);
     if (changed) {
       changes++;
       const old = oldModel as any;

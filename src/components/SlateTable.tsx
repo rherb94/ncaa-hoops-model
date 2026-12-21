@@ -81,6 +81,7 @@ function rowTint(signal?: SlateGame["model"]["signal"], skipped?: boolean) {
   if (signal === "STRONG") return "bg-emerald-500/[0.09]";
   if (signal === "LEAN")   return "bg-amber-400/[0.07]";
   if (signal === "CAUTION") return "bg-zinc-500/[0.06]";
+  if (signal === "INJURY") return "bg-rose-500/[0.05]";
   return "";
 }
 
@@ -90,6 +91,7 @@ function railClass(signal?: SlateGame["model"]["signal"], skipped?: boolean) {
   if (signal === "STRONG") return "border-l-[3px] border-emerald-400";
   if (signal === "LEAN")   return "border-l-[3px] border-amber-400";
   if (signal === "CAUTION") return "border-l-[3px] border-dashed border-zinc-500";
+  if (signal === "INJURY") return "border-l-[3px] border-dashed border-rose-400/60";
   return "border-l-[3px] border-transparent";
 }
 
@@ -103,6 +105,8 @@ function mobileCardClass(signal?: SlateGame["model"]["signal"], skipped?: boolea
     return "rounded-xl border border-amber-400/35 bg-amber-400/[0.09] shadow-[0_0_22px_-4px_rgba(251,191,36,0.32)]";
   if (signal === "CAUTION")
     return "rounded-xl border border-dashed border-zinc-500/50 bg-zinc-500/[0.06]";
+  if (signal === "INJURY")
+    return "rounded-xl border border-dashed border-rose-400/40 bg-rose-500/[0.05]";
   return "rounded-xl border border-white/[0.05] bg-zinc-900/20";
 }
 
@@ -192,7 +196,7 @@ function EdgeCell({ edge, signal }: { edge?: number | null; signal?: SlateGame["
   const color =
     signal === "STRONG" ? "text-emerald-400" :
     signal === "LEAN"   ? "text-amber-400" :
-    signal === "CAUTION" ? "text-zinc-400" :
+    signal === "CAUTION" || signal === "INJURY" ? "text-zinc-400" :
     "text-zinc-500";
   const label = edge > 0 ? `+${fmtNum(edge)}` : fmtNum(edge);
   return <span className={`font-mono text-sm font-semibold ${color}`}>{label}</span>;
@@ -219,6 +223,16 @@ function PickText({
   line?: number | null;
   neutralSite?: boolean;
 }) {
+  if (signal === "INJURY")
+    return (
+      <span
+        className="inline-flex cursor-help items-center gap-2 text-xs"
+        title={cautionNote ?? "Key player out. Not a play and not tracked in results."}
+      >
+        <SignalTag signal="INJURY" />
+        <span className="text-zinc-500">Key player out</span>
+      </span>
+    );
   if (signal === "CAUTION")
     return (
       <span
@@ -260,8 +274,10 @@ function SignalTag({ signal }: { signal: SlateGame["model"]["signal"] }) {
   const cls =
     signal === "STRONG" ? "bg-emerald-400/15 text-emerald-300 ring-emerald-400/30" :
     signal === "LEAN"   ? "bg-amber-400/15 text-amber-300 ring-amber-400/30" :
+    signal === "INJURY" ? "bg-rose-500/10 text-rose-300 ring-rose-400/40" :
                           "bg-zinc-500/10 text-zinc-400 ring-zinc-500/40 ring-dashed";
-  const label = signal === "STRONG" ? "Strong" : signal === "LEAN" ? "Lean" : "Caution";
+  const label =
+    signal === "STRONG" ? "Strong" : signal === "LEAN" ? "Lean" : signal === "INJURY" ? "Injury" : "Caution";
   return (
     <span className={`shrink-0 rounded px-1.5 py-0.5 text-[11px] font-semibold ring-1 ring-inset ${cls}`}>
       {label}
@@ -668,6 +684,7 @@ export default function SlateTable({ games, league }: { games: SlateGame[]; leag
     lean:   upcoming.filter((g) => g.model.signal === "LEAN").length,
     strong: upcoming.filter((g) => g.model.signal === "STRONG").length,
     caution: upcoming.filter((g) => g.model.signal === "CAUTION").length,
+    injury: upcoming.filter((g) => g.model.signal === "INJURY").length,
   }), [upcoming]);
 
   const filtered = useMemo(() => {
@@ -753,6 +770,14 @@ export default function SlateTable({ games, league }: { games: SlateGame[]; leag
               title="Edge of 8+ points or a 20+ point spread. The model is known to be off on big spreads, so these are not plays and are not tracked in results."
             >
               <span className="num font-semibold">{counts.caution}</span> caution
+            </span>
+          )}
+          {counts.injury > 0 && (
+            <span
+              className="cursor-help text-rose-300/80"
+              title="Would-be plays with a key player ruled out. The line already reflects the absence, so these are not plays and are not tracked in results."
+            >
+              <span className="num font-semibold">{counts.injury}</span> injury
             </span>
           )}
           {modelSummary.pct !== null && (

@@ -36,6 +36,14 @@ jobs:
 
       - run: npm ci
 
+      - name: Fetch injury report
+        # Before the snapshot, so plays with a key player out are flagged INJURY.
+        # Best-effort: never fails the job.
+        env:
+          LEAGUE: ncaam
+          DATE: ${{ inputs.date || '' }}
+        run: npx tsx src/scripts/fetchInjuries.ts || true
+
       - name: Fetch opening odds snapshot
         env:
           THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
@@ -48,7 +56,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add src/data/ncaam/odds_opening/
+          git add src/data/ncaam/odds_opening/ src/data/ncaam/injuries/
           if git diff --cached --quiet; then
             echo "No new snapshot to commit."
           else

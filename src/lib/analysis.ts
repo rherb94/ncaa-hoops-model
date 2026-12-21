@@ -412,7 +412,10 @@ export function analyzeDate(
     // Check for intraday pick: if the opener had signal=NONE but an intraday
     // pick was detected later, overlay it onto this game row.
     const openerSignal = sg.model?.signal ?? "NONE";
-    const intraday = !isPlay(openerSignal) ? intradayByEvent.get(sg.oddsEventId) : undefined;
+    // An INJURY game stays INJURY: an intraday pick made before the injury
+    // news must not turn it back into a play.
+    const intraday =
+      !isPlay(openerSignal) && openerSignal !== "INJURY" ? intradayByEvent.get(sg.oddsEventId) : undefined;
 
     // Use intraday pick data if available, otherwise use opener data
     const effectiveSignal = intraday?.signal ?? openerSignal;
@@ -514,6 +517,7 @@ export function analyzeDate(
     strong_picks: strongPicks.length,
     lean_picks: picks.filter((g) => g.signal === "LEAN").length,
     caution_games: games.filter((g) => g.signal === "CAUTION").length,
+    injury_games: games.filter((g) => g.signal === "INJURY").length,
     record: decided.length > 0 ? `${wins}-${decided.length - wins}` : "pending",
     strong_record:
       strongDecided.length > 0
@@ -581,6 +585,7 @@ function pickRole(g: DayAnalysis["games"][number]): "favorite" | "underdog" | nu
  *  - all_games: the model's side of every lined game, play or not. A sanity
  *               check on the model as a whole, not a betting record.
  *  - caution:   how CAUTION games would have done had they been played.
+ *  - injury:    same for INJURY games (a play with a key player out).
  */
 export function summarize(days: DayAnalysis[]) {
   const games = days.flatMap((d) => d.games);
@@ -623,6 +628,7 @@ export function summarize(days: DayAnalysis[]) {
     underdog: line(plays.filter((g) => pickRole(g) === "underdog")),
     all_games: tally(games),
     caution: tally(games.filter((g) => g.signal === "CAUTION")),
+    injury: tally(games.filter((g) => g.signal === "INJURY")),
     avg_clv: clv.length > 0 ? round2(clv.reduce((a, b) => a + b, 0) / clv.length) : null,
     clv_games: clv.length,
     pending: plays.filter((g) => g.pick_result === "PENDING").length,

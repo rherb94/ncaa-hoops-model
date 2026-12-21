@@ -7,6 +7,8 @@
 //   STRONG   strong ≤ |edge| < caution             → a play
 //   CAUTION  |edge| ≥ caution, or a would-be play on a big spread
 //                                                  → shown, NOT a play
+//   INJURY   a would-be play with a key player out (src/lib/injuryFlag.ts)
+//                                                  → shown, NOT a play
 // Thresholds differ by sport (see BASKETBALL_ / FOOTBALL_THRESHOLDS).
 //
 // CAUTION exists because the two situations where the model disagrees most
@@ -19,7 +21,7 @@
 // CAUTION games are never recorded as picks and never count toward the
 // model's performance record.
 
-export type ModelSignal = "NONE" | "LEAN" | "STRONG" | "CAUTION";
+export type ModelSignal = "NONE" | "LEAN" | "STRONG" | "CAUTION" | "INJURY";
 
 export type SignalThresholds = {
   lean: number;

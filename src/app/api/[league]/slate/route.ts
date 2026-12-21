@@ -8,9 +8,12 @@ import { TheOddsApiProvider } from "@/lib/odds/providers/theOddsApi";
 import { loadTeams } from "@/data/teams";
 import { getLeague } from "@/lib/leagues";
 import { getRatingsStatus } from "@/data/ratingsMeta";
+import { loadInjuryReport } from "@/data/injuries";
+import { applyInjuryFlag } from "@/lib/injuryFlag";
 import { buildBetOptions } from "@/lib/betLinks";
 import type { LeagueConfig } from "@/lib/leagues";
 import type { SlateGame, SlateResponse, UpcomingResponse, GameOverrideInfo } from "@/lib/types";
+import type { ModelSignal } from "@/lib/signal";
 import { getGameOverrides } from "@/lib/overrides";
 import { pickBestSpreadForSide } from "@/lib/odds/bestLines";
 import type { OddsGame } from "@/lib/odds/types";
@@ -138,6 +141,7 @@ async function buildSlateGames(
   const getTeam = (teamId: string) => teams.get(teamId);
 
   const openerInfoByEventId = loadOpenerInfoByEventId(date, league.id);
+  const injuryReport = loadInjuryReport(league.id, date);
   const openerMissing = openerInfoByEventId.size === 0;
   const espnNeutralByTeamPair = openerMissing
     ? await fetchEspnNeutralByTeamPair(date, league)
@@ -195,7 +199,13 @@ async function buildSlateGames(
 
     const edgeRaw = computeEdge(modelSpread, marketSpread);
     const edge = edgeRaw; // uncapped — a huge edge is information, not something to hide
-    const rawSignal = computeSignal(edge, marketSpread, league.id);
+    // A play with a key player out becomes INJURY (shown, not a play).
+    const flagged = applyInjuryFlag(
+      computeSignal(edge, marketSpread, league.id),
+      injuryReport, home?.espnTeamId, away?.espnTeamId,
+      { home: g.homeTeam, away: g.awayTeam }
+    );
+    const rawSignal = flagged.signal as ModelSignal;
     const signal = overrides.skip ? "NONE" as const : rawSignal;
 
     const preferredSide: "HOME" | "AWAY" | "NONE" =
@@ -253,7 +263,10 @@ async function buildSlateGames(
         modelSpread,
         edge: edge ?? 0,
         signal,
-        cautionNote: signal === "CAUTION" ? cautionNote(edge, marketSpread, league.id) : undefined,
+        cautionNote:
+          signal === "CAUTION" ? cautionNote(edge, marketSpread, league.id)
+          : signal === "INJURY" ? flagged.note
+          : undefined,
       },
 
       recommended:

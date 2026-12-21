@@ -10,6 +10,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { TheOddsApiProvider } from "@/lib/odds/providers/theOddsApi";
 import { loadTeams } from "@/data/teams";
+import { loadInjuryReport } from "@/data/injuries";
+import { applyInjuryFlag } from "@/lib/injuryFlag";
 import { getLeague } from "@/lib/leagues";
 import type { LeagueId } from "@/lib/leagues";
 import {
@@ -107,6 +109,7 @@ async function main() {
   // Load team ratings
   const teams = loadTeams(league.id);
   const neutralByEvent = loadNeutralSiteByEventId(today, league.id);
+  const injuryReport = loadInjuryReport(league.id, today);
 
   // DB setup (dynamic import to allow graceful exit when POSTGRES_URL is missing)
   const { drizzle } = await import("drizzle-orm/vercel-postgres");
@@ -159,9 +162,13 @@ async function main() {
 
     const edgeRaw = computeEdge(rawModelSpread, consensus.spread);
     const edge = edgeRaw;
-    const signal = computeSignal(edge, consensus.spread, LEAGUE);
+    // A play with a key player out becomes INJURY, which is never stored.
+    const signal = applyInjuryFlag(
+      computeSignal(edge, consensus.spread, LEAGUE),
+      injuryReport, home.espnTeamId, away.espnTeamId
+    ).signal;
 
-    // Only real plays are recorded — CAUTION games are never stored as picks.
+    // Only real plays are recorded — CAUTION / INJURY games are never stored as picks.
     if (!isPlay(signal)) continue;
 
     // Look up game in DB by oddsEventId

@@ -12,6 +12,8 @@ import {
   computeSignal,
 } from "@/lib/model";
 import { LEAGUES } from "@/lib/leagues";
+import { applyInjuryFlag } from "@/lib/injuryFlag";
+import { loadInjuryReport } from "@/data/injuries";
 import type { LeagueId } from "@/lib/leagues";
 
 // ---------------- config ----------------
@@ -38,7 +40,9 @@ const SKIP_IF_EXISTS = process.env.FORCE !== "1";
 
 const SPORT_KEY = LEAGUES[LEAGUE as LeagueId]?.sportKey ?? "basketball_ncaab";
 const REGIONS = "us";
-const MARKETS = "spreads";
+// Totals are stored alongside spreads (from the same book where it has one)
+// so unders and the model's totals can be tested. Costs 2 credits per call.
+const MARKETS = "spreads,totals";
 
 const OUT_DIR = path.join(process.cwd(), "src", "data", LEAGUE, "odds_opening");
 const OUT_FILE = path.join(OUT_DIR, `${DATE}.json`);
@@ -141,6 +145,30 @@ function allBookSpreads(game: OddsGame): BookSpread[] {
     });
   }
   return out;
+}
+
+type BookTotal = { book: string; point: number; overPrice: number | null; underPrice: number | null };
+
+/** The game total from one book, or the first preferred book that has one. */
+function pickBookTotal(game: OddsGame, preferredBooks: string[], sameBook?: string): BookTotal | null {
+  const totals: BookTotal[] = [];
+  for (const b of game.bookmakers ?? []) {
+    const m = b.markets?.find((x) => x.key === "totals");
+    const over = m?.outcomes.find((o) => /^over$/i.test(o.name));
+    const under = m?.outcomes.find((o) => /^under$/i.test(o.name));
+    if (over?.point == null) continue;
+    totals.push({
+      book: b.key,
+      point: Number(over.point),
+      overPrice: over.price != null ? Number(over.price) : null,
+      underPrice: under?.price != null ? Number(under.price) : null,
+    });
+  }
+  for (const key of [sameBook, ...preferredBooks]) {
+    const hit = key ? totals.find((t) => t.book === key) : undefined;
+    if (hit) return hit;
+  }
+  return totals[0] ?? null;
 }
 
 /** The line of record: first preferred book that has a spread, else any book. */
@@ -380,6 +408,8 @@ async function main() {
   const misses: Array<{ side: "HOME" | "AWAY"; name: string; key: string }> =
     [];
 
+  const injuryReport = loadInjuryReport(LEAGUE, DATE);
+
   for (const g of filtered) {
     if (seenEventIds.has(g.id)) {
       console.warn(`⚠️  Duplicate event skipped: ${g.id} (${g.away_team} @ ${g.home_team})`);
@@ -387,6 +417,7 @@ async function main() {
     }
     seenEventIds.add(g.id);
     const spread = pickBookSpread(g, preferredBooks);
+    const total = pickBookTotal(g, preferredBooks, spread?.book);
 
     const homeKey = normOddsTeamName(g.home_team);
     const awayKey = normOddsTeamName(g.away_team);
@@ -419,6 +450,7 @@ async function main() {
       modelSpread: number | null;
       edge: number | null;
       signal: string;
+      injuryNote?: string;
     } | null = null;
 
     // Warn if team IDs couldn't be resolved at all
@@ -467,7 +499,14 @@ async function main() {
       const edgeRaw = computeEdge(modelSpread, marketSpread);
       const edge = edgeRaw === undefined ? null : edgeRaw; // stored uncapped
       // CAUTION (edge 8+ or a 20+ point spread) is recorded but is not a play.
-      const signal = computeSignal(edge, marketSpread, LEAGUE);
+      // A play with a key player out becomes INJURY (shown, not a play).
+      const flagged = applyInjuryFlag(
+        computeSignal(edge, marketSpread, LEAGUE),
+        injuryReport, homeRes.espnTeamId, awayRes.espnTeamId,
+        { home: g.home_team, away: g.away_team }
+      );
+      const signal = flagged.signal;
+      if (flagged.note) console.log(`  🩹 ${g.away_team} @ ${g.home_team}: ${flagged.note}`);
 
       modelData = {
         homeTeamId: homeTeamId ?? null,
@@ -475,6 +514,7 @@ async function main() {
         modelSpread,
         edge,
         signal,
+        ...(flagged.note ? { injuryNote: flagged.note } : {}),
       };
     }
 
@@ -498,6 +538,14 @@ async function main() {
             awayPoint: spread.awayPoint,
             homePrice: spread.homePrice,
             awayPrice: spread.awayPrice,
+            ...(total
+              ? {
+                  total: total.point,
+                  totalOverPrice: total.overPrice,
+                  totalUnderPrice: total.underPrice,
+                  ...(total.book !== spread.book ? { totalBook: total.book } : {}),
+                }
+              : {}),
           }
         : null,
 

@@ -253,6 +253,15 @@ function SignalBadge({ signal, pickSide }: { signal: string; pickSide: string })
         Caution
       </span>
     );
+  if (signal === "INJURY")
+    return (
+      <span
+        className="text-xs font-semibold whitespace-nowrap text-rose-300/80 cursor-help"
+        title="Would-be play with a key player ruled out — not a play, not counted in the record."
+      >
+        Injury
+      </span>
+    );
   if (signal === "NONE") return <span className="text-zinc-600 text-xs">—</span>;
   const color = signal === "STRONG" ? "text-emerald-400" : "text-amber-400";
   return (
