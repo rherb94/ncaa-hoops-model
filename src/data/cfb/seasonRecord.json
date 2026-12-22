@@ -1,25 +1,25 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-21T15:14:32.258Z",
-  "days_tracked": 21,
+  "updated_at": "2026-12-22T07:32:59.281Z",
+  "days_tracked": 22,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-19",
-  "total_picks": 51,
-  "decided": 48,
+  "last_date": "2026-12-21",
+  "total_picks": 52,
+  "decided": 49,
   "wins": 25,
-  "losses": 23,
+  "losses": 24,
   "pushes": 2,
-  "win_pct": 52,
-  "units": -0.15,
-  "roi_pct": -0.3,
+  "win_pct": 51,
+  "units": -1.15,
+  "roi_pct": -2.3,
   "plays": {
     "wins": 25,
-    "losses": 23,
+    "losses": 24,
     "pushes": 2,
-    "units": -0.15,
-    "roi_pct": -0.3,
-    "win_pct": 52.1
+    "units": -1.15,
+    "roi_pct": -2.3,
+    "win_pct": 51
   },
   "lean": {
     "wins": 15,
@@ -31,11 +31,11 @@
   },
   "strong": {
     "wins": 10,
-    "losses": 9,
+    "losses": 10,
     "pushes": 1,
-    "units": 0.18,
-    "roi_pct": 0.9,
-    "win_pct": 52.6
+    "units": -0.82,
+    "roi_pct": -3.9,
+    "win_pct": 50
   },
   "favorite": {
     "wins": 20,
@@ -47,24 +47,29 @@
   },
   "underdog": {
     "wins": 5,
-    "losses": 6,
+    "losses": 7,
     "pushes": 1,
-    "units": -1.43,
-    "roi_pct": -11.9,
-    "win_pct": 45.5
+    "units": -2.43,
+    "roi_pct": -18.7,
+    "win_pct": 41.7
   },
   "all_games": {
     "wins": 61,
-    "losses": 60,
-    "win_pct": 50.4
+    "losses": 61,
+    "win_pct": 50
   },
   "caution": {
     "wins": 3,
     "losses": 5,
     "win_pct": 37.5
   },
-  "avg_clv": -0.14,
-  "clv_games": 37,
+  "injury": {
+    "wins": 0,
+    "losses": 0,
+    "win_pct": null
+  },
+  "avg_clv": -0.13,
+  "clv_games": 38,
   "pending": 1,
   "daily": [
     {
@@ -359,6 +364,20 @@
         "losses": 23,
         "pushes": 2,
         "units": -0.15
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "plays": 1,
+      "wins": 0,
+      "losses": 1,
+      "pushes": 0,
+      "units": -1,
+      "cumulative": {
+        "wins": 25,
+        "losses": 24,
+        "pushes": 2,
+        "units": -1.15
       }
     }
   ]
