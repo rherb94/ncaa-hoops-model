@@ -1,8 +1,9 @@
 {
   "date": "2026-12-22",
-  "last_updated": "2026-12-22T16:16:13.828Z",
+  "last_updated": "2026-12-22T21:42:48.815Z",
   "snapshot_times": [
-    "2026-12-22T16:15:36Z"
+    "2026-12-22T16:15:36Z",
+    "2026-12-22T21:40:36Z"
   ],
   "games": [
     {
@@ -100,10 +101,10 @@
       "home_team": "Creighton Bluejays",
       "away_team": "Butler Bulldogs",
       "commence_time": "2026-12-22T23:00:00Z",
-      "homePoint": 2.5,
-      "awayPoint": -2.5,
+      "homePoint": 3.5,
+      "awayPoint": -3.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-22T16:15:36Z"
+      "snapshotTime": "2026-12-22T21:40:36Z"
     }
   ]
 }
