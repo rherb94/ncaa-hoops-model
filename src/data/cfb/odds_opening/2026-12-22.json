@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-22",
+  "captured_at": "2026-12-22T15:51:54.818Z",
+  "ratings_updated_at": "2026-12-22T09:01:33.835Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "f009fa70a49dbbb086cac6fd37683994",
+      "commence_time": "2026-12-22T18:30:00Z",
+      "home_team": "Miami (OH) RedHawks",
+      "away_team": "Delaware Blue Hens",
+      "home_espnTeamId": "193",
+      "away_espnTeamId": "48",
+      "home_resolve": "ESPN_BY_NAME",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-22T15:50:20Z",
+        "homePoint": 3,
+        "awayPoint": -3,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 57.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 3,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 3.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": 2.5,
+          "price": -121
+        }
+      },
+      "model": {
+        "homeTeamId": "team-miami-oh",
+        "awayTeamId": "team-delaware",
+        "modelSpread": -5.8,
+        "edge": -8.8,
+        "signal": "STRONG"
+      }
+    },
+    {
+      "oddsEventId": "ebb4c46adec63fa370e60207b51e0400",
+      "commence_time": "2026-12-22T22:00:00Z",
+      "home_team": "Georgia Southern Eagles",
+      "away_team": "Toledo Rockets",
+      "home_espnTeamId": "290",
+      "away_espnTeamId": "2649",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-22T15:50:20Z",
+        "homePoint": -10.5,
+        "awayPoint": 10.5,
+        "homePrice": -112,
+        "awayPrice": -108,
+        "total": 51.5,
+        "totalOverPrice": -102,
+        "totalUnderPrice": -118
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -10.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -10.5,
+          "price": -116
+        },
+        "bestAway": {
+          "book": "circasports",
+          "homePoint": -11,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-georgia-southern",
+        "awayTeamId": "team-toledo",
+        "modelSpread": -5,
+        "edge": 5.5,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "d677fdea16b36a6b8db435d9decff508",
+      "commence_time": "2026-12-23T01:30:00Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Arizona State Sun Devils",
+      "home_espnTeamId": "264",
+      "away_espnTeamId": "9",
+      "home_resolve": "MAP",
+      "away_resolve": "ESPN_BY_NAME",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-22T15:50:20Z",
+        "homePoint": -9.5,
+        "awayPoint": 9.5,
+        "homePrice": -112,
+        "awayPrice": -108,
+        "total": 48.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -9.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -9.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -9.5,
+          "price": 100
+        }
+      },
+      "model": {
+        "homeTeamId": "team-washington",
+        "awayTeamId": "team-arizona-state",
+        "modelSpread": -10.4,
+        "edge": -0.9,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
