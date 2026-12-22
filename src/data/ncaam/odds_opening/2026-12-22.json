@@ -300,8 +300,8 @@
       "model": {
         "homeTeamId": "team-ucf",
         "awayTeamId": "team-towson",
-        "modelSpread": -11.5,
-        "edge": -1,
+        "modelSpread": -11.6,
+        "edge": -1.1,
         "signal": "NONE"
       }
     },
