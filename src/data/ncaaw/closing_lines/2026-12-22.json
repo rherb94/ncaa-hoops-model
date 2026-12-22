@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-22",
+  "last_updated": "2026-12-22T16:16:13.828Z",
+  "snapshot_times": [
+    "2026-12-22T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "39847d1ea36944b75d12e3d61a7c43df",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Boston College Eagles",
+      "commence_time": "2026-12-22T17:00:00Z",
+      "homePoint": -21.5,
+      "awayPoint": 21.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ac8b79082d52d2168111f529e434d680",
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Old Dominion Monarchs",
+      "commence_time": "2026-12-22T17:00:00Z",
+      "homePoint": -33.5,
+      "awayPoint": 33.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "63ce4cb16739e37bad2a152e54ce373b",
+      "home_team": "Purdue Boilermakers",
+      "away_team": "Western Michigan Broncos",
+      "commence_time": "2026-12-22T17:00:00Z",
+      "homePoint": -15.5,
+      "awayPoint": 15.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "70884139d1d4a1a79c8a9109f5bed9b8",
+      "home_team": "Florida Gators",
+      "away_team": "Florida A&M Rattlers",
+      "commence_time": "2026-12-22T18:00:00Z",
+      "homePoint": -37.5,
+      "awayPoint": 37.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "68d40e6f452854689090aea1b4af3b2a",
+      "home_team": "Wake Forest Demon Deacons",
+      "away_team": "Furman Paladins",
+      "commence_time": "2026-12-22T18:00:00Z",
+      "homePoint": -9.5,
+      "awayPoint": 9.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ad9e49a825c0eb148a1f98201e5e2027",
+      "home_team": "St. John's Red Storm",
+      "away_team": "New Haven Chargers",
+      "commence_time": "2026-12-22T18:00:00Z",
+      "homePoint": -38.5,
+      "awayPoint": 38.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "f06f1de65d1cb09eb70e50f87ffd8a8c",
+      "home_team": "Texas A&M Aggies",
+      "away_team": "Prairie View Panthers",
+      "commence_time": "2026-12-22T18:00:00Z",
+      "homePoint": -32.5,
+      "awayPoint": 32.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "de0d62993d3537dffd635bfb31b96789",
+      "home_team": "Virginia Cavaliers",
+      "away_team": "Stony Brook Seawolves",
+      "commence_time": "2026-12-22T18:00:00Z",
+      "homePoint": -18.5,
+      "awayPoint": 18.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "9f9fe55828ac9287b8b7c16559af156d",
+      "home_team": "California Golden Bears",
+      "away_team": "Southern Utah Thunderbirds",
+      "commence_time": "2026-12-22T20:00:00Z",
+      "homePoint": -23.5,
+      "awayPoint": 23.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    },
+    {
+      "oddsEventId": "f667da8807c32b2ca012536dece138b5",
+      "home_team": "Creighton Bluejays",
+      "away_team": "Butler Bulldogs",
+      "commence_time": "2026-12-22T23:00:00Z",
+      "homePoint": 2.5,
+      "awayPoint": -2.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-22T16:15:36Z"
+    }
+  ]
+}
