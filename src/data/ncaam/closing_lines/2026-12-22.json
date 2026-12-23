@@ -1,10 +1,11 @@
 {
   "date": "2026-12-22",
-  "last_updated": "2026-12-22T23:05:44.278Z",
+  "last_updated": "2026-12-23T03:41:19.750Z",
   "snapshot_times": [
     "2026-12-22T16:15:36Z",
     "2026-12-22T21:40:36Z",
-    "2026-12-22T23:00:36Z"
+    "2026-12-22T23:00:36Z",
+    "2026-12-23T03:40:36Z"
   ],
   "games": [
     {
@@ -752,10 +753,10 @@
       "home_team": "Hawai'i Rainbow Warriors",
       "away_team": "Alabama St Hornets",
       "commence_time": "2026-12-23T04:59:00Z",
-      "homePoint": -23.5,
-      "awayPoint": 23.5,
+      "homePoint": -22.5,
+      "awayPoint": 22.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-22T23:00:36Z"
+      "snapshotTime": "2026-12-23T03:40:36Z"
     }
   ]
 }
