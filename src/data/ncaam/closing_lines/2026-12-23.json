@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-23",
+  "last_updated": "2026-12-23T16:16:15.925Z",
+  "snapshot_times": [
+    "2026-12-23T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "c5b1174bdca532ceb0d71703e9d99fcb",
+      "home_team": "Wagner Seahawks",
+      "away_team": "NJIT Highlanders",
+      "commence_time": "2026-12-23T18:00:00Z",
+      "homePoint": -4.5,
+      "awayPoint": 4.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "cd2bcb6ae9f9859c55a181aef0ea047d",
+      "home_team": "Robert Morris Colonials",
+      "away_team": "Ohio Bobcats",
+      "commence_time": "2026-12-23T19:00:00Z",
+      "homePoint": 6.5,
+      "awayPoint": -6.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "421553b70393fe0baa93a7183df6d592",
+      "home_team": "UConn Huskies",
+      "away_team": "Georgetown Hoyas",
+      "commence_time": "2026-12-23T20:00:00Z",
+      "homePoint": -13.5,
+      "awayPoint": 13.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "f90ab791968432700ab792d579fad387",
+      "home_team": "New Mexico Lobos",
+      "away_team": "Boise State Broncos",
+      "commence_time": "2026-12-23T20:30:00Z",
+      "homePoint": -3.5,
+      "awayPoint": 3.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "29f48346f66ef6cd9d2bb37e496a54ce",
+      "home_team": "Butler Bulldogs",
+      "away_team": "Marquette Golden Eagles",
+      "commence_time": "2026-12-23T23:00:00Z",
+      "homePoint": 7.5,
+      "awayPoint": -7.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "d04896219d57dc57b3b2e237fcec9223",
+      "home_team": "Oregon St Beavers",
+      "away_team": "Santa Clara Broncos",
+      "commence_time": "2026-12-23T23:00:00Z",
+      "homePoint": -2.5,
+      "awayPoint": 2.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "eb0ecf30584c1b24bc08a8b7cbbfbeb0",
+      "home_team": "Dayton Flyers",
+      "away_team": "SE Louisiana Lions",
+      "commence_time": "2026-12-24T00:00:00Z",
+      "homePoint": -16.5,
+      "awayPoint": 16.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "3eb19fa8502a3b23ef67e3c16973e0d2",
+      "home_team": "Arizona St Sun Devils",
+      "away_team": "Idaho Vandals",
+      "commence_time": "2026-12-24T01:00:00Z",
+      "homePoint": -21.5,
+      "awayPoint": 21.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    },
+    {
+      "oddsEventId": "4d1d26810af86a4006a39dbc32458ed2",
+      "home_team": "Seton Hall Pirates",
+      "away_team": "St. John's Red Storm",
+      "commence_time": "2026-12-24T01:00:00Z",
+      "homePoint": 7.5,
+      "awayPoint": -7.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:15:36Z"
+    }
+  ]
+}
