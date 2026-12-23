@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-23T07:32:49.055Z",
+  "total_games": 3,
+  "completed_games": 3,
+  "games": [
+    {
+      "espnEventId": "401874411",
+      "commence_time": "2026-12-23T01:40Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Arizona State Sun Devils",
+      "home_espnTeamId": "264",
+      "away_espnTeamId": "9",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 41,
+      "awayScore": 23,
+      "actualSpread": -18,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874409",
+      "commence_time": "2026-12-22T18:30Z",
+      "home_team": "Miami (OH) RedHawks",
+      "away_team": "Delaware Blue Hens",
+      "home_espnTeamId": "193",
+      "away_espnTeamId": "48",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 28,
+      "awayScore": 9,
+      "actualSpread": -19,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874410",
+      "commence_time": "2026-12-22T22:00Z",
+      "home_team": "Georgia Southern Eagles",
+      "away_team": "Toledo Rockets",
+      "home_espnTeamId": "290",
+      "away_espnTeamId": "2649",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 21,
+      "awayScore": 13,
+      "actualSpread": -8,
+      "winner": "HOME"
+    }
+  ]
+}
