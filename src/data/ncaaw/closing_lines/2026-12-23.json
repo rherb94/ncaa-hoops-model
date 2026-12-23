@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "last_updated": "2026-12-23T16:16:12.215Z",
+  "snapshot_times": [
+    "2026-12-23T16:10:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "8878ac539566184e9022780271475dd7",
+      "home_team": "Georgetown Hoyas",
+      "away_team": "Providence Friars",
+      "commence_time": "2026-12-23T17:00:00Z",
+      "homePoint": -10.5,
+      "awayPoint": 10.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:10:36Z"
+    },
+    {
+      "oddsEventId": "9e6ba27dd3460f2a3ec91a993feee2b9",
+      "home_team": "High Point Panthers",
+      "away_team": "Norfolk St Spartans",
+      "commence_time": "2026-12-23T17:00:00Z",
+      "homePoint": -16.5,
+      "awayPoint": 16.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:10:36Z"
+    },
+    {
+      "oddsEventId": "4d0cbc622d82120159b569ce6ff2720a",
+      "home_team": "Seton Hall Pirates",
+      "away_team": "Xavier Musketeers",
+      "commence_time": "2026-12-23T17:00:00Z",
+      "homePoint": -9.5,
+      "awayPoint": 9.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:10:36Z"
+    },
+    {
+      "oddsEventId": "1d97cabb569f5d14990db29404fc359c",
+      "home_team": "Loyola (Chi) Ramblers",
+      "away_team": "Colorado St Rams",
+      "commence_time": "2026-12-23T18:00:00Z",
+      "homePoint": 10.5,
+      "awayPoint": -10.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:10:36Z"
+    },
+    {
+      "oddsEventId": "4afa6e790d20801ab999e59e7a609839",
+      "home_team": "SMU Mustangs",
+      "away_team": "Incarnate Word Cardinals",
+      "commence_time": "2026-12-23T18:00:00Z",
+      "homePoint": -15.5,
+      "awayPoint": 15.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:10:36Z"
+    },
+    {
+      "oddsEventId": "baa5a3a9e1f1436a69c641dae1320804",
+      "home_team": "Villanova Wildcats",
+      "away_team": "UConn Huskies",
+      "commence_time": "2026-12-23T18:00:00Z",
+      "homePoint": 23.5,
+      "awayPoint": -23.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-23T16:10:36Z"
+    }
+  ]
+}
