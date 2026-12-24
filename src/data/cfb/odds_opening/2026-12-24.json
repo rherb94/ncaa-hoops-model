@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-24",
+  "captured_at": "2026-12-24T15:51:49.502Z",
+  "ratings_updated_at": "2026-12-24T09:01:27.697Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "1d8ed3ff037e6fa3ff36d672ef0468ee",
+      "commence_time": "2026-12-24T19:30:00Z",
+      "home_team": "Tulane Green Wave",
+      "away_team": "Wyoming Cowboys",
+      "home_espnTeamId": "2655",
+      "away_espnTeamId": "2751",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-24T15:51:38Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -120,
+        "awayPrice": 100,
+        "total": 46.5,
+        "totalOverPrice": -105,
+        "totalUnderPrice": -115
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 0,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": 1.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -1.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-tulane",
+        "awayTeamId": "team-wyoming",
+        "modelSpread": 5,
+        "edge": 3.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "6fd97de30fbff4a569670f4fd117c34f",
+      "commence_time": "2026-12-25T00:00:00Z",
+      "home_team": "UNLV Rebels",
+      "away_team": "San Diego State Aztecs",
+      "home_espnTeamId": "2439",
+      "away_espnTeamId": "21",
+      "home_resolve": "MAP",
+      "away_resolve": "ESPN_BY_NAME",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-24T15:51:38Z",
+        "homePoint": -3,
+        "awayPoint": 3,
+        "homePrice": -118,
+        "awayPrice": -102,
+        "total": 50.5,
+        "totalOverPrice": -118,
+        "totalUnderPrice": -102
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -3,
+        "bestHome": {
+          "book": "williamhill_us",
+          "homePoint": -3,
+          "price": -118
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -3.5,
+          "price": -108
+        }
+      },
+      "model": {
+        "homeTeamId": "team-unlv",
+        "awayTeamId": "team-san-diego-state",
+        "modelSpread": -6.1,
+        "edge": -3.1,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
