@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-24T07:32:45.566Z",
+  "total_games": 4,
+  "completed_games": 4,
+  "games": [
+    {
+      "espnEventId": "401874412",
+      "commence_time": "2026-12-23T19:00Z",
+      "home_team": "Jacksonville State Gamecocks",
+      "away_team": "Louisiana Ragin' Cajuns",
+      "home_espnTeamId": "55",
+      "away_espnTeamId": "309",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 25,
+      "awayScore": 31,
+      "actualSpread": 6,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401874413",
+      "commence_time": "2026-12-23T22:30Z",
+      "home_team": "Air Force Falcons",
+      "away_team": "UTSA Roadrunners",
+      "home_espnTeamId": "2005",
+      "away_espnTeamId": "2636",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 31,
+      "awayScore": 7,
+      "actualSpread": -24,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401915245",
+      "commence_time": "2026-12-24T00:30Z",
+      "home_team": "Oregon State Beavers",
+      "away_team": "Stanford Cardinal",
+      "home_espnTeamId": "204",
+      "away_espnTeamId": "24",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 35,
+      "awayScore": 50,
+      "actualSpread": 15,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401874414",
+      "commence_time": "2026-12-24T02:00Z",
+      "home_team": "New Mexico Lobos",
+      "away_team": "Liberty Flames",
+      "home_espnTeamId": "167",
+      "away_espnTeamId": "2335",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 34,
+      "awayScore": 20,
+      "actualSpread": -14,
+      "winner": "HOME"
+    }
+  ]
+}
