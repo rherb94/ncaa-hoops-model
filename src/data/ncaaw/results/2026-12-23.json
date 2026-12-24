@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-24T07:32:46.553Z",
+  "total_games": 6,
+  "completed_games": 6,
+  "games": [
+    {
+      "espnEventId": "401923024",
+      "commence_time": "2026-12-23T18:00Z",
+      "home_team": "Villanova Wildcats",
+      "away_team": "UConn Huskies",
+      "home_espnTeamId": "222",
+      "away_espnTeamId": "41",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 79,
+      "awayScore": 99,
+      "actualSpread": 20,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401923025",
+      "commence_time": "2026-12-23T17:00Z",
+      "home_team": "Seton Hall Pirates",
+      "away_team": "Xavier Musketeers",
+      "home_espnTeamId": "2550",
+      "away_espnTeamId": "2752",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 71,
+      "awayScore": 75,
+      "actualSpread": 4,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401923023",
+      "commence_time": "2026-12-23T17:00Z",
+      "home_team": "Georgetown Hoyas",
+      "away_team": "Providence Friars",
+      "home_espnTeamId": "46",
+      "away_espnTeamId": "2507",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 70,
+      "awayScore": 58,
+      "actualSpread": -12,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401919653",
+      "commence_time": "2026-12-23T17:00Z",
+      "home_team": "High Point Panthers",
+      "away_team": "Norfolk State Spartans",
+      "home_espnTeamId": "2272",
+      "away_espnTeamId": "2450",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 55,
+      "awayScore": 57,
+      "actualSpread": 2,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401915971",
+      "commence_time": "2026-12-23T18:00Z",
+      "home_team": "SMU Mustangs",
+      "away_team": "Incarnate Word Cardinals",
+      "home_espnTeamId": "2567",
+      "away_espnTeamId": "2916",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 79,
+      "awayScore": 69,
+      "actualSpread": -10,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401911765",
+      "commence_time": "2026-12-23T18:00Z",
+      "home_team": "Loyola Chicago Ramblers",
+      "away_team": "Colorado State Rams",
+      "home_espnTeamId": "2350",
+      "away_espnTeamId": "36",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 61,
+      "awayScore": 56,
+      "actualSpread": -5,
+      "winner": "HOME"
+    }
+  ]
+}
