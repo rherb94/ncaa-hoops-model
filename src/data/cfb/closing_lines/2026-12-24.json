@@ -1,9 +1,9 @@
 {
   "date": "2026-12-24",
-  "last_updated": "2026-12-24T21:40:10.949Z",
+  "last_updated": "2026-12-24T23:05:41.219Z",
   "snapshot_times": [
     "2026-12-24T16:15:36Z",
-    "2026-12-24T21:35:36Z"
+    "2026-12-24T23:05:36Z"
   ],
   "games": [
     {
@@ -21,10 +21,10 @@
       "home_team": "UNLV Rebels",
       "away_team": "San Diego State Aztecs",
       "commence_time": "2026-12-25T00:00:00Z",
-      "homePoint": -6,
-      "awayPoint": 6,
+      "homePoint": -6.5,
+      "awayPoint": 6.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-24T21:35:36Z"
+      "snapshotTime": "2026-12-24T23:05:36Z"
     }
   ]
 }
