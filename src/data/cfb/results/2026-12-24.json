@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-25T07:32:37.170Z",
+  "total_games": 2,
+  "completed_games": 2,
+  "games": [
+    {
+      "espnEventId": "401874415",
+      "commence_time": "2026-12-24T19:30Z",
+      "home_team": "Tulane Green Wave",
+      "away_team": "Wyoming Cowboys",
+      "home_espnTeamId": "2655",
+      "away_espnTeamId": "2751",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 26,
+      "awayScore": 34,
+      "actualSpread": 8,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401874416",
+      "commence_time": "2026-12-25T00:00Z",
+      "home_team": "UNLV Rebels",
+      "away_team": "San Diego State Aztecs",
+      "home_espnTeamId": "2439",
+      "away_espnTeamId": "21",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 47,
+      "awayScore": 25,
+      "actualSpread": -22,
+      "winner": "HOME"
+    }
+  ]
+}
