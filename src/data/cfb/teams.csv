@@ -95,7 +95,7 @@ team-rice,Rice,American Athletic,-16.800,3,19.400,34.700,65.083,,124,106,124,2,1
 team-rutgers,Rutgers,Big Ten,-11.300,3,22.300,34.700,62.167,,112,95,124,3,9
 team-sacramento-state,Sacramento State,Mid-American,-26.400,3,8.800,34.100,62.667,,136,138,120,2,10
 team-sam-houston,Sam Houston,Conference USA,-22.800,3,11.600,32.900,63.583,,131,135,113,1,11
-team-san-diego-state,San Diego State,Pac-12,-5.500,3,21.600,28.600,63.308,,92,100,92,6,7
+team-san-diego-state,San Diego State,Pac-12,-5.500,3,21.600,28.600,63.286,,92,100,92,6,8
 team-san-jose-state,San José State,Mountain West,-13.300,3,14.900,27.500,64.462,,118,127,84,5,8
 team-smu,SMU,ACC,7.700,3,32.500,24.600,68.833,,42,29,52,7,5
 team-south-alabama,South Alabama,Sun Belt,-9.000,3,26.400,34.900,70.231,,103,71,126,7,6
@@ -113,14 +113,14 @@ team-texas-state,Texas State,Pac-12,7.500,3,37.800,28.600,75.308,,43,12,92,8,5
 team-texas-tech,Texas Tech,Big 12,21.100,3,38.800,19.400,68.929,,11,9,28,11,3
 team-toledo,Toledo,Mid-American,4.700,3,26.000,21.000,71.429,,49,76,38,11,3
 team-troy,Troy,Sun Belt,-17.900,3,13.700,30.100,67.833,,127,132,102,4,8
-team-tulane,Tulane,American Athletic,-9.100,3,19.600,29.500,62.750,,105,104,95,6,6
+team-tulane,Tulane,American Athletic,-9.100,3,19.600,29.500,63.462,,105,104,95,6,7
 team-tulsa,Tulsa,American Athletic,4.100,3,30.100,25.000,66.615,,50,39,57,8,5
 team-uab,UAB,American Athletic,-5.200,3,18.100,24.600,66.917,,91,119,52,6,6
 team-ucf,UCF,Big 12,0.500,3,27.400,27.200,63.667,,71,65,80,6,6
 team-ucla,UCLA,Big Ten,15.500,3,29.100,14.000,66.462,,21,45,10,10,3
 team-uconn,UConn,FBS Independents,-0.400,3,30.000,29.500,66.923,,73,40,95,8,5
 team-ul-monroe,UL Monroe,Sun Belt,-23.700,3,14.700,36.600,66.917,,133,129,131,2,10
-team-unlv,UNLV,Mountain West,0.600,3,26.000,26.500,66.250,,70,76,74,8,4
+team-unlv,UNLV,Mountain West,0.600,3,26.000,26.500,66.615,,70,76,74,9,4
 team-usc,USC,Big Ten,17.700,3,37.400,19.700,69.833,,18,13,31,9,3
 team-utah,Utah,Big 12,23.800,3,41.400,17.500,70.231,,6,3,21,13,0
 team-utah-state,Utah State,Pac-12,-7.100,3,19.100,24.800,64.750,,97,112,55,5,7
@@ -136,4 +136,4 @@ team-western-kentucky,Western Kentucky,Conference USA,-14.600,3,20.800,35.300,75
 team-western-michigan,Western Michigan,Mid-American,2.700,3,25.200,24.000,64.000,,60,81,51,8,5
 team-west-virginia,West Virginia,Big 12,-5.900,3,31.400,37.300,76.167,,94,33,133,5,7
 team-wisconsin,Wisconsin,Big Ten,13.900,3,26.300,13.600,59.917,,26,73,7,8,4
-team-wyoming,Wyoming,Mountain West,-4.100,3,19.500,24.900,59.583,,87,105,56,7,5
+team-wyoming,Wyoming,Mountain West,-4.100,3,19.500,24.900,59.385,,87,105,56,8,5
