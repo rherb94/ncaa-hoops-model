@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-26",
+  "last_updated": "2026-12-26T16:16:13.578Z",
+  "snapshot_times": [
+    "2026-12-26T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "e69eb022c3cc916714a48e311539e72e",
+      "home_team": "Northwestern Wildcats",
+      "away_team": "Virginia Cavaliers",
+      "commence_time": "2026-12-26T17:00:00Z",
+      "homePoint": -1.5,
+      "awayPoint": 1.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-26T16:15:36Z"
+    },
+    {
+      "oddsEventId": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "James Madison Dukes",
+      "commence_time": "2026-12-26T19:00:00Z",
+      "homePoint": 8.5,
+      "awayPoint": -8.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-26T16:15:36Z"
+    },
+    {
+      "oddsEventId": "81b0c9d71581164c4ad3a7649eb2eb90",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "Illinois Fighting Illini",
+      "commence_time": "2026-12-26T20:30:00Z",
+      "homePoint": -7.5,
+      "awayPoint": 7.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-26T16:15:36Z"
+    },
+    {
+      "oddsEventId": "68a4f15bd92b2fba6805710e62db9180",
+      "home_team": "Central Michigan Chippewas",
+      "away_team": "Marshall Thundering Herd",
+      "commence_time": "2026-12-26T22:30:00Z",
+      "homePoint": 4.5,
+      "awayPoint": -4.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-26T16:15:36Z"
+    },
+    {
+      "oddsEventId": "91cd365f6b05c2b79cfade8a41549b89",
+      "home_team": "UCF Knights",
+      "away_team": "Minnesota Golden Gophers",
+      "commence_time": "2026-12-27T00:30:00Z",
+      "homePoint": -3.5,
+      "awayPoint": 3.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-26T16:15:36Z"
+    }
+  ]
+}
