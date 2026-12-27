@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-27T07:32:48.377Z",
+  "total_games": 5,
+  "completed_games": 5,
+  "games": [
+    {
+      "espnEventId": "401874417",
+      "commence_time": "2026-12-26T17:00Z",
+      "home_team": "Northwestern Wildcats",
+      "away_team": "Virginia Cavaliers",
+      "home_espnTeamId": "77",
+      "away_espnTeamId": "258",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 20,
+      "awayScore": 14,
+      "actualSpread": -6,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874418",
+      "commence_time": "2026-12-26T19:00Z",
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "James Madison Dukes",
+      "home_espnTeamId": "221",
+      "away_espnTeamId": "256",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 17,
+      "awayScore": 31,
+      "actualSpread": 14,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401874419",
+      "commence_time": "2026-12-26T20:30Z",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "Illinois Fighting Illini",
+      "home_espnTeamId": "153",
+      "away_espnTeamId": "356",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 14,
+      "awayScore": 35,
+      "actualSpread": 21,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401874420",
+      "commence_time": "2026-12-26T22:30Z",
+      "home_team": "Central Michigan Chippewas",
+      "away_team": "Marshall Thundering Herd",
+      "home_espnTeamId": "2117",
+      "away_espnTeamId": "276",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 24,
+      "awayScore": 41,
+      "actualSpread": 17,
+      "winner": "AWAY"
+    },
+    {
+      "espnEventId": "401874422",
+      "commence_time": "2026-12-27T00:30Z",
+      "home_team": "UCF Knights",
+      "away_team": "Minnesota Golden Gophers",
+      "home_espnTeamId": "2116",
+      "away_espnTeamId": "135",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 24,
+      "awayScore": 3,
+      "actualSpread": -21,
+      "winner": "HOME"
+    }
+  ]
+}

@@ -1,25 +1,25 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-26T12:59:20.743Z",
-  "days_tracked": 25,
+  "updated_at": "2026-12-27T07:32:53.106Z",
+  "days_tracked": 26,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-24",
-  "total_picks": 55,
-  "decided": 52,
-  "wins": 27,
+  "last_date": "2026-12-26",
+  "total_picks": 56,
+  "decided": 53,
+  "wins": 28,
   "losses": 25,
   "pushes": 2,
-  "win_pct": 52,
-  "units": -0.31,
-  "roi_pct": -0.6,
+  "win_pct": 53,
+  "units": 0.62,
+  "roi_pct": 1.1,
   "plays": {
-    "wins": 27,
+    "wins": 28,
     "losses": 25,
     "pushes": 2,
-    "units": -0.31,
-    "roi_pct": -0.6,
-    "win_pct": 51.9
+    "units": 0.62,
+    "roi_pct": 1.1,
+    "win_pct": 52.8
   },
   "lean": {
     "wins": 16,
@@ -30,12 +30,12 @@
     "win_pct": 53.3
   },
   "strong": {
-    "wins": 11,
+    "wins": 12,
     "losses": 11,
     "pushes": 1,
-    "units": -0.91,
-    "roi_pct": -4,
-    "win_pct": 50
+    "units": 0.02,
+    "roi_pct": 0.1,
+    "win_pct": 52.2
   },
   "favorite": {
     "wins": 20,
@@ -46,17 +46,17 @@
     "win_pct": 54.1
   },
   "underdog": {
-    "wins": 7,
+    "wins": 8,
     "losses": 8,
     "pushes": 1,
-    "units": -1.59,
-    "roi_pct": -9.9,
-    "win_pct": 46.7
+    "units": -0.66,
+    "roi_pct": -3.9,
+    "win_pct": 50
   },
   "all_games": {
-    "wins": 66,
-    "losses": 65,
-    "win_pct": 50.4
+    "wins": 69,
+    "losses": 66,
+    "win_pct": 51.1
   },
   "caution": {
     "wins": 3,
@@ -68,8 +68,8 @@
     "losses": 0,
     "win_pct": null
   },
-  "avg_clv": -0.18,
-  "clv_games": 41,
+  "avg_clv": -0.23,
+  "clv_games": 42,
   "pending": 1,
   "daily": [
     {
@@ -420,6 +420,20 @@
         "losses": 25,
         "pushes": 2,
         "units": -0.31
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "plays": 1,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0.93,
+      "cumulative": {
+        "wins": 28,
+        "losses": 25,
+        "pushes": 2,
+        "units": 0.62
       }
     }
   ]
