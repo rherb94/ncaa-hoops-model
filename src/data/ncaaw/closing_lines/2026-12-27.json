@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-27",
+  "last_updated": "2026-12-27T16:16:14.765Z",
+  "snapshot_times": [
+    "2026-12-27T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "a411d5e769ba7c04a3caa11f54dfcdd6",
+      "home_team": "LSU Tigers",
+      "away_team": "Alcorn St Braves",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "homePoint": -76.5,
+      "awayPoint": 76.5,
+      "book": "betrivers",
+      "snapshotTime": "2026-12-27T16:15:36Z"
+    },
+    {
+      "oddsEventId": "8811de907f6f9ad77ce137218a6b09e1",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Miss Valley St Delta Devilettes",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "homePoint": -63.5,
+      "awayPoint": 63.5,
+      "book": "betrivers",
+      "snapshotTime": "2026-12-27T16:15:36Z"
+    }
+  ]
+}
