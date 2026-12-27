@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-27",
+  "captured_at": "2026-12-27T15:51:49.417Z",
+  "ratings_updated_at": "2026-12-27T09:00:33.901Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "a411d5e769ba7c04a3caa11f54dfcdd6",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "home_team": "LSU Tigers",
+      "away_team": "Alcorn St Braves",
+      "home_espnTeamId": "99",
+      "away_espnTeamId": "2016",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "betrivers",
+        "last_update": "2026-12-27T15:51:04Z",
+        "homePoint": -76.5,
+        "awayPoint": 76.5,
+        "homePrice": -118,
+        "awayPrice": -121,
+        "total": 148.5,
+        "totalOverPrice": -109,
+        "totalUnderPrice": -122
+      },
+      "market": {
+        "books": 1,
+        "medianHomePoint": -76.5,
+        "bestHome": {
+          "book": "betrivers",
+          "homePoint": -76.5,
+          "price": -118
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -76.5,
+          "price": -121
+        }
+      },
+      "model": null
+    },
+    {
+      "oddsEventId": "8811de907f6f9ad77ce137218a6b09e1",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Miss Valley St Delta Devilettes",
+      "home_espnTeamId": "145",
+      "away_espnTeamId": null,
+      "home_resolve": "MAP",
+      "away_resolve": "MISS",
+      "neutralSite": false,
+      "opening": {
+        "book": "betrivers",
+        "last_update": "2026-12-27T15:51:04Z",
+        "homePoint": -63.5,
+        "awayPoint": 63.5,
+        "homePrice": -115,
+        "awayPrice": -122,
+        "total": 148.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -120
+      },
+      "market": {
+        "books": 1,
+        "medianHomePoint": -63.5,
+        "bestHome": {
+          "book": "betrivers",
+          "homePoint": -63.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -63.5,
+          "price": -122
+        }
+      },
+      "model": null
+    }
+  ]
+}
