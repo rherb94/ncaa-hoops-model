@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-27T06:00:09.959Z",
+  "source": "espn game summaries",
+  "teams": {
+    "99": {
+      "updated_at": "2026-12-27T06:00:09.959Z",
+      "players": []
+    },
+    "145": {
+      "updated_at": "2026-12-27T06:00:09.959Z",
+      "players": []
+    },
+    "2016": {
+      "updated_at": "2026-12-27T06:00:09.959Z",
+      "players": []
+    },
+    "2400": {
+      "updated_at": "2026-12-27T06:00:09.959Z",
+      "players": []
+    }
+  }
+}
