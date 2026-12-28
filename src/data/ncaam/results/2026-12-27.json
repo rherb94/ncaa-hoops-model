@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-28T07:32:44.282Z",
+  "total_games": 4,
+  "completed_games": 4,
+  "games": [
+    {
+      "espnEventId": "401925784",
+      "commence_time": "2026-12-27T19:00Z",
+      "home_team": "Duquesne Dukes",
+      "away_team": "Cleary University Cougars",
+      "home_espnTeamId": "2184",
+      "away_espnTeamId": "128438",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 100,
+      "awayScore": 77,
+      "actualSpread": -23,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401911260",
+      "commence_time": "2026-12-27T20:00Z",
+      "home_team": "Saint Louis Billikens",
+      "away_team": "Missouri Baptist Spartans",
+      "home_espnTeamId": "139",
+      "away_espnTeamId": "2880",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 104,
+      "awayScore": 62,
+      "actualSpread": -42,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401928799",
+      "commence_time": "2026-12-27T20:30Z",
+      "home_team": "Sam Houston Bearkats",
+      "away_team": "Our Lady of the Lake Saints",
+      "home_espnTeamId": "2534",
+      "away_espnTeamId": "3158",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 94,
+      "awayScore": 70,
+      "actualSpread": -24,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401920083",
+      "commence_time": "2026-12-27T21:00Z",
+      "home_team": "George Mason Patriots",
+      "away_team": "McDaniel Green Terror",
+      "home_espnTeamId": "2244",
+      "away_espnTeamId": "14632",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 93,
+      "awayScore": 33,
+      "actualSpread": -60,
+      "winner": "HOME"
+    }
+  ]
+}
