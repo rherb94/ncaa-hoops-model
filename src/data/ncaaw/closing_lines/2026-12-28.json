@@ -1,8 +1,9 @@
 {
   "date": "2026-12-28",
-  "last_updated": "2026-12-28T16:16:06.580Z",
+  "last_updated": "2026-12-28T23:05:39.937Z",
   "snapshot_times": [
-    "2026-12-28T16:15:36Z"
+    "2026-12-28T16:15:36Z",
+    "2026-12-28T23:00:36Z"
   ],
   "games": [
     {
@@ -49,11 +50,11 @@
       "oddsEventId": "3c2474d210307fca1a5d553e7a6df78d",
       "home_team": "South Carolina Gamecocks",
       "away_team": "Gardner-Webb Bulldogs",
-      "commence_time": "2026-12-28T23:00:00Z",
+      "commence_time": "2026-12-28T23:05:00Z",
       "homePoint": -75.5,
       "awayPoint": 75.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-28T16:15:36Z"
+      "snapshotTime": "2026-12-28T23:00:36Z"
     },
     {
       "oddsEventId": "6086aa905164a02bec015561005d00d3",
@@ -63,7 +64,7 @@
       "homePoint": -28.5,
       "awayPoint": 28.5,
       "book": "betrivers",
-      "snapshotTime": "2026-12-28T16:15:36Z"
+      "snapshotTime": "2026-12-28T23:00:36Z"
     },
     {
       "oddsEventId": "629bb5d2df3900b5dbc7fae0a29d2cea",
@@ -73,17 +74,17 @@
       "homePoint": -39.5,
       "awayPoint": 39.5,
       "book": "betrivers",
-      "snapshotTime": "2026-12-28T16:15:36Z"
+      "snapshotTime": "2026-12-28T23:00:36Z"
     },
     {
       "oddsEventId": "80eccfd565c0129d2f02c72eaa4da92c",
       "home_team": "Pittsburgh Panthers",
       "away_team": "Notre Dame Fighting Irish",
       "commence_time": "2026-12-29T00:00:00Z",
-      "homePoint": 20.5,
-      "awayPoint": -20.5,
+      "homePoint": 21.5,
+      "awayPoint": -21.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-28T16:15:36Z"
+      "snapshotTime": "2026-12-28T23:00:36Z"
     },
     {
       "oddsEventId": "50ac5faa313210775ab9ef3233464d60",
@@ -93,7 +94,17 @@
       "homePoint": -47.5,
       "awayPoint": 47.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-28T16:15:36Z"
+      "snapshotTime": "2026-12-28T23:00:36Z"
+    },
+    {
+      "oddsEventId": "c3a5fb70ec2974bb751447f50fdd1196",
+      "home_team": "Texas Longhorns",
+      "away_team": "Harvard Crimson",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "homePoint": -32.5,
+      "awayPoint": 32.5,
+      "book": "williamhill_us",
+      "snapshotTime": "2026-12-28T23:00:36Z"
     }
   ]
 }
