@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-28",
+  "last_updated": "2026-12-28T16:16:07.612Z",
+  "snapshot_times": [
+    "2026-12-28T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "a4b7793adf371b39719d8a86e500e038",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Army Black Knights",
+      "commence_time": "2026-12-28T19:00:00Z",
+      "homePoint": 4.5,
+      "awayPoint": -4.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "300f25965fc41a09de342864c6acebca",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Duke Blue Devils",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "homePoint": -10,
+      "awayPoint": 10,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    }
+  ]
+}
