@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-28T07:32:43.275Z",
+  "total_games": 2,
+  "completed_games": 2,
+  "games": [
+    {
+      "espnEventId": "401912976",
+      "commence_time": "2026-12-27T20:00Z",
+      "home_team": "LSU Tigers",
+      "away_team": "Alcorn State Lady Braves",
+      "home_espnTeamId": "99",
+      "away_espnTeamId": "2016",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 125,
+      "awayScore": 37,
+      "actualSpread": -88,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401923422",
+      "commence_time": "2026-12-27T20:00Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Mississippi Valley State Devilettes",
+      "home_espnTeamId": "145",
+      "away_espnTeamId": "2400",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 94,
+      "awayScore": 51,
+      "actualSpread": -43,
+      "winner": "HOME"
+    }
+  ]
+}
