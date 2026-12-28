@@ -325,8 +325,8 @@
       "model": {
         "homeTeamId": "team-pittsburgh",
         "awayTeamId": "team-notre-dame",
-        "modelSpread": 13.7,
-        "edge": -6.8,
+        "modelSpread": 13.8,
+        "edge": -6.7,
         "signal": "CAUTION"
       }
     },
