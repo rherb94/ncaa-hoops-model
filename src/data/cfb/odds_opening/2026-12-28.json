@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-28",
+  "captured_at": "2026-12-28T15:51:57.296Z",
+  "ratings_updated_at": "2026-12-28T09:02:05.496Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "a4b7793adf371b39719d8a86e500e038",
+      "commence_time": "2026-12-28T19:00:00Z",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Army Black Knights",
+      "home_espnTeamId": "259",
+      "away_espnTeamId": "349",
+      "home_resolve": "MAP",
+      "away_resolve": "ESPN_BY_NAME",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-28T15:51:17Z",
+        "homePoint": 3.5,
+        "awayPoint": -3.5,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 43.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 9,
+        "medianHomePoint": 3.5,
+        "bestHome": {
+          "book": "bovada",
+          "homePoint": 4,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 3.5,
+          "price": -112
+        }
+      },
+      "model": {
+        "homeTeamId": "team-virginia-tech",
+        "awayTeamId": "team-army",
+        "modelSpread": 0.1,
+        "edge": -3.4,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "300f25965fc41a09de342864c6acebca",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Duke Blue Devils",
+      "home_espnTeamId": "12",
+      "away_espnTeamId": "150",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-28T15:51:17Z",
+        "homePoint": -10,
+        "awayPoint": 10,
+        "homePrice": -115,
+        "awayPrice": -105,
+        "total": 50.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 9,
+        "medianHomePoint": -10,
+        "bestHome": {
+          "book": "williamhill_us",
+          "homePoint": -10,
+          "price": -112
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -10.5,
+          "price": -116
+        }
+      },
+      "model": {
+        "homeTeamId": "team-arizona",
+        "awayTeamId": "team-duke",
+        "modelSpread": -11.4,
+        "edge": -1.4,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
