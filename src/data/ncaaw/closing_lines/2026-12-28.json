@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-28",
+  "last_updated": "2026-12-28T16:16:06.580Z",
+  "snapshot_times": [
+    "2026-12-28T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "c065fae726ad3fe0a6fe7e9ea3be539f",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Charleston Cougars",
+      "commence_time": "2026-12-28T19:00:00Z",
+      "homePoint": -34.5,
+      "awayPoint": 34.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "8a4d9ec21effe84fd6c701ef07b36eeb",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Georgia Southern Eagles",
+      "commence_time": "2026-12-28T20:00:00Z",
+      "homePoint": -22.5,
+      "awayPoint": 22.5,
+      "book": "betrivers",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ed0778d32d8532b43a7534d51426ecd9",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Kent State Golden Flashes",
+      "commence_time": "2026-12-28T20:00:00Z",
+      "homePoint": -49.5,
+      "awayPoint": 49.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "f778606c511449ed23c18b0d5d80eff6",
+      "home_team": "Duke Blue Devils",
+      "away_team": "Syracuse Orange",
+      "commence_time": "2026-12-28T23:00:00Z",
+      "homePoint": -20.5,
+      "awayPoint": 20.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "3c2474d210307fca1a5d553e7a6df78d",
+      "home_team": "South Carolina Gamecocks",
+      "away_team": "Gardner-Webb Bulldogs",
+      "commence_time": "2026-12-28T23:00:00Z",
+      "homePoint": -75.5,
+      "awayPoint": 75.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "6086aa905164a02bec015561005d00d3",
+      "home_team": "Auburn Tigers",
+      "away_team": "South Alabama Jaguars",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "homePoint": -28.5,
+      "awayPoint": 28.5,
+      "book": "betrivers",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "629bb5d2df3900b5dbc7fae0a29d2cea",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Bethune-Cookman Wildcats",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "homePoint": -39.5,
+      "awayPoint": 39.5,
+      "book": "betrivers",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "80eccfd565c0129d2f02c72eaa4da92c",
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Notre Dame Fighting Irish",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "homePoint": 20.5,
+      "awayPoint": -20.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    },
+    {
+      "oddsEventId": "50ac5faa313210775ab9ef3233464d60",
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Arkansas-Little Rock Trojans",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "homePoint": -47.5,
+      "awayPoint": 47.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-28T16:15:36Z"
+    }
+  ]
+}
