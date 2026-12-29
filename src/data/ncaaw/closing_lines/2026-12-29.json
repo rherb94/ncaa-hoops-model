@@ -1,6 +1,79 @@
 {
   "date": "2026-12-29",
-  "last_updated": "2026-12-29T05:00:10.771Z",
-  "snapshot_times": [],
-  "games": []
+  "last_updated": "2026-12-29T16:16:16.475Z",
+  "snapshot_times": [
+    "2026-12-29T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "7dd60f9ef0920fa9447009408e86e754",
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Iowa Hawkeyes",
+      "commence_time": "2026-12-29T18:00:00Z",
+      "homePoint": 3.5,
+      "awayPoint": -3.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-29T16:15:36Z"
+    },
+    {
+      "oddsEventId": "57ef556b813664411e90ccff8cbc5023",
+      "home_team": "Wisconsin Badgers",
+      "away_team": "USC Trojans",
+      "commence_time": "2026-12-29T20:00:00Z",
+      "homePoint": 19.5,
+      "awayPoint": -19.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-29T16:15:36Z"
+    },
+    {
+      "oddsEventId": "9cdd7f2faa951f2a546d23dfe5d86a84",
+      "home_team": "Michigan Wolverines",
+      "away_team": "Michigan St Spartans",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "homePoint": -20.5,
+      "awayPoint": 20.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-29T16:15:36Z"
+    },
+    {
+      "oddsEventId": "6ce1396a0b090ea7779b5b590af274e4",
+      "home_team": "Penn State Nittany Lions",
+      "away_team": "Purdue Boilermakers",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "homePoint": 4.5,
+      "awayPoint": -4.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-29T16:15:36Z"
+    },
+    {
+      "oddsEventId": "fde6e78d075426b295a97485a8836718",
+      "home_team": "Ohio State Buckeyes",
+      "away_team": "Oregon Ducks",
+      "commence_time": "2026-12-29T23:30:00Z",
+      "homePoint": -13.5,
+      "awayPoint": 13.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-29T16:15:36Z"
+    },
+    {
+      "oddsEventId": "3f0b8485c1713f3e22bca871905a7097",
+      "home_team": "Indiana Hoosiers",
+      "away_team": "Rutgers Scarlet Knights",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "homePoint": -10.5,
+      "awayPoint": 10.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-29T16:15:36Z"
+    },
+    {
+      "oddsEventId": "c8e60fc502aff3b4589b7dd0edeb8b3e",
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Washington Huskies",
+      "commence_time": "2026-12-30T01:00:00Z",
+      "homePoint": -5.5,
+      "awayPoint": 5.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-29T16:15:36Z"
+    }
+  ]
 }
