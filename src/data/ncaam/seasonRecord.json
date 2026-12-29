@@ -1,66 +1,66 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-28T16:24:15.881Z",
+  "updated_at": "2026-12-29T07:32:53.573Z",
   "days_tracked": 42,
   "first_date": "2026-11-11",
   "last_date": "2026-12-28",
   "total_picks": 218,
-  "decided": 215,
+  "decided": 218,
   "wins": 96,
-  "losses": 119,
+  "losses": 122,
   "pushes": 0,
-  "win_pct": 45,
-  "units": -32.92,
-  "roi_pct": -15.3,
+  "win_pct": 44,
+  "units": -35.92,
+  "roi_pct": -16.5,
   "plays": {
     "wins": 96,
-    "losses": 119,
+    "losses": 122,
     "pushes": 0,
-    "units": -32.92,
-    "roi_pct": -15.3,
-    "win_pct": 44.7
+    "units": -35.92,
+    "roi_pct": -16.5,
+    "win_pct": 44
   },
   "lean": {
     "wins": 76,
-    "losses": 99,
+    "losses": 101,
     "pushes": 0,
-    "units": -30.9,
-    "roi_pct": -17.7,
-    "win_pct": 43.4
+    "units": -32.9,
+    "roi_pct": -18.6,
+    "win_pct": 42.9
   },
   "strong": {
     "wins": 20,
-    "losses": 20,
+    "losses": 21,
     "pushes": 0,
-    "units": -2.02,
-    "roi_pct": -5,
-    "win_pct": 50
+    "units": -3.02,
+    "roi_pct": -7.4,
+    "win_pct": 48.8
   },
   "favorite": {
     "wins": 18,
-    "losses": 27,
+    "losses": 28,
     "pushes": 0,
-    "units": -10.93,
-    "roi_pct": -24.3,
-    "win_pct": 40
+    "units": -11.93,
+    "roi_pct": -25.9,
+    "win_pct": 39.1
   },
   "underdog": {
     "wins": 78,
-    "losses": 92,
+    "losses": 94,
     "pushes": 0,
-    "units": -21.99,
-    "roi_pct": -12.9,
-    "win_pct": 45.9
+    "units": -23.99,
+    "roi_pct": -13.9,
+    "win_pct": 45.3
   },
   "all_games": {
-    "wins": 696,
-    "losses": 628,
-    "win_pct": 52.6
+    "wins": 699,
+    "losses": 635,
+    "win_pct": 52.4
   },
   "caution": {
-    "wins": 99,
-    "losses": 87,
+    "wins": 100,
+    "losses": 88,
     "win_pct": 53.2
   },
   "injury": {
@@ -70,7 +70,7 @@
   },
   "avg_clv": 0.09,
   "clv_games": 205,
-  "pending": 3,
+  "pending": 0,
   "daily": [
     {
       "date": "2026-11-11",
@@ -650,14 +650,14 @@
       "date": "2026-12-28",
       "plays": 3,
       "wins": 0,
-      "losses": 0,
+      "losses": 3,
       "pushes": 0,
-      "units": 0,
+      "units": -3,
       "cumulative": {
         "wins": 96,
-        "losses": 119,
+        "losses": 122,
         "pushes": 0,
-        "units": -32.92
+        "units": -35.92
       }
     }
   ]
