@@ -3,11 +3,11 @@ team-air-force,Air Force,Mountain West,3.500,3,28.900,25.900,72.923,,55,50,68,10
 team-akron,Akron,Mid-American,-24.700,3,14.600,37.600,63.667,,134,130,134,2,10
 team-alabama,Alabama,SEC,23.400,3,37.000,15.200,65.077,,8,16,13,10,3
 team-app-state,App State,Sun Belt,-4.800,3,20.900,25.600,68.077,,89,102,65,8,5
-team-arizona,Arizona,Big 12,18.000,3,38.000,21.000,68.333,,17,10,38,9,3
+team-arizona,Arizona,Big 12,18.000,3,38.000,21.000,68.077,,17,10,38,10,3
 team-arizona-state,Arizona State,Big 12,-0.100,3,24.900,25.200,71.231,,73,81,58,6,7
 team-arkansas,Arkansas,SEC,-6.100,3,21.900,27.600,70.167,,94,98,85,4,8
 team-arkansas-state,Arkansas State,Sun Belt,-9.100,3,22.500,30.600,62.167,,103,92,105,5,7
-team-army,Army,American Athletic,-0.300,3,28.800,30.300,63.750,,74,51,104,7,5
+team-army,Army,American Athletic,-0.300,3,28.800,30.300,64.077,,74,51,104,8,5
 team-auburn,Auburn,SEC,10.500,3,28.700,19.400,68.667,,30,53,28,8,4
 team-ball-state,Ball State,Mid-American,-21.600,3,16.100,36.700,65.417,,130,124,132,3,9
 team-baylor,Baylor,Big 12,8.900,3,27.700,19.000,74.583,,38,62,24,6,6
@@ -25,7 +25,7 @@ team-coastal-carolina,Coastal Carolina,Sun Belt,-10.500,3,21.900,33.200,64.750,,
 team-colorado,Colorado,Big 12,-2.600,3,26.400,27.700,68.583,,81,71,87,5,7
 team-colorado-state,Colorado State,Pac-12,-14.600,3,29.100,43.500,67.250,,120,46,138,3,9
 team-delaware,Delaware,Conference USA,-7.600,3,27.500,33.900,68.615,,100,64,117,6,7
-team-duke,Duke,ACC,6.600,3,28.100,21.000,66.917,,46,61,38,7,5
+team-duke,Duke,ACC,6.600,3,28.100,21.000,66.692,,46,61,38,7,6
 team-east-carolina,East Carolina,American Athletic,-4.800,3,18.500,23.900,70.833,,89,116,50,7,5
 team-eastern-michigan,Eastern Michigan,Mid-American,-17.200,3,15.100,32.100,66.250,,125,125,111,5,7
 team-florida,Florida,SEC,10.000,3,29.700,21.400,68.000,,35,43,42,8,4
@@ -128,7 +128,7 @@ team-utep,UTEP,Mountain West,-29.600,3,9.900,37.800,58.000,,138,137,135,1,11
 team-utsa,UTSA,American Athletic,3.100,3,30.600,27.400,67.429,,58,37,83,11,3
 team-vanderbilt,Vanderbilt,SEC,-3.100,3,22.100,26.900,64.500,,83,97,77,4,8
 team-virginia,Virginia,ACC,8.900,3,28.400,20.300,69.000,,38,56,33,7,6
-team-virginia-tech,Virginia Tech,ACC,-0.400,3,26.300,27.000,72.333,,75,74,80,6,6
+team-virginia-tech,Virginia Tech,ACC,-0.400,3,26.300,27.000,70.154,,75,74,80,6,7
 team-wake-forest,Wake Forest,ACC,25.500,3,40.400,16.300,66.538,,2,4,17,12,1
 team-washington,Washington,Big Ten,10.200,3,29.000,19.100,66.077,,34,47,25,9,4
 team-washington-state,Washington State,Pac-12,-12.800,3,17.400,28.600,67.833,,117,122,95,3,9
