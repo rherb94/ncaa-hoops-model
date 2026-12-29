@@ -1,8 +1,9 @@
 {
   "date": "2026-12-29",
-  "last_updated": "2026-12-29T16:16:16.475Z",
+  "last_updated": "2026-12-29T22:29:09.860Z",
   "snapshot_times": [
-    "2026-12-29T16:15:36Z"
+    "2026-12-29T16:15:36Z",
+    "2026-12-29T22:25:36Z"
   ],
   "games": [
     {
@@ -30,10 +31,10 @@
       "home_team": "Michigan Wolverines",
       "away_team": "Michigan St Spartans",
       "commence_time": "2026-12-29T23:00:00Z",
-      "homePoint": -20.5,
-      "awayPoint": 20.5,
+      "homePoint": -21.5,
+      "awayPoint": 21.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-29T16:15:36Z"
+      "snapshotTime": "2026-12-29T22:25:36Z"
     },
     {
       "oddsEventId": "6ce1396a0b090ea7779b5b590af274e4",
@@ -43,37 +44,37 @@
       "homePoint": 4.5,
       "awayPoint": -4.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-29T16:15:36Z"
+      "snapshotTime": "2026-12-29T22:25:36Z"
     },
     {
       "oddsEventId": "fde6e78d075426b295a97485a8836718",
       "home_team": "Ohio State Buckeyes",
       "away_team": "Oregon Ducks",
       "commence_time": "2026-12-29T23:30:00Z",
-      "homePoint": -13.5,
-      "awayPoint": 13.5,
+      "homePoint": -11.5,
+      "awayPoint": 11.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-29T16:15:36Z"
+      "snapshotTime": "2026-12-29T22:25:36Z"
     },
     {
       "oddsEventId": "3f0b8485c1713f3e22bca871905a7097",
       "home_team": "Indiana Hoosiers",
       "away_team": "Rutgers Scarlet Knights",
       "commence_time": "2026-12-30T00:00:00Z",
-      "homePoint": -10.5,
-      "awayPoint": 10.5,
+      "homePoint": -8.5,
+      "awayPoint": 8.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-29T16:15:36Z"
+      "snapshotTime": "2026-12-29T22:25:36Z"
     },
     {
       "oddsEventId": "c8e60fc502aff3b4589b7dd0edeb8b3e",
       "home_team": "Nebraska Cornhuskers",
       "away_team": "Washington Huskies",
       "commence_time": "2026-12-30T01:00:00Z",
-      "homePoint": -5.5,
-      "awayPoint": 5.5,
+      "homePoint": -6.5,
+      "awayPoint": 6.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-29T16:15:36Z"
+      "snapshotTime": "2026-12-29T22:25:36Z"
     }
   ]
 }
