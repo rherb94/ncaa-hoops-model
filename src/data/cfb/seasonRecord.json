@@ -1,7 +1,7 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-28T16:35:13.696Z",
+  "updated_at": "2026-12-29T07:32:43.660Z",
   "days_tracked": 27,
   "first_date": "2026-11-11",
   "last_date": "2026-12-28",
@@ -55,8 +55,8 @@
   },
   "all_games": {
     "wins": 69,
-    "losses": 66,
-    "win_pct": 51.1
+    "losses": 67,
+    "win_pct": 50.7
   },
   "caution": {
     "wins": 3,

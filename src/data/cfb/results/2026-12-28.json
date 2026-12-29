@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-28",
+  "fetched_at": "2026-12-29T07:32:40.517Z",
+  "total_games": 2,
+  "completed_games": 2,
+  "games": [
+    {
+      "espnEventId": "401915453",
+      "commence_time": "2026-12-28T22:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Duke Blue Devils",
+      "home_espnTeamId": "12",
+      "away_espnTeamId": "150",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 24,
+      "awayScore": 14,
+      "actualSpread": -10,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874423",
+      "commence_time": "2026-12-28T19:00Z",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Army Black Knights",
+      "home_espnTeamId": "259",
+      "away_espnTeamId": "349",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 18,
+      "awayScore": 34,
+      "actualSpread": 16,
+      "winner": "AWAY"
+    }
+  ]
+}
