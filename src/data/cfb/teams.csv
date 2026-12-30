@@ -20,13 +20,13 @@ team-california,California,ACC,-13.900,3,18.900,31.400,71.000,,119,114,106,4,8
 team-central-michigan,Central Michigan,Mid-American,-12.200,3,17.000,27.600,64.923,,116,123,85,6,7
 team-charlotte,Charlotte,American Athletic,-24.900,3,15.100,40.400,60.250,,135,125,137,1,11
 team-cincinnati,Cincinnati,Big 12,-2.500,3,31.800,33.900,67.231,,80,30,117,6,7
-team-clemson,Clemson,ACC,2.600,3,19.300,17.800,70.333,,61,109,22,8,4
+team-clemson,Clemson,ACC,2.600,3,19.300,17.800,70.769,,61,109,22,8,5
 team-coastal-carolina,Coastal Carolina,Sun Belt,-10.500,3,21.900,33.200,64.750,,109,98,115,4,8
 team-colorado,Colorado,Big 12,-2.600,3,26.400,27.700,68.583,,81,71,87,5,7
 team-colorado-state,Colorado State,Pac-12,-14.600,3,29.100,43.500,67.250,,120,46,138,3,9
 team-delaware,Delaware,Conference USA,-7.600,3,27.500,33.900,68.615,,100,64,117,6,7
 team-duke,Duke,ACC,6.600,3,28.100,21.000,66.692,,46,61,38,7,6
-team-east-carolina,East Carolina,American Athletic,-4.800,3,18.500,23.900,70.833,,89,116,50,7,5
+team-east-carolina,East Carolina,American Athletic,-4.800,3,18.500,23.900,71.077,,89,116,50,7,6
 team-eastern-michigan,Eastern Michigan,Mid-American,-17.200,3,15.100,32.100,66.250,,125,125,111,5,7
 team-florida,Florida,SEC,10.000,3,29.700,21.400,68.000,,35,43,42,8,4
 team-florida-atlantic,Florida Atlantic,American Athletic,0.900,3,31.700,31.700,78.462,,70,31,108,8,5
@@ -38,7 +38,7 @@ team-georgia-southern,Georgia Southern,Sun Belt,9.700,3,31.600,21.000,66.286,,37
 team-georgia-state,Georgia State,Sun Belt,-8.500,3,27.100,34.600,70.083,,101,67,123,5,7
 team-georgia-tech,Georgia Tech,ACC,-11.300,3,22.700,32.900,63.083,,112,91,113,3,9
 team-hawaii,Hawai'i,Mountain West,-11.300,3,14.900,25.500,72.167,,112,127,62,4,8
-team-houston,Houston,Big 12,13.400,3,37.500,25.400,72.333,,26,12,61,9,3
+team-houston,Houston,Big 12,13.400,3,37.500,25.400,72.385,,26,12,61,9,4
 team-illinois,Illinois,Big Ten,3.800,3,27.300,24.700,64.769,,52,66,54,7,6
 team-indiana,Indiana,Big Ten,21.400,3,33.600,11.700,61.429,,10,26,5,11,3
 team-iowa,Iowa,Big Ten,19.100,3,30.300,11.600,64.923,,15,38,4,11,2
@@ -83,10 +83,10 @@ team-notre-dame,Notre Dame,FBS Independents,25.500,3,39.100,15.000,68.417,,2,6,1
 team-ohio,Ohio,Mid-American,-1.600,3,25.600,27.300,63.500,,77,78,82,8,4
 team-ohio-state,Ohio State,Big Ten,25.100,3,38.800,13.700,68.750,,4,8,8,8,4
 team-oklahoma,Oklahoma,SEC,10.000,3,24.300,15.300,68.750,,35,86,14,8,4
-team-oklahoma-state,Oklahoma State,Big 12,14.300,3,40.300,26.900,74.667,,23,5,77,8,4
+team-oklahoma-state,Oklahoma State,Big 12,14.300,3,40.300,26.900,74.385,,23,5,77,9,4
 team-old-dominion,Old Dominion,Sun Belt,-17.200,3,12.700,28.100,66.917,,125,134,89,3,9
 team-ole-miss,Ole Miss,SEC,17.700,3,36.900,20.600,72.000,,18,17,35,8,4
-team-oregon,Oregon,Big Ten,19.400,3,35.000,16.400,70.250,,14,19,18,8,4
+team-oregon,Oregon,Big Ten,19.400,3,35.000,16.400,70.769,,14,19,18,9,4
 team-oregon-state,Oregon State,Pac-12,7.600,3,34.800,26.900,70.231,,44,21,77,7,6
 team-penn-state,Penn State,Big Ten,11.200,3,29.700,18.200,67.167,,29,43,23,7,5
 team-pittsburgh,Pittsburgh,ACC,3.700,3,24.700,21.700,69.846,,53,83,43,6,7
@@ -99,7 +99,7 @@ team-san-diego-state,San Diego State,Pac-12,-5.400,3,21.700,28.500,63.286,,92,10
 team-san-jose-state,San José State,Mountain West,-13.200,3,14.900,27.500,64.462,,118,127,84,5,8
 team-smu,SMU,ACC,7.800,3,32.500,24.500,68.833,,42,27,52,7,5
 team-south-alabama,South Alabama,Sun Belt,-11.100,3,24.800,35.500,70.231,,111,82,128,7,6
-team-south-carolina,South Carolina,SEC,8.500,3,29.000,21.700,68.917,,41,47,43,6,6
+team-south-carolina,South Carolina,SEC,8.500,3,29.000,21.700,69.923,,41,47,43,7,6
 team-southern-miss,Southern Miss,Sun Belt,-15.700,3,21.600,35.600,70.417,,123,101,129,4,8
 team-south-florida,South Florida,American Athletic,1.100,3,25.300,25.500,64.750,,68,79,62,7,5
 team-stanford,Stanford,ACC,-7.000,3,25.900,31.900,68.000,,98,77,110,8,5
