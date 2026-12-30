@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "last_updated": "2026-12-30T22:32:57.689Z",
+  "last_updated": "2026-12-30T23:05:39.865Z",
   "snapshot_times": [
     "2026-12-30T16:10:36Z",
-    "2026-12-30T22:30:36Z"
+    "2026-12-30T23:00:36Z"
   ],
   "games": [
     {
@@ -54,7 +54,7 @@
       "homePoint": -8.5,
       "awayPoint": 8.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "83fb797700f8c03d70379789d5fecee2",
@@ -64,7 +64,7 @@
       "homePoint": -11.5,
       "awayPoint": 11.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "a03c4f5182de7925f075d8e302ffe77e",
@@ -74,7 +74,7 @@
       "homePoint": -13.5,
       "awayPoint": 13.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "9df4e8d78e7817b43f3eb239ead4b196",
@@ -84,17 +84,17 @@
       "homePoint": 10.5,
       "awayPoint": -10.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "3474f8ff5a0e3a0e08168b00b13ad8d1",
       "home_team": "Colorado Buffaloes",
       "away_team": "Arizona St Sun Devils",
       "commence_time": "2026-12-31T01:00:00Z",
-      "homePoint": 2.5,
-      "awayPoint": -2.5,
+      "homePoint": 1.5,
+      "awayPoint": -1.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "29fdcf0bb4b4cad6742ae47e06371aaf",
@@ -104,7 +104,7 @@
       "homePoint": -5.5,
       "awayPoint": 5.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "fa59971f0dcddba0553c02364523cc69",
@@ -114,7 +114,7 @@
       "homePoint": -26.5,
       "awayPoint": 26.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "159d111a2298697836b8939574e05cbc",
@@ -124,7 +124,7 @@
       "homePoint": null,
       "awayPoint": null,
       "book": null,
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "f295c56df2d7dda7a31114d0ac68f06c",
@@ -134,7 +134,7 @@
       "homePoint": 1.5,
       "awayPoint": -1.5,
       "book": "betmgm",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "12cdded9f3cf3d0b72bf3daa32a5a470",
@@ -144,7 +144,7 @@
       "homePoint": -10.5,
       "awayPoint": 10.5,
       "book": "draftkings",
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     },
     {
       "oddsEventId": "5c0be66912c7342b9329edc571166ae9",
@@ -154,7 +154,7 @@
       "homePoint": null,
       "awayPoint": null,
       "book": null,
-      "snapshotTime": "2026-12-30T22:30:36Z"
+      "snapshotTime": "2026-12-30T23:00:36Z"
     }
   ]
 }
