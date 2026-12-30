@@ -1,0 +1,1857 @@
+{
+  "date": "2026-12-30",
+  "captured_at": "2026-12-30T15:51:53.299Z",
+  "ratings_updated_at": "2026-12-30T09:00:48.838Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "b0732a47646e91d377edad67fded109c",
+      "commence_time": "2026-12-30T17:00:00Z",
+      "home_team": "Michigan Wolverines",
+      "away_team": "Toledo Rockets",
+      "home_espnTeamId": "130",
+      "away_espnTeamId": "2649",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -24.5,
+        "awayPoint": 24.5,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 167.5,
+        "totalOverPrice": -109,
+        "totalUnderPrice": -111
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -24.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -24.5,
+          "price": -112
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -24.5,
+          "price": -108
+        }
+      },
+      "model": {
+        "homeTeamId": "team-michigan",
+        "awayTeamId": "team-toledo",
+        "modelSpread": -20.5,
+        "edge": 4,
+        "signal": "CAUTION"
+      }
+    },
+    {
+      "oddsEventId": "b5684e4149607193eb33e9e7e5197796",
+      "commence_time": "2026-12-30T18:00:00Z",
+      "home_team": "Western Carolina Catamounts",
+      "away_team": "Chattanooga Mocs",
+      "home_espnTeamId": "2717",
+      "away_espnTeamId": "236",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -2.5,
+        "awayPoint": 2.5,
+        "homePrice": -113,
+        "awayPrice": -107,
+        "total": 149.5,
+        "totalOverPrice": -104,
+        "totalUnderPrice": -116
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -2.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -2.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -3,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-western-carolina",
+        "awayTeamId": "team-chattanooga",
+        "modelSpread": -4,
+        "edge": -1.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "08e77b553fb4b5de101f719cc9f75643",
+      "commence_time": "2026-12-30T19:00:00Z",
+      "home_team": "Holy Cross Crusaders",
+      "away_team": "Army Knights",
+      "home_espnTeamId": "107",
+      "away_espnTeamId": "349",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -104,
+        "awayPrice": -116,
+        "total": 143.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 2,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 2.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": 1.5,
+          "price": -116
+        }
+      },
+      "model": {
+        "homeTeamId": "team-holy-cross",
+        "awayTeamId": "team-army",
+        "modelSpread": -0.8,
+        "edge": -2.3,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "690daf178d311ddb8c22afa08abb374d",
+      "commence_time": "2026-12-30T19:00:00Z",
+      "home_team": "Loyola (MD) Greyhounds",
+      "away_team": "Boston Univ. Terriers",
+      "home_espnTeamId": "2352",
+      "away_espnTeamId": "104",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 9.5,
+        "awayPoint": -9.5,
+        "homePrice": -103,
+        "awayPrice": -117,
+        "total": 139.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": 10,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 10.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "mybookieag",
+          "homePoint": 9.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-loyola-md",
+        "awayTeamId": "team-boston-university",
+        "modelSpread": 8.2,
+        "edge": -1.3,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "566d7d86ba42b5b95fb279546ff39e19",
+      "commence_time": "2026-12-30T19:00:00Z",
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "New Haven Chargers",
+      "home_espnTeamId": "158",
+      "away_espnTeamId": "2441",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -37.5,
+        "awayPoint": 37.5,
+        "homePrice": -111,
+        "awayPrice": -109,
+        "total": 141.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -37.5,
+        "bestHome": {
+          "book": "williamhill_us",
+          "homePoint": -37,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": -38,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-nebraska",
+        "awayTeamId": "team-new-haven",
+        "modelSpread": -35.2,
+        "edge": 2.3,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "3bf5567076eaaa5d77a8cb018669847b",
+      "commence_time": "2026-12-30T19:00:00Z",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "Stanford Cardinal",
+      "home_espnTeamId": "87",
+      "away_espnTeamId": "24",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 141.5,
+        "totalOverPrice": -107,
+        "totalUnderPrice": -113
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -5.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -5,
+          "price": -119
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -5.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-notre-dame",
+        "awayTeamId": "team-stanford",
+        "modelSpread": -6.4,
+        "edge": -0.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "6e6b797aac4d4e0fee358396a090cf80",
+      "commence_time": "2026-12-30T19:00:00Z",
+      "home_team": "Rice Owls",
+      "away_team": "Temple Owls",
+      "home_espnTeamId": "242",
+      "away_espnTeamId": "218",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -111,
+        "awayPrice": -108,
+        "total": 152.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 1.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 1,
+          "price": -112
+        }
+      },
+      "model": {
+        "homeTeamId": "team-rice",
+        "awayTeamId": "team-temple",
+        "modelSpread": 1,
+        "edge": -0.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "0cff87c57d74df82fc0789de3999da67",
+      "commence_time": "2026-12-30T21:00:00Z",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "California Golden Bears",
+      "home_espnTeamId": "153",
+      "away_espnTeamId": "25",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -106,
+        "awayPrice": -114,
+        "total": 156.5,
+        "totalOverPrice": -113,
+        "totalUnderPrice": -107
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -4.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": -5.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-north-carolina",
+        "awayTeamId": "team-california",
+        "modelSpread": -6.2,
+        "edge": -0.7,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "86b43b2b0e29d05060cbbaba86e76dea",
+      "commence_time": "2026-12-30T21:00:00Z",
+      "home_team": "DePaul Blue Demons",
+      "away_team": "Seton Hall Pirates",
+      "home_espnTeamId": "305",
+      "away_espnTeamId": "2550",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -101,
+        "awayPrice": -120,
+        "total": 129.5,
+        "totalOverPrice": -111,
+        "totalUnderPrice": -109
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -4.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -5.5,
+          "price": -120
+        }
+      },
+      "model": {
+        "homeTeamId": "team-depaul",
+        "awayTeamId": "team-seton-hall",
+        "modelSpread": -2,
+        "edge": 3.5,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "750558bd4fb2b6fa722fcf86d413fd64",
+      "commence_time": "2026-12-30T21:00:00Z",
+      "home_team": "Navy Midshipmen",
+      "away_team": "Lafayette Leopards",
+      "home_espnTeamId": "2426",
+      "away_espnTeamId": "322",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -119,
+        "awayPrice": -101,
+        "total": 133.5,
+        "totalOverPrice": -115,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": 1,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": -1.5,
+          "price": -125
+        }
+      },
+      "model": {
+        "homeTeamId": "team-navy",
+        "awayTeamId": "team-lafayette",
+        "modelSpread": 2.3,
+        "edge": 0.8,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "4b988155bd3c386c683efb2ccea42783",
+      "commence_time": "2026-12-30T21:00:00Z",
+      "home_team": "Ohio State Buckeyes",
+      "away_team": "Oregon Ducks",
+      "home_espnTeamId": "194",
+      "away_espnTeamId": "2483",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -9.5,
+        "awayPoint": 9.5,
+        "homePrice": -106,
+        "awayPrice": -114,
+        "total": 161.5,
+        "totalOverPrice": -105,
+        "totalUnderPrice": -115
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -9.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -8.5,
+          "price": -118
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": -9.5,
+          "price": -120
+        }
+      },
+      "model": {
+        "homeTeamId": "team-ohio-st",
+        "awayTeamId": "team-oregon",
+        "modelSpread": -7.3,
+        "edge": 2.2,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "f397a9535619951b45220373042e8089",
+      "commence_time": "2026-12-30T21:30:00Z",
+      "home_team": "Lehigh Mountain Hawks",
+      "away_team": "American Eagles",
+      "home_espnTeamId": "2329",
+      "away_espnTeamId": "44",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -107,
+        "awayPrice": -113,
+        "total": 142.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": 1.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 2.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": 1,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-lehigh",
+        "awayTeamId": "team-american",
+        "modelSpread": 2.8,
+        "edge": 1.3,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "c12c5da2115b0e271701aaddfc8defad",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "Massachusetts Minutemen",
+      "away_team": "Akron Zips",
+      "home_espnTeamId": "113",
+      "away_espnTeamId": "2006",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 3.5,
+        "awayPoint": -3.5,
+        "homePrice": -111,
+        "awayPrice": -109,
+        "total": 152.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -111
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 3.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": 3.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 3.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-massachusetts",
+        "awayTeamId": "team-akron",
+        "modelSpread": 4.2,
+        "edge": 0.7,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "91c1c3f8692bfac9d560925201843624",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "Mercer Bears",
+      "away_team": "East Tennessee St Buccaneers",
+      "home_espnTeamId": "2382",
+      "away_espnTeamId": "2193",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "homePrice": 100,
+        "awayPrice": -121,
+        "total": 154.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -109
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -1,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -122
+        },
+        "bestAway": {
+          "book": "betmgm",
+          "homePoint": -1.5,
+          "price": -120
+        }
+      },
+      "model": {
+        "homeTeamId": "team-mercer",
+        "awayTeamId": "team-east-tennessee-st",
+        "modelSpread": -1.1,
+        "edge": 0.4,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "deccfbce2c7a184ec3803890ef7b91da",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "VMI Keydets",
+      "away_team": "Furman Paladins",
+      "home_espnTeamId": "2678",
+      "away_espnTeamId": "231",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 6.5,
+        "awayPoint": -6.5,
+        "homePrice": -108,
+        "awayPrice": -112,
+        "total": 154.5,
+        "totalOverPrice": -115,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 6.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": 6.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 6.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-vmi",
+        "awayTeamId": "team-furman",
+        "modelSpread": 8.6,
+        "edge": 2.1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "db76d2746786b92418b27ebb1d7d988c",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "Youngstown St Penguins",
+      "away_team": "Northern Illinois Huskies",
+      "home_espnTeamId": "2754",
+      "away_espnTeamId": "2459",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 146.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 1.5,
+        "bestHome": {
+          "book": "betrivers",
+          "homePoint": 2.5,
+          "price": -114
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 1.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-youngstown-st",
+        "awayTeamId": "team-northern-illinois",
+        "modelSpread": 0.7,
+        "edge": -0.8,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "2764240820c0c005cef65215754e7a2a",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "Providence Friars",
+      "away_team": "St. John's Red Storm",
+      "home_espnTeamId": "2507",
+      "away_espnTeamId": "2599",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 3.5,
+        "awayPoint": -3.5,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 153.5,
+        "totalOverPrice": -105,
+        "totalUnderPrice": -115
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 3.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 3.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 3.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-providence",
+        "awayTeamId": "team-st-johns",
+        "modelSpread": 6.7,
+        "edge": 3.2,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "780d50eeefb940e559a74ad29d46f04c",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "Purdue Boilermakers",
+      "away_team": "USC Trojans",
+      "home_espnTeamId": "2509",
+      "away_espnTeamId": "30",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -2.5,
+        "awayPoint": 2.5,
+        "homePrice": -109,
+        "awayPrice": -111,
+        "total": 144.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -2.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -2.5,
+          "price": -105
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -2.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-purdue",
+        "awayTeamId": "team-usc",
+        "modelSpread": -1.1,
+        "edge": 1.4,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "836f799712f830b9b358c7b5be9b69ef",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "Wofford Terriers",
+      "away_team": "Tennessee Tech Golden Eagles",
+      "home_espnTeamId": "2747",
+      "away_espnTeamId": "2635",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 11.5,
+        "awayPoint": -11.5,
+        "homePrice": -113,
+        "awayPrice": -107,
+        "total": 173.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 11,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 11.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "betmgm",
+          "homePoint": 10.5,
+          "price": -118
+        }
+      },
+      "model": {
+        "homeTeamId": "team-wofford",
+        "awayTeamId": "team-tennessee-tech",
+        "modelSpread": 9.9,
+        "edge": -1.6,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "3e00f8daf5646955b7505f170fcb7e1a",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Bucknell Bison",
+      "away_team": "Colgate Raiders",
+      "home_espnTeamId": "2083",
+      "away_espnTeamId": "2142",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 2.5,
+        "awayPoint": -2.5,
+        "homePrice": -105,
+        "awayPrice": -115,
+        "total": 138.5,
+        "totalOverPrice": -109,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": 2.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": 3,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 2.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-bucknell",
+        "awayTeamId": "team-colgate",
+        "modelSpread": 5.9,
+        "edge": 3.4,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "ae9b64d0b616bb0978ab3a2382e9d788",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Cleveland St Vikings",
+      "away_team": "Wright St Raiders",
+      "home_espnTeamId": "325",
+      "away_espnTeamId": "2750",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 11.5,
+        "awayPoint": -11.5,
+        "homePrice": -109,
+        "awayPrice": -111,
+        "total": 149.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 11.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": 11.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "circasports",
+          "homePoint": 11,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-cleveland-st",
+        "awayTeamId": "team-wright-st",
+        "modelSpread": 11.4,
+        "edge": -0.1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "ce7908bac7412801597cebd56c3202ef",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Duquesne Dukes",
+      "away_team": "Davidson Wildcats",
+      "home_espnTeamId": "2184",
+      "away_espnTeamId": "2166",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 3.5,
+        "awayPoint": -3.5,
+        "homePrice": -107,
+        "awayPrice": -113,
+        "total": 136.5,
+        "totalOverPrice": -114,
+        "totalUnderPrice": -106
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 3.5,
+        "bestHome": {
+          "book": "williamhill_us",
+          "homePoint": 4,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 3.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-duquesne",
+        "awayTeamId": "team-davidson",
+        "modelSpread": 3.6,
+        "edge": 0.1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "c530b1b65a99ac9c576bb470de3571bd",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Dayton Flyers",
+      "away_team": "La Salle Explorers",
+      "home_espnTeamId": "2168",
+      "away_espnTeamId": "2325",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -10.5,
+        "awayPoint": 10.5,
+        "homePrice": -114,
+        "awayPrice": -106,
+        "total": 144.5,
+        "totalOverPrice": -111,
+        "totalUnderPrice": -109
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -10.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -10.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -11,
+          "price": -113
+        }
+      },
+      "model": {
+        "homeTeamId": "team-dayton",
+        "awayTeamId": "team-la-salle",
+        "modelSpread": -10.3,
+        "edge": 0.2,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "c2c9b60cd7575501352c9509eb74c523",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Detroit Mercy Titans",
+      "away_team": "Milwaukee Panthers",
+      "home_espnTeamId": "2174",
+      "away_espnTeamId": "270",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 2.5,
+        "awayPoint": -2.5,
+        "homePrice": -109,
+        "awayPrice": -111,
+        "total": 153.5,
+        "totalOverPrice": -113,
+        "totalUnderPrice": -107
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 2.5,
+        "bestHome": {
+          "book": "circasports",
+          "homePoint": 3,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 2.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-detroit-mercy",
+        "awayTeamId": "team-milwaukee",
+        "modelSpread": 2,
+        "edge": -0.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "b3c8f58056fd5598d4112165c6e6546b",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Fordham Rams",
+      "away_team": "Saint Louis Billikens",
+      "home_espnTeamId": "2230",
+      "away_espnTeamId": "139",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 5.5,
+        "awayPoint": -5.5,
+        "homePrice": -118,
+        "awayPrice": -102,
+        "total": 152.5,
+        "totalOverPrice": -116,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 5.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": 5.5,
+          "price": -112
+        },
+        "bestAway": {
+          "book": "circasports",
+          "homePoint": 4.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-fordham",
+        "awayTeamId": "team-saint-louis",
+        "modelSpread": 4.3,
+        "edge": -1.2,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "b6665af14fcd25831e00dfcdaa318476",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Fort Wayne Mastodons",
+      "away_team": "Robert Morris Colonials",
+      "home_espnTeamId": "2870",
+      "away_espnTeamId": "2523",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "homePrice": -111,
+        "awayPrice": -109,
+        "total": 137.5,
+        "totalOverPrice": -109,
+        "totalUnderPrice": -111
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -1.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -1.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -1.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-purdue-fort-wayne",
+        "awayTeamId": "team-robert-morris",
+        "modelSpread": -1.7,
+        "edge": -0.2,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "84b6cccc3ed513496d9f898f63022dbd",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "George Mason Patriots",
+      "away_team": "Richmond Spiders",
+      "home_espnTeamId": "2244",
+      "away_espnTeamId": "257",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -8.5,
+        "awayPoint": 8.5,
+        "homePrice": -116,
+        "awayPrice": -104,
+        "total": 142.5,
+        "totalOverPrice": -115,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -9,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -8.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -9,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-george-mason",
+        "awayTeamId": "team-richmond",
+        "modelSpread": -8,
+        "edge": 0.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "0edf66e5f69462706f2305a040983eba",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Oakland Golden Grizzlies",
+      "away_team": "Green Bay Phoenix",
+      "home_espnTeamId": "2473",
+      "away_espnTeamId": "2739",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -3.5,
+        "awayPoint": 3.5,
+        "homePrice": -104,
+        "awayPrice": -116,
+        "total": 150.5,
+        "totalOverPrice": -113,
+        "totalUnderPrice": -107
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -3,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -2.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -3.5,
+          "price": -116
+        }
+      },
+      "model": {
+        "homeTeamId": "team-oakland",
+        "awayTeamId": "team-green-bay",
+        "modelSpread": 0.6,
+        "edge": 4.1,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "0678f1aa2dd861b3b69bf765dbbe6d00",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Northern Kentucky Norse",
+      "away_team": "IUPUI Jaguars",
+      "home_espnTeamId": "94",
+      "away_espnTeamId": "85",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -2.5,
+        "awayPoint": 2.5,
+        "homePrice": -109,
+        "awayPrice": -111,
+        "total": 160.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -2.5,
+        "bestHome": {
+          "book": "betrivers",
+          "homePoint": -1.5,
+          "price": -129
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -2.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-northern-kentucky",
+        "awayTeamId": "team-iu-indy",
+        "modelSpread": -2,
+        "edge": 0.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "9ff8549dec644c513535e258297155bc",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Saint Joseph's Hawks",
+      "away_team": "Rhode Island Rams",
+      "home_espnTeamId": "2603",
+      "away_espnTeamId": "227",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -6.5,
+        "awayPoint": 6.5,
+        "homePrice": -114,
+        "awayPrice": -106,
+        "total": 141.5,
+        "totalOverPrice": -116,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -6.75,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -6.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -7,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-saint-josephs",
+        "awayTeamId": "team-rhode-island",
+        "modelSpread": -3.7,
+        "edge": 2.8,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "66b2e5d222ec90e82c91cf4d4666afd8",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "UNC Greensboro Spartans",
+      "away_team": "The Citadel Bulldogs",
+      "home_espnTeamId": "2430",
+      "away_espnTeamId": "2643",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -7.5,
+        "awayPoint": 7.5,
+        "homePrice": -104,
+        "awayPrice": -117,
+        "total": 141.5,
+        "totalOverPrice": -111,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -7,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -7,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -7.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-unc-greensboro",
+        "awayTeamId": "team-the-citadel",
+        "modelSpread": -5.6,
+        "edge": 1.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "b03bb31a8f8c5b7a9caa90957425dc63",
+      "commence_time": "2026-12-31T00:30:00Z",
+      "home_team": "Georgia Tech Yellow Jackets",
+      "away_team": "Duke Blue Devils",
+      "home_espnTeamId": "59",
+      "away_espnTeamId": "150",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 20.5,
+        "awayPoint": -20.5,
+        "homePrice": -117,
+        "awayPrice": -103,
+        "total": 154.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 20.25,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 20.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": 19.5,
+          "price": -120
+        }
+      },
+      "model": {
+        "homeTeamId": "team-georgia-tech",
+        "awayTeamId": "team-duke",
+        "modelSpread": 19.5,
+        "edge": -1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "ee61d6b96d1d5e521c6beed90d57b651",
+      "commence_time": "2026-12-31T00:30:00Z",
+      "home_team": "UAB Blazers",
+      "away_team": "Tulane Green Wave",
+      "home_espnTeamId": "5",
+      "away_espnTeamId": "2655",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -4.5,
+        "awayPoint": 4.5,
+        "homePrice": -115,
+        "awayPrice": -105,
+        "total": 150.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -4.75,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -4.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-uab",
+        "awayTeamId": "team-tulane",
+        "modelSpread": -3.9,
+        "edge": 0.6,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "24bb824262934fb60ea4fce713f4be38",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "Arkansas-Little Rock Trojans",
+      "away_team": "Stetson Hatters",
+      "home_espnTeamId": "2031",
+      "away_espnTeamId": "56",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -8.5,
+        "awayPoint": 8.5,
+        "homePrice": -109,
+        "awayPrice": -111,
+        "total": 156.5,
+        "totalOverPrice": -113,
+        "totalUnderPrice": -107
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -8.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -8.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -8.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-little-rock",
+        "awayTeamId": "team-stetson",
+        "modelSpread": -4.5,
+        "edge": 4,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "b6f65630e4960c711e5b181abe56a337",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "Wisconsin Badgers",
+      "away_team": "Colorado St Rams",
+      "home_espnTeamId": "275",
+      "away_espnTeamId": "36",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -10.5,
+        "awayPoint": 10.5,
+        "homePrice": -112,
+        "awayPrice": -108,
+        "total": 148.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -10.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -10.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "bovada",
+          "homePoint": -11,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-wisconsin",
+        "awayTeamId": "team-colorado-st",
+        "modelSpread": -7.8,
+        "edge": 2.7,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "05df6f0820408b5569146323c81e0bbf",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "Loyola (Chi) Ramblers",
+      "away_team": "GW Revolutionaries",
+      "home_espnTeamId": "2350",
+      "away_espnTeamId": "45",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 4.5,
+        "awayPoint": -4.5,
+        "homePrice": -113,
+        "awayPrice": -107,
+        "total": 141.5,
+        "totalOverPrice": -113,
+        "totalUnderPrice": -107
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 4.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": 4.5,
+          "price": -113
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": 4,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-loyola-chicago",
+        "awayTeamId": "team-george-washington",
+        "modelSpread": 4.7,
+        "edge": 0.2,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "7597e7ce31ae87b2bdb91812e87cfaf6",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "Georgetown Hoyas",
+      "away_team": "Xavier Musketeers",
+      "home_espnTeamId": "46",
+      "away_espnTeamId": "2752",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -109,
+        "awayPrice": -111,
+        "total": 158.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 1.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-georgetown",
+        "awayTeamId": "team-xavier",
+        "modelSpread": 2,
+        "edge": 0.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "d97bd6e3adb2652a3e83ae69b18e92bb",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Louisville Cardinals",
+      "home_espnTeamId": "259",
+      "away_espnTeamId": "97",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -113,
+        "awayPrice": -107,
+        "total": 146.5,
+        "totalOverPrice": -115,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 1.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": 1,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-virginia-tech",
+        "awayTeamId": "team-louisville",
+        "modelSpread": -0.4,
+        "edge": -1.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "a84c7be9c69125bf8407245768bb0ea5",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "Tulsa Golden Hurricane",
+      "away_team": "South Florida Bulls",
+      "home_espnTeamId": "202",
+      "away_espnTeamId": "58",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -3.5,
+        "awayPoint": 3.5,
+        "homePrice": -114,
+        "awayPrice": -106,
+        "total": 156.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -3.75,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -3.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -4,
+          "price": -112
+        }
+      },
+      "model": {
+        "homeTeamId": "team-tulsa",
+        "awayTeamId": "team-south-florida",
+        "modelSpread": -4,
+        "edge": -0.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "21e3ee7b8471f99224a410b92d4d22c8",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "St. Bonaventure Bonnies",
+      "away_team": "VCU Rams",
+      "home_espnTeamId": "179",
+      "away_espnTeamId": "2670",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": 6.5,
+        "awayPoint": -6.5,
+        "homePrice": -116,
+        "awayPrice": -104,
+        "total": 146.5,
+        "totalOverPrice": -113,
+        "totalUnderPrice": -107
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 6,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 6.5,
+          "price": -114
+        },
+        "bestAway": {
+          "book": "betrivers",
+          "homePoint": 5.5,
+          "price": -121
+        }
+      },
+      "model": {
+        "homeTeamId": "team-st-bonaventure",
+        "awayTeamId": "team-vcu",
+        "modelSpread": 3.2,
+        "edge": -3.3,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "05fba81f657a7476a1c21368034063a0",
+      "commence_time": "2026-12-31T02:00:00Z",
+      "home_team": "SIU-Edwardsville Cougars",
+      "away_team": "Lindenwood Lions",
+      "home_espnTeamId": "2565",
+      "away_espnTeamId": "2815",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -113,
+        "awayPrice": -107,
+        "total": 138.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -5.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -5.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "bovada",
+          "homePoint": -6,
+          "price": -105
+        }
+      },
+      "model": {
+        "homeTeamId": "team-siu-edwardsville",
+        "awayTeamId": "team-lindenwood",
+        "modelSpread": -4,
+        "edge": 1.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "fdb88538dbdb99b3b20d4597662d98dc",
+      "commence_time": "2026-12-31T02:00:00Z",
+      "home_team": "Tenn-Martin Skyhawks",
+      "away_team": "Morehead St Eagles",
+      "home_espnTeamId": "2630",
+      "away_espnTeamId": "2413",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -10.5,
+        "awayPoint": 10.5,
+        "homePrice": -101,
+        "awayPrice": -119,
+        "total": 142.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -10,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -9.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -10.5,
+          "price": -119
+        }
+      },
+      "model": {
+        "homeTeamId": "team-tennessee-martin",
+        "awayTeamId": "team-morehead-st",
+        "modelSpread": -7.6,
+        "edge": 2.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "4ef7ef261aba132dfaba7102a485ae99",
+      "commence_time": "2026-12-31T02:30:00Z",
+      "home_team": "Memphis Tigers",
+      "away_team": "East Carolina Pirates",
+      "home_espnTeamId": "235",
+      "away_espnTeamId": "151",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-30T15:51:36Z",
+        "homePoint": -18.5,
+        "awayPoint": 18.5,
+        "homePrice": -105,
+        "awayPrice": -115,
+        "total": 157.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -18,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -17.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -18.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-memphis",
+        "awayTeamId": "team-east-carolina",
+        "modelSpread": -17.4,
+        "edge": 1.1,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
