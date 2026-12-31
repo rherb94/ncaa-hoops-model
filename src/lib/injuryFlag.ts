@@ -104,7 +104,7 @@ export function applyInjuryFlag(
       signal: "INJURY",
       note:
         `Key player out on the side the model likes — ${pickedName}: ${pickedOut.map(describe).join(", ")}. ` +
-        `The ratings still count him and the line likely already reflects the absence, so this isn't a play and isn't tracked.`,
+        `The ratings still count that player and the line likely already reflects the absence, so this isn't a play and isn't tracked.`,
       out,
     };
   }
