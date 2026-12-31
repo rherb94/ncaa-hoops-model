@@ -110,10 +110,17 @@ export async function fetchAvailabilityReports(
         counts.push(`${conference} HTTP ${res.status}`);
         continue;
       }
-      const found = parseAvailabilityFeed(await res.json(), conference);
+      const text = await res.text();
+      let json: unknown = null;
+      try { json = JSON.parse(text); } catch { counts.push(`${conference} non-JSON(${text.length}b)`); continue; }
+      const found = parseAvailabilityFeed(json, conference);
       const today = found.filter((t) => !t.gameDate || t.gameDate === date);
       all.push(...today);
-      counts.push(`${conference} ${today.length}`);
+      // today's teams / all teams found / bytes, plus the game dates seen — so an
+      // empty feed can be told apart from a format the parser doesn't recognize.
+      const dates = [...new Set(found.map((t) => t.gameDate ?? "?"))].slice(0, 4).join("|");
+      counts.push(`${conference} ${today.length}/${found.length}/${text.length}b${dates ? ` [${dates}]` : ""}`);
+      if (text.length > 20 && !found.length) log(`  ${conference} unparsed sample: ${text.slice(0, 300)}`);
     } catch (err) {
       counts.push(`${conference} error`);
       log(`  availability feed ${conference}: ${(err as Error)?.message ?? err}`);
