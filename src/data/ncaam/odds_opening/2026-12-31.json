@@ -1590,8 +1590,8 @@
       "model": {
         "homeTeamId": "team-gonzaga",
         "awayTeamId": "team-cornell",
-        "modelSpread": -26.2,
-        "edge": 6.3,
+        "modelSpread": -26.1,
+        "edge": 6.4,
         "signal": "CAUTION"
       }
     },
