@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-31",
+  "captured_at": "2026-12-31T15:51:54.039Z",
+  "ratings_updated_at": "2026-12-31T09:01:40.629Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "74d55d760fa01449a948b2394e5f9b75",
+      "commence_time": "2026-12-31T17:00:00Z",
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Florida Gators",
+      "home_espnTeamId": "158",
+      "away_espnTeamId": "57",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-31T15:51:08Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -105,
+        "awayPrice": -115,
+        "total": 47.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 1.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 2.5,
+          "price": -114
+        },
+        "bestAway": {
+          "book": "williamhill_us",
+          "homePoint": 1.5,
+          "price": -113
+        }
+      },
+      "model": {
+        "homeTeamId": "team-nebraska",
+        "awayTeamId": "team-florida",
+        "modelSpread": -2.9,
+        "edge": -4.4,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "commence_time": "2026-12-31T19:00:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "SMU Mustangs",
+      "home_espnTeamId": "26",
+      "away_espnTeamId": "2567",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-31T15:51:08Z",
+        "homePoint": -10.5,
+        "awayPoint": 10.5,
+        "homePrice": -108,
+        "awayPrice": -112,
+        "total": 49.5,
+        "totalOverPrice": -105,
+        "totalUnderPrice": -115
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -10.5,
+        "bestHome": {
+          "book": "circasports",
+          "homePoint": -10,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -10.5,
+          "price": -106
+        }
+      },
+      "model": {
+        "homeTeamId": "team-ucla",
+        "awayTeamId": "team-smu",
+        "modelSpread": -7.7,
+        "edge": 2.8,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "6fb5560b2b032d7240a494cbc5000df2",
+      "commence_time": "2026-12-31T20:45:00Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "USC Trojans",
+      "home_espnTeamId": "145",
+      "away_espnTeamId": "30",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-31T15:51:08Z",
+        "homePoint": -6,
+        "awayPoint": 6,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 69.5,
+        "totalOverPrice": -110,
+        "totalUnderPrice": -110
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -6,
+        "bestHome": {
+          "book": "betrivers",
+          "homePoint": -5.5,
+          "price": -113
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -6.5,
+          "price": -114
+        }
+      },
+      "model": {
+        "homeTeamId": "team-ole-miss",
+        "awayTeamId": "team-usc",
+        "modelSpread": 0,
+        "edge": 6,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "ed40f38985b21820efafde652ce12530",
+      "commence_time": "2027-01-01T00:30:00Z",
+      "home_team": "Missouri Tigers",
+      "away_team": "Baylor Bears",
+      "home_espnTeamId": "142",
+      "away_espnTeamId": "239",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": true,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2026-12-31T15:51:08Z",
+        "homePoint": -2.5,
+        "awayPoint": 2.5,
+        "homePrice": -115,
+        "awayPrice": -105,
+        "total": 44.5,
+        "totalOverPrice": -112,
+        "totalUnderPrice": -108
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": -2.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -2.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -2.5,
+          "price": 100
+        }
+      },
+      "model": {
+        "homeTeamId": "team-missouri",
+        "awayTeamId": "team-baylor",
+        "modelSpread": -1.4,
+        "edge": 1.1,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
