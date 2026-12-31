@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-31",
+  "last_updated": "2026-12-31T16:16:04.196Z",
+  "snapshot_times": [
+    "2026-12-31T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "74d55d760fa01449a948b2394e5f9b75",
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Florida Gators",
+      "commence_time": "2026-12-31T17:00:00Z",
+      "homePoint": 1.5,
+      "awayPoint": -1.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-31T16:15:36Z"
+    },
+    {
+      "oddsEventId": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "home_team": "UCLA Bruins",
+      "away_team": "SMU Mustangs",
+      "commence_time": "2026-12-31T19:00:00Z",
+      "homePoint": -10.5,
+      "awayPoint": 10.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-31T16:15:36Z"
+    },
+    {
+      "oddsEventId": "6fb5560b2b032d7240a494cbc5000df2",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "USC Trojans",
+      "commence_time": "2026-12-31T20:45:00Z",
+      "homePoint": -6,
+      "awayPoint": 6,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-31T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ed40f38985b21820efafde652ce12530",
+      "home_team": "Missouri Tigers",
+      "away_team": "Baylor Bears",
+      "commence_time": "2027-01-01T00:30:00Z",
+      "homePoint": -2.5,
+      "awayPoint": 2.5,
+      "book": "draftkings",
+      "snapshotTime": "2026-12-31T16:15:36Z"
+    }
+  ]
+}
