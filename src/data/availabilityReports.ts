@@ -1,10 +1,11 @@
 // src/data/availabilityReports.ts
 //
 // Official conference player availability reports, as published by HD
-// Intelligence (the NCAA's and several conferences' reporting provider) on the
-// public pages at par.hdintelligence-app.com — the same JSON those pages load,
-// no key required. Required for conference games in these leagues; empty
-// ("{}") on days with no conference games.
+// Intelligence (the reporting provider behind theacc.com's and other
+// conferences' availability pages). Reads the same public, unauthenticated
+// endpoint those pages use: POST app.hdintelligence.com/api/get-publish-public
+// { sport, organization, conference }. On days without reports it returns
+// { _nextReportDate }. Reports cover conference games only.
 //
 // Each feed returns an object of reports; a report has footer.date (game date,
 // YYYY-MM-DD) and games[] — one entry per team with teamName and rows[] of
@@ -12,30 +13,19 @@
 // little differently, so the parser walks the JSON for any { teamName, <array
 // of { name, status }> } rather than assuming one exact shape.
 
-const BASE = "https://par.hdintelligence-app.com";
+const BASE = "https://app.hdintelligence.com";
 
-const FEEDS: Record<"mbb" | "wbb", Record<string, string>> = {
-  mbb: {
-    SEC: "/api/PV8l!c$3Cmbb",
-    ACC: "/api/PV8l!c@Cmbb",
-    "Big Ten": "/api/53PV8lI$h8!0mbb",
-    "Big 12": "/api/53PV8lI$h8!2mbb",
-    "Big East": "/api/53PV8lI$h8Embb",
-    "Atlantic 10": "/api/53PV8lI$hA!0mbb",
-    "Missouri Valley": "/api/53PV8lI$hmVcmbb",
-    NCAA: "/api/ncaa-publish-mbb",
-  },
-  wbb: {
-    SEC: "/api/PV8l!c$3Cwbb",
-    ACC: "/api/PV8l!c@Cwbb",
-    "Big Ten": "/api/53PV8lI$h8!0wbb",
-    "Big 12": "/api/53PV8lI$h8!2wbb",
-    "Big East": "/api/53PV8lI$h8Ewbb",
-    "Atlantic 10": "/api/53PV8lI$hA!0wbb",
-    "Missouri Valley": "/api/53PV8lI$hmVcwbb",
-    NCAA: "/api/ncaa-publish-wbb",
-  },
-};
+// Conference codes as the reporting app itself uses them (from its code and
+// confirmed against the live endpoint on 2026-12-31: ACC, SEC, MVC and
+// American answered; the rest are listed in the app and tried each run — a
+// 400 just means that code isn't valid and is logged, not fatal).
+const CONFERENCES = [
+  "ACC", "SEC", "B12", "BE", "A10", "MVC", "American", "MWC", "Pac 12", "WCC",
+  "ASUN", "America East", "Big Sky", "Big South", "Big West", "CAA", "CUSA",
+  "Horizon League", "Ivy League", "MAC", "Ohio Valley", "Patriot League",
+  "SoCon", "Summit League", "Sun Belt", "WAC", "B10",
+];
+const SPORT = { mbb: "Men's Basketball", wbb: "Women's Basketball" } as const;
 
 export type ReportedPlayer = { name: string; jersey: string | null; status: string };
 export type TeamReport = {
@@ -86,6 +76,23 @@ function collect(node: any, conference: string, ctx: { date: string | null; type
 }
 /* eslint-enable @typescript-eslint/no-explicit-any */
 
+/* eslint-disable @typescript-eslint/no-explicit-any -- untyped third-party JSON */
+function firstRow(node: any): unknown {
+  if (!node || typeof node !== "object") return null;
+  if (Array.isArray(node.rows) && node.rows.length) {
+    const r = node.rows[0];
+    return r && typeof r === "object"
+      ? Object.fromEntries(Object.entries(r).map(([k, v]) => [k, typeof v === "string" && v.length > 60 ? v.slice(0, 20) + "…" : v]))
+      : r;
+  }
+  for (const v of Object.values(node)) {
+    const hit = firstRow(v);
+    if (hit) return hit;
+  }
+  return null;
+}
+/* eslint-enable @typescript-eslint/no-explicit-any */
+
 /** Team reports found anywhere in one feed's JSON. */
 export function parseAvailabilityFeed(json: unknown, conference: string): TeamReport[] {
   const out: TeamReport[] = [];
@@ -101,31 +108,43 @@ export async function fetchAvailabilityReports(
 ): Promise<TeamReport[]> {
   const all: TeamReport[] = [];
   const counts: string[] = [];
-  for (const [conference, path] of Object.entries(FEEDS[gender])) {
-    try {
-      const res = await fetch(BASE + path, {
-        headers: { accept: "application/json", "user-agent": "ncaam-model/1.0 (personal project)" },
-      });
-      if (!res.ok) {
-        counts.push(`${conference} HTTP ${res.status}`);
-        continue;
+  let rowSampleLogged = false;
+  await Promise.all(
+    CONFERENCES.map(async (conference) => {
+      try {
+        const res = await fetch(`${BASE}/api/get-publish-public`, {
+          method: "POST",
+          headers: {
+            "content-type": "application/json",
+            accept: "application/json",
+            "user-agent": "ncaam-model/1.0 (personal project)",
+          },
+          body: JSON.stringify({ sport: SPORT[gender], organization: conference, conference }),
+        });
+        if (!res.ok) {
+          if (res.status !== 400) counts.push(`${conference} HTTP ${res.status}`);
+          return; // 400 = not a valid code for this sport
+        }
+        const json = (await res.json()) as Record<string, unknown>;
+        const found = parseAvailabilityFeed(json, conference);
+        const today = found.filter((t) => !t.gameDate || t.gameDate === date);
+        all.push(...today);
+        const dates = [...new Set(found.map((t) => t.gameDate ?? "?"))].join("|");
+        counts.push(`${conference} ${today.length}/${found.length}${dates ? ` [${dates}]` : ""}`);
+        // Show one raw player row the first time, to confirm the row format.
+        if (!rowSampleLogged) {
+          const row = firstRow(json);
+          if (row) {
+            rowSampleLogged = true;
+            log(`  sample report row (${conference}): ${JSON.stringify(row).slice(0, 300)}`);
+          }
+        }
+      } catch (err) {
+        counts.push(`${conference} error`);
+        log(`  availability feed ${conference}: ${(err as Error)?.message ?? err}`);
       }
-      const text = await res.text();
-      let json: unknown = null;
-      try { json = JSON.parse(text); } catch { counts.push(`${conference} non-JSON(${text.length}b)`); continue; }
-      const found = parseAvailabilityFeed(json, conference);
-      const today = found.filter((t) => !t.gameDate || t.gameDate === date);
-      all.push(...today);
-      // today's teams / all teams found / bytes, plus the game dates seen — so an
-      // empty feed can be told apart from a format the parser doesn't recognize.
-      const dates = [...new Set(found.map((t) => t.gameDate ?? "?"))].slice(0, 4).join("|");
-      counts.push(`${conference} ${today.length}/${found.length}/${text.length}b${dates ? ` [${dates}]` : ""}`);
-      if (text.length > 20 && !found.length) log(`  ${conference} unparsed sample: ${text.slice(0, 300)}`);
-    } catch (err) {
-      counts.push(`${conference} error`);
-      log(`  availability feed ${conference}: ${(err as Error)?.message ?? err}`);
-    }
-  }
-  log(`Availability reports (${gender}, ${date}): ${counts.join(", ")}`);
+    })
+  );
+  log(`Availability reports (${gender}, ${date}): ${counts.sort().join(", ") || "no valid feeds"}`);
   return all;
 }
