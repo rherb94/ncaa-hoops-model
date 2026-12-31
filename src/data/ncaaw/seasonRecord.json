@@ -1,33 +1,33 @@
 {
   "league": "ncaaw",
   "season_start": "2026-11-01",
-  "updated_at": "2026-12-30T14:12:28.042Z",
-  "days_tracked": 43,
+  "updated_at": "2026-12-31T07:32:52.415Z",
+  "days_tracked": 44,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-29",
-  "total_picks": 28,
-  "decided": 28,
-  "wins": 14,
+  "last_date": "2026-12-30",
+  "total_picks": 30,
+  "decided": 30,
+  "wins": 16,
   "losses": 14,
   "pushes": 0,
-  "win_pct": 50,
-  "units": -1.26,
-  "roi_pct": -4.5,
+  "win_pct": 53,
+  "units": 0.52,
+  "roi_pct": 1.7,
   "plays": {
-    "wins": 14,
+    "wins": 16,
     "losses": 14,
     "pushes": 0,
-    "units": -1.26,
-    "roi_pct": -4.5,
-    "win_pct": 50
+    "units": 0.52,
+    "roi_pct": 1.7,
+    "win_pct": 53.3
   },
   "lean": {
-    "wins": 8,
+    "wins": 10,
     "losses": 10,
     "pushes": 0,
-    "units": -2.7,
-    "roi_pct": -15,
-    "win_pct": 44.4
+    "units": -0.92,
+    "roi_pct": -4.6,
+    "win_pct": 50
   },
   "strong": {
     "wins": 6,
@@ -46,17 +46,17 @@
     "win_pct": null
   },
   "underdog": {
-    "wins": 14,
+    "wins": 16,
     "losses": 14,
     "pushes": 0,
-    "units": -1.26,
-    "roi_pct": -4.5,
-    "win_pct": 50
+    "units": 0.52,
+    "roi_pct": 1.7,
+    "win_pct": 53.3
   },
   "all_games": {
-    "wins": 53,
-    "losses": 52,
-    "win_pct": 50.5
+    "wins": 55,
+    "losses": 56,
+    "win_pct": 49.5
   },
   "caution": {
     "wins": 19,
@@ -69,7 +69,7 @@
     "win_pct": null
   },
   "avg_clv": 0,
-  "clv_games": 26,
+  "clv_games": 28,
   "pending": 0,
   "daily": [
     {
@@ -672,6 +672,20 @@
         "losses": 14,
         "pushes": 0,
         "units": -1.26
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "plays": 2,
+      "wins": 2,
+      "losses": 0,
+      "pushes": 0,
+      "units": 1.78,
+      "cumulative": {
+        "wins": 16,
+        "losses": 14,
+        "pushes": 0,
+        "units": 0.52
       }
     }
   ]
