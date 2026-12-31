@@ -1,74 +1,223 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2026-12-31T17:39:40.970Z",
-  "source": "espn game summaries",
+  "fetched_at": "2026-12-31T18:03:57.472Z",
+  "source": "espn game summaries + official availability reports (44 teams)",
   "teams": {
     "2": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5239095",
+          "name": "Sira Thienou",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5326631",
+          "name": "Eva Garabadian",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5312725",
+          "name": "Zahara Bishop",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 10,
+          "points": 2.5,
+          "games": 8
+        },
+        {
+          "id": "5174258",
+          "name": "Savannah Scott",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 10.071428,
+          "points": 3.2142856,
+          "games": 14
+        }
+      ]
     },
     "6": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "8": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5454827",
+          "name": "Allannah Orsby",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5454828",
+          "name": "Julija Matic",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5454829",
+          "name": "Adriana Reijnen",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5311855",
+          "name": "Grace McCallop",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 17.777779,
+          "points": 4.7777777,
+          "games": 9
+        },
+        {
+          "id": "5311720",
+          "name": "Aisha Hassan",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
     },
     "13": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "16": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "24": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5457639",
+          "name": "Jordyn Wheeler",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "25": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5178591",
+          "name": "Anastasia Drosouni",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 3.5,
+          "points": 0,
+          "games": 2
+        }
+      ]
     },
     "27": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "28": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "41": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "52": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5456850",
+          "name": "Chamiah Francis",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5106202",
+          "name": "Ice Brady",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "56": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "57": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Ja'Niya Broome",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        },
+        {
+          "id": null,
+          "name": "Bailey Harris",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        },
+        {
+          "id": null,
+          "name": "Maja Bigovic",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        }
+      ]
     },
     "59": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5312005",
+          "name": "Leyre Urdiain",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": 13.833333,
+          "points": 5.5,
+          "games": 6
+        }
+      ]
     },
     "61": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Alanna Beckham",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        },
+        {
+          "id": null,
+          "name": "Faith Wylder",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        }
+      ]
     },
     "68": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "70": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "79": {
@@ -80,19 +229,41 @@
       "players": []
     },
     "87": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5457125",
+          "name": "Isabella Sangha",
+          "status": "Probable",
+          "detail": "ACC availability report (Initial)"
+        },
+        {
+          "id": "5457127",
+          "name": "Jenica Lewis",
+          "status": "Questionable",
+          "detail": "ACC availability report (Initial)"
+        },
+        {
+          "id": "5457128",
+          "name": "Amari Byles",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 13,
+          "points": 2,
+          "games": 3
+        }
+      ]
     },
     "88": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "91": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "93": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "94": {
@@ -100,108 +271,413 @@
       "players": []
     },
     "96": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Dominika Paurova",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        }
+      ]
     },
     "97": {
       "updated_at": "2026-12-31T15:51:43.550Z",
       "players": []
     },
     "99": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Meghan Yarnevich",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Chloe Larry",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
     },
     "103": {
       "updated_at": "2026-12-31T15:51:43.550Z",
       "players": []
     },
     "142": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Cecilie Brandimore",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Averi Kroenke",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Reka Toman",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
     },
     "145": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5455514",
+          "name": "Charleen Hudson",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "4898941",
+          "name": "Emily Howard",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "4682955",
+          "name": "Talaysia Cooper",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 25.785715,
+          "points": 14.928572,
+          "games": 14
+        }
+      ]
     },
     "147": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "149": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "150": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5174407",
+          "name": "Jadyn Donovan",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 11.375,
+          "points": 1.375,
+          "games": 8
+        }
+      ]
     },
     "152": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5456864",
+          "name": "Annsley Trivette",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": 12.6,
+          "points": 6.6,
+          "games": 5
+        }
+      ]
     },
     "153": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5312434",
+          "name": "Gabby White",
+          "status": "Questionable",
+          "detail": "ACC availability report (Initial)"
+        },
+        {
+          "id": "5175811",
+          "name": "Achol Akot",
+          "status": "Questionable",
+          "detail": "ACC availability report (Initial)"
+        },
+        {
+          "id": "5175935",
+          "name": "Chloe Clardy",
+          "status": "Questionable",
+          "detail": "ACC availability report (Initial)"
+        },
+        {
+          "id": "5174425",
+          "name": "Ciera Toomey",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "154": {
       "updated_at": "2026-12-31T17:39:40.970Z",
       "players": []
     },
     "160": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "183": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "201": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Keeley Parks",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Daffa Cissoko",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
     },
     "202": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5462412",
+          "name": "Camryn Schmidt",
+          "status": "Out",
+          "detail": "American availability report (Game Day)",
+          "minutes": 3,
+          "points": 0,
+          "games": 1
+        },
+        {
+          "id": "5109404",
+          "name": "Teresa Seppala",
+          "status": "Out",
+          "detail": "American availability report (Game Day)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5315154",
+          "name": "Gina Nikola Pirjak",
+          "status": "Out",
+          "detail": "American availability report (Game Day)",
+          "minutes": 25.166666,
+          "points": 8.416667,
+          "games": 12
+        }
+      ]
     },
     "221": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5241477",
+          "name": "CeCe Legaspi",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5177757",
+          "name": "Ande'a Cherisier",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": 9.888889,
+          "points": 5,
+          "games": 9
+        },
+        {
+          "id": "5174728",
+          "name": "Alancia Ramsey",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": 28.2,
+          "points": 10.1,
+          "games": 10
+        }
+      ]
     },
     "228": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5238275",
+          "name": "Morgan Miller",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5456845",
+          "name": "Julia Scott",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 16.3125,
+          "points": 6.625,
+          "games": 16
+        }
+      ]
     },
     "233": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "235": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5460087",
+          "name": "Seda Gabrielyan",
+          "status": "Out",
+          "detail": "American availability report (Game Day)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "238": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5455536",
+          "name": "Sther Ubaka",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5311548",
+          "name": "Monique Williams",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5174269",
+          "name": "Aalyah Del Rosario",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "245": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Vanessa Saidu",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        },
+        {
+          "id": null,
+          "name": "Ibifaa Azogu",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        },
+        {
+          "id": null,
+          "name": "Essence Cody",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        },
+        {
+          "id": null,
+          "name": "Gianna Gentry",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        }
+      ]
     },
     "251": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5455528",
+          "name": "Lizzy Spaight",
+          "status": "Out",
+          "detail": "SEC availability report (Game Day)",
+          "minutes": 12.461538,
+          "points": 3.7692308,
+          "games": 13
+        },
+        {
+          "id": "5174415",
+          "name": "Jada Bediako",
+          "status": "Exempt",
+          "detail": "SEC availability report (Game Day)"
+        }
+      ]
     },
     "253": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "258": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5457677",
+          "name": "Emilie Brzonova",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 17.444445,
+          "points": 2.4444444,
+          "games": 9
+        },
+        {
+          "id": "4698733",
+          "name": "Tabitha Amanze",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "259": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "4683000",
+          "name": "Carleigh Wenzel",
+          "status": "Out",
+          "detail": "ACC availability report (Game Day)",
+          "minutes": 26.571428,
+          "points": 15.571428,
+          "games": 7
+        },
+        {
+          "id": "5311571",
+          "name": "Lauren Hurst",
+          "status": "Exempt",
+          "detail": "ACC availability report (Game Day)"
+        }
+      ]
     },
     "261": {
       "updated_at": "2026-12-31T17:39:40.970Z",
@@ -216,19 +692,26 @@
       "players": []
     },
     "279": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "282": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Jazelle Young",
+          "status": "Exempt",
+          "detail": "MVC availability report (Game Day)"
+        }
+      ]
     },
     "288": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "290": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "292": {
@@ -236,27 +719,27 @@
       "players": []
     },
     "294": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "295": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "299": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "300": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "301": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "309": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "311": {
@@ -264,67 +747,117 @@
       "players": []
     },
     "324": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "325": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "331": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "333": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5240762",
+          "name": "Mykelle Richards",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 15.307693,
+          "points": 8.923077,
+          "games": 13
+        },
+        {
+          "id": "5247469",
+          "name": "Rickell Brown",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5239975",
+          "name": "Paris Bradley",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "339": {
       "updated_at": "2026-12-31T17:39:40.970Z",
       "players": []
     },
     "344": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Ludovica Sammartino",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Andrea Flores",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Arianny Francisco de Oliveira",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Bella Phifer",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
     },
     "357": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "399": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "526": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2000": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2026": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2031": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2046": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2066": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2110": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2172": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2174": {
@@ -332,59 +865,87 @@
       "players": []
     },
     "2197": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2198": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2239": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2247": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2277": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2287": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5459377",
+          "name": "Ella Mason",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5242016",
+          "name": "Morgan Bruno",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5459379",
+          "name": "Madison Young",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": 4,
+          "points": 0.6666667,
+          "games": 6
+        }
+      ]
     },
     "2320": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2348": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2349": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2351": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2377": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2378": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2390": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2433": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2443": {
@@ -392,39 +953,49 @@
       "players": []
     },
     "2447": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2453": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2454": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2458": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2459": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2460": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5459437",
+          "name": "Callie Oakland",
+          "status": "Out",
+          "detail": "MVC availability report (Game Day)",
+          "minutes": 5.6,
+          "points": 1.1,
+          "games": 10
+        }
+      ]
     },
     "2463": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2464": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2466": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2473": {
@@ -432,15 +1003,15 @@
       "players": []
     },
     "2492": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2501": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2502": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2507": {
@@ -448,7 +1019,7 @@
       "players": []
     },
     "2511": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2523": {
@@ -456,27 +1027,27 @@
       "players": []
     },
     "2539": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2540": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2541": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2545": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2546": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2547": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2567": {
@@ -484,47 +1055,76 @@
       "players": []
     },
     "2572": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2579": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Kaeli Wynn",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Adhel Tac",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Kelsi Andrews",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
     },
     "2608": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2617": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2627": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2633": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
-      "players": []
+      "updated_at": "2026-12-31T18:03:57.472Z",
+      "players": [
+        {
+          "id": "5239906",
+          "name": "Avery Mills",
+          "status": "Out",
+          "detail": "SEC availability report (Game Day)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
     },
     "2634": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2692": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2697": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2698": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2739": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2750": {
@@ -532,15 +1132,15 @@
       "players": []
     },
     "2752": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2754": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2803": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2837": {
@@ -548,7 +1148,7 @@
       "players": []
     },
     "2856": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2870": {
@@ -560,15 +1160,15 @@
       "players": []
     },
     "2934": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "3084": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "3101": {
-      "updated_at": "2026-12-31T17:39:40.970Z",
+      "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     }
   }

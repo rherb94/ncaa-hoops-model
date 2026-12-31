@@ -261,7 +261,8 @@
         "awayTeamId": "team-virginia-tech",
         "modelSpread": 8.7,
         "edge": -3.8,
-        "signal": "LEAN"
+        "signal": "INJURY",
+        "injuryNote": "Key player out on the side the model likes — Pittsburgh Panthers: Alancia Ramsey (28 mpg, 10.1 ppg). The ratings still count him and the line likely already reflects the absence, so this isn't a play and isn't tracked."
       }
     },
     {
@@ -636,7 +637,8 @@
         "awayTeamId": "team-oklahoma",
         "modelSpread": 2.9,
         "edge": -3.6,
-        "signal": "LEAN"
+        "signal": "INJURY",
+        "injuryNote": "Key player out on the side the model likes — Ole Miss Rebels: Talaysia Cooper (26 mpg, 14.9 ppg). The ratings still count him and the line likely already reflects the absence, so this isn't a play and isn't tracked."
       }
     },
     {
