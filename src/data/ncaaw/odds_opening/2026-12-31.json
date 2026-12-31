@@ -303,8 +303,8 @@
       "model": {
         "homeTeamId": "team-florida",
         "awayTeamId": "team-kentucky",
-        "modelSpread": 10.7,
-        "edge": -9.8,
+        "modelSpread": 10.8,
+        "edge": -9.7,
         "signal": "CAUTION"
       }
     },
@@ -592,8 +592,8 @@
       "model": {
         "homeTeamId": "team-virginia",
         "awayTeamId": "team-duke",
-        "modelSpread": 10.1,
-        "edge": -4.4,
+        "modelSpread": 10,
+        "edge": -4.5,
         "signal": "LEAN"
       }
     },
@@ -638,7 +638,7 @@
         "modelSpread": 2.9,
         "edge": -3.6,
         "signal": "INJURY",
-        "injuryNote": "Key player out on the side the model likes — Ole Miss Rebels: Talaysia Cooper (26 mpg, 14.9 ppg). The ratings still count him and the line likely already reflects the absence, so this isn't a play and isn't tracked."
+        "injuryNote": "Key player out on the side the model likes — Ole Miss Rebels: Talaysia Cooper (26 mpg, 14.9 ppg). The ratings still count that player and the line likely already reflects the absence, so this isn't a play and isn't tracked."
       }
     },
     {
