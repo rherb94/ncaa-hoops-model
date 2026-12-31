@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2026-12-31T20:04:24.371Z",
+  "fetched_at": "2026-12-31T21:31:13.085Z",
   "source": "espn game summaries + official availability reports (46 teams)",
   "teams": {
     "2": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5239095",
@@ -42,11 +42,11 @@
       ]
     },
     "6": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "8": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5454827",
@@ -84,7 +84,7 @@
       ]
     },
     "13": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "16": {
@@ -92,13 +92,13 @@
       "players": []
     },
     "24": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5457639",
           "name": "Jordyn Wheeler",
           "status": "Out",
-          "detail": "ACC availability report (Initial)",
+          "detail": "ACC availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -106,7 +106,7 @@
       ]
     },
     "25": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5178591",
@@ -120,15 +120,15 @@
       ]
     },
     "27": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "28": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "41": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5239593",
@@ -239,7 +239,7 @@
       "players": []
     },
     "87": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5457128",
@@ -253,7 +253,7 @@
       ]
     },
     "88": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "91": {
@@ -261,7 +261,7 @@
       "players": []
     },
     "93": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "94": {
@@ -284,7 +284,7 @@
       "players": []
     },
     "99": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": null,
@@ -328,7 +328,7 @@
       ]
     },
     "145": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5455514",
@@ -354,7 +354,7 @@
       ]
     },
     "147": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "149": {
@@ -362,7 +362,7 @@
       "players": []
     },
     "150": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5174407",
@@ -390,31 +390,31 @@
       ]
     },
     "153": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5312434",
           "name": "Gabby White",
-          "status": "Questionable",
-          "detail": "ACC availability report (Initial)"
+          "status": "Game Time Decision",
+          "detail": "ACC availability report (Game Day)"
         },
         {
           "id": "5175811",
           "name": "Achol Akot",
-          "status": "Questionable",
-          "detail": "ACC availability report (Initial)"
+          "status": "Game Time Decision",
+          "detail": "ACC availability report (Game Day)"
         },
         {
           "id": "5175935",
           "name": "Chloe Clardy",
-          "status": "Questionable",
-          "detail": "ACC availability report (Initial)"
+          "status": "Game Time Decision",
+          "detail": "ACC availability report (Game Day)"
         },
         {
           "id": "5174425",
           "name": "Ciera Toomey",
           "status": "Out",
-          "detail": "ACC availability report (Initial)",
+          "detail": "ACC availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -430,11 +430,11 @@
       "players": []
     },
     "183": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "201": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": null,
@@ -515,13 +515,13 @@
       ]
     },
     "228": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5238275",
           "name": "Morgan Miller",
           "status": "Out",
-          "detail": "ACC availability report (Initial)",
+          "detail": "ACC availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -530,7 +530,7 @@
           "id": "5456845",
           "name": "Julia Scott",
           "status": "Out",
-          "detail": "ACC availability report (Initial)",
+          "detail": "ACC availability report (Game Day)",
           "minutes": 16.3125,
           "points": 6.625,
           "games": 16
@@ -556,7 +556,7 @@
       ]
     },
     "238": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5455536",
@@ -631,11 +631,11 @@
       ]
     },
     "253": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "258": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5457677",
@@ -690,7 +690,7 @@
       "players": []
     },
     "279": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "282": {
@@ -721,19 +721,19 @@
       "players": []
     },
     "295": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "299": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "300": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "301": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "309": {
@@ -745,7 +745,7 @@
       "players": []
     },
     "324": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "325": {
@@ -753,11 +753,11 @@
       "players": []
     },
     "331": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "333": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5240762",
@@ -835,7 +835,7 @@
       "players": []
     },
     "2026": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2031": {
@@ -871,11 +871,11 @@
       "players": []
     },
     "2239": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2247": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2277": {
@@ -883,7 +883,7 @@
       "players": []
     },
     "2287": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": "5459377",
@@ -919,7 +919,7 @@
       "players": []
     },
     "2348": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2349": {
@@ -927,7 +927,7 @@
       "players": []
     },
     "2351": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2377": {
@@ -943,7 +943,7 @@
       "players": []
     },
     "2433": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2443": {
@@ -1005,11 +1005,11 @@
       "players": []
     },
     "2501": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2502": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2507": {
@@ -1029,7 +1029,7 @@
       "players": []
     },
     "2540": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2541": {
@@ -1045,7 +1045,7 @@
       "players": []
     },
     "2547": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2567": {
@@ -1053,11 +1053,11 @@
       "players": []
     },
     "2572": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2579": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": null,
@@ -1080,7 +1080,7 @@
       ]
     },
     "2608": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2617": {
@@ -1106,7 +1106,7 @@
       ]
     },
     "2634": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2692": {
@@ -1130,7 +1130,7 @@
       "players": []
     },
     "2752": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": [
         {
           "id": null,
@@ -1153,7 +1153,7 @@
       "players": []
     },
     "2856": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "2870": {
@@ -1165,11 +1165,11 @@
       "players": []
     },
     "2934": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "3084": {
-      "updated_at": "2026-12-31T20:04:24.371Z",
+      "updated_at": "2026-12-31T21:31:13.085Z",
       "players": []
     },
     "3101": {
