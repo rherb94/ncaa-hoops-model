@@ -100,9 +100,20 @@ async function todaysGames(): Promise<Game[]> {
   });
 }
 
+// Abbreviations reports use for school names ("Fla. Atlantic", "Ga. Southern").
+const ABBREV: Record<string, string> = {
+  fla: "florida", ga: "georgia", ill: "illinois", ind: "indiana", ky: "kentucky",
+  la: "louisiana", mich: "michigan", miss: "mississippi", mo: "missouri", ala: "alabama",
+  ark: "arkansas", tenn: "tennessee", wash: "washington", ore: "oregon", colo: "colorado",
+  ariz: "arizona", okla: "oklahoma", neb: "nebraska", kan: "kansas",
+  so: "southern", no: "northern",
+};
+
 function normName(s: string): string {
   return s
     .toLowerCase()
+    .replace(/\b(?:[a-z]\.){2,}/g, (m) => m.replace(/\./g, "")) // N.C. → nc
+    .replace(/\b([a-z]{1,4})\./g, (m, w: string) => (ABBREV[w] ? ABBREV[w] + " " : m))
     .replace(/&/g, "and")
     .replace(/\bst\.?\b/g, "state")
     .replace(/\buniversity\b|\bof\b|\bthe\b/g, "")
@@ -224,7 +235,7 @@ async function main() {
   let matched = 0;
   const unmatched: string[] = [];
   for (const r of reports) {
-    const teamId = matchTeam(r.teamName, games);
+    const teamId = matchTeam(r.teamName, games) ?? (r.displayName ? matchTeam(r.displayName, games) : null);
     if (!teamId) {
       unmatched.push(`${r.teamName} (${r.conference})`);
       continue;

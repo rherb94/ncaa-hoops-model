@@ -31,6 +31,8 @@ export type ReportedPlayer = { name: string; jersey: string | null; status: stri
 export type TeamReport = {
   conference: string;
   teamName: string;
+  /** The report's display name when it differs (e.g. "FAU" vs "Fla. Atlantic"). */
+  displayName?: string | null;
   gameDate: string | null;
   reportType: string | null;
   players: ReportedPlayer[];
@@ -63,6 +65,7 @@ function collect(node: any, conference: string, ctx: { date: string | null; type
       out.push({
         conference,
         teamName: node.teamName,
+        displayName: typeof node.teamDisplayName === "string" ? node.teamDisplayName : null,
         gameDate: next.date,
         reportType: next.type,
         players: rows
