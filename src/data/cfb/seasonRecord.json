@@ -1,33 +1,33 @@
 {
   "league": "cfb",
   "season_start": "2026-08-01",
-  "updated_at": "2026-12-30T14:17:29.395Z",
-  "days_tracked": 28,
+  "updated_at": "2026-12-31T07:32:48.176Z",
+  "days_tracked": 29,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-29",
-  "total_picks": 56,
-  "decided": 53,
-  "wins": 28,
+  "last_date": "2026-12-30",
+  "total_picks": 57,
+  "decided": 54,
+  "wins": 29,
   "losses": 25,
   "pushes": 2,
-  "win_pct": 53,
-  "units": 0.62,
-  "roi_pct": 1.1,
+  "win_pct": 54,
+  "units": 1.57,
+  "roi_pct": 2.8,
   "plays": {
-    "wins": 28,
+    "wins": 29,
     "losses": 25,
     "pushes": 2,
-    "units": 0.62,
-    "roi_pct": 1.1,
-    "win_pct": 52.8
+    "units": 1.57,
+    "roi_pct": 2.8,
+    "win_pct": 53.7
   },
   "lean": {
-    "wins": 16,
+    "wins": 17,
     "losses": 14,
     "pushes": 1,
-    "units": 0.6,
-    "roi_pct": 1.9,
-    "win_pct": 53.3
+    "units": 1.55,
+    "roi_pct": 4.8,
+    "win_pct": 54.8
   },
   "strong": {
     "wins": 12,
@@ -46,30 +46,30 @@
     "win_pct": 54.1
   },
   "underdog": {
-    "wins": 8,
+    "wins": 9,
     "losses": 8,
     "pushes": 1,
-    "units": -0.66,
-    "roi_pct": -3.9,
-    "win_pct": 50
+    "units": 0.29,
+    "roi_pct": 1.6,
+    "win_pct": 52.9
   },
   "all_games": {
-    "wins": 72,
-    "losses": 67,
-    "win_pct": 51.8
+    "wins": 73,
+    "losses": 69,
+    "win_pct": 51.4
   },
   "caution": {
     "wins": 4,
-    "losses": 6,
-    "win_pct": 40
+    "losses": 7,
+    "win_pct": 36.4
   },
   "injury": {
     "wins": 0,
     "losses": 0,
     "win_pct": null
   },
-  "avg_clv": -0.23,
-  "clv_games": 42,
+  "avg_clv": -0.22,
+  "clv_games": 43,
   "pending": 1,
   "daily": [
     {
@@ -462,6 +462,20 @@
         "losses": 25,
         "pushes": 2,
         "units": 0.62
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "plays": 1,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0.95,
+      "cumulative": {
+        "wins": 29,
+        "losses": 25,
+        "pushes": 2,
+        "units": 1.57
       }
     }
   ]

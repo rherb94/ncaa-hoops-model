@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-31T07:32:44.372Z",
+  "total_games": 3,
+  "completed_games": 3,
+  "games": [
+    {
+      "espnEventId": "401874299",
+      "commence_time": "2026-12-31T00:30Z",
+      "home_team": "Utah Utes",
+      "away_team": "Miami Hurricanes",
+      "home_espnTeamId": "254",
+      "away_espnTeamId": "2390",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 35,
+      "awayScore": 18,
+      "actualSpread": -17,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874427",
+      "commence_time": "2026-12-30T16:30Z",
+      "home_team": "Auburn Tigers",
+      "away_team": "Louisville Cardinals",
+      "home_espnTeamId": "2",
+      "away_espnTeamId": "97",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 61,
+      "awayScore": 17,
+      "actualSpread": -44,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874428",
+      "commence_time": "2026-12-30T20:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Penn State Nittany Lions",
+      "home_espnTeamId": "96",
+      "away_espnTeamId": "213",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 20,
+      "awayScore": 27,
+      "actualSpread": 7,
+      "winner": "AWAY"
+    }
+  ]
+}
