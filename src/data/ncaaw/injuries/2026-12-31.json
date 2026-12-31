@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2026-12-31T18:03:57.472Z",
-  "source": "espn game summaries + official availability reports (44 teams)",
+  "fetched_at": "2026-12-31T19:33:16.716Z",
+  "source": "espn game summaries + official availability reports (46 teams)",
   "teams": {
     "2": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5239095",
@@ -42,11 +42,11 @@
       ]
     },
     "6": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "8": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5454827",
@@ -84,15 +84,15 @@
       ]
     },
     "13": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "16": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "24": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5457639",
@@ -106,7 +106,7 @@
       ]
     },
     "25": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5178591",
@@ -120,16 +120,26 @@
       ]
     },
     "27": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "28": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "41": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
-      "players": []
+      "updated_at": "2026-12-31T19:33:16.716Z",
+      "players": [
+        {
+          "id": "5239593",
+          "name": "Morgan Cheli",
+          "status": "Out",
+          "detail": "BE availability report (Game Day)",
+          "minutes": 4.8,
+          "points": 0,
+          "games": 5
+        }
+      ]
     },
     "52": {
       "updated_at": "2026-12-31T18:03:57.472Z",
@@ -159,7 +169,7 @@
       "players": []
     },
     "57": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
@@ -213,11 +223,11 @@
       ]
     },
     "68": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "70": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "79": {
@@ -229,7 +239,7 @@
       "players": []
     },
     "87": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5457125",
@@ -255,7 +265,7 @@
       ]
     },
     "88": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "91": {
@@ -263,7 +273,7 @@
       "players": []
     },
     "93": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "94": {
@@ -271,7 +281,7 @@
       "players": []
     },
     "96": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
@@ -286,7 +296,7 @@
       "players": []
     },
     "99": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
@@ -307,30 +317,30 @@
       "players": []
     },
     "142": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
           "name": "Cecilie Brandimore",
           "status": "Exempt",
-          "detail": "SEC availability report (Initial)"
+          "detail": "SEC availability report (Game Day)"
         },
         {
           "id": null,
           "name": "Averi Kroenke",
           "status": "Exempt",
-          "detail": "SEC availability report (Initial)"
+          "detail": "SEC availability report (Game Day)"
         },
         {
           "id": null,
           "name": "Reka Toman",
           "status": "Exempt",
-          "detail": "SEC availability report (Initial)"
+          "detail": "SEC availability report (Game Day)"
         }
       ]
     },
     "145": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5455514",
@@ -356,15 +366,15 @@
       ]
     },
     "147": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "149": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "150": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5174407",
@@ -392,7 +402,7 @@
       ]
     },
     "153": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5312434",
@@ -428,15 +438,15 @@
       "players": []
     },
     "160": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "183": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "201": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
@@ -453,7 +463,7 @@
       ]
     },
     "202": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5462412",
@@ -517,7 +527,7 @@
       ]
     },
     "228": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5238275",
@@ -540,11 +550,11 @@
       ]
     },
     "233": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "235": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5460087",
@@ -558,7 +568,7 @@
       ]
     },
     "238": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5455536",
@@ -584,7 +594,7 @@
       ]
     },
     "245": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
@@ -633,11 +643,11 @@
       ]
     },
     "253": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "258": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5457677",
@@ -692,7 +702,7 @@
       "players": []
     },
     "279": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "282": {
@@ -711,7 +721,7 @@
       "players": []
     },
     "290": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "292": {
@@ -723,23 +733,23 @@
       "players": []
     },
     "295": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "299": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "300": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "301": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "309": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "311": {
@@ -747,7 +757,7 @@
       "players": []
     },
     "324": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "325": {
@@ -755,11 +765,11 @@
       "players": []
     },
     "331": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "333": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5240762",
@@ -792,31 +802,31 @@
       "players": []
     },
     "344": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
           "name": "Ludovica Sammartino",
           "status": "Exempt",
-          "detail": "SEC availability report (Initial)"
+          "detail": "SEC availability report (Game Day)"
         },
         {
           "id": null,
           "name": "Andrea Flores",
           "status": "Exempt",
-          "detail": "SEC availability report (Initial)"
+          "detail": "SEC availability report (Game Day)"
         },
         {
           "id": null,
           "name": "Arianny Francisco de Oliveira",
           "status": "Exempt",
-          "detail": "SEC availability report (Initial)"
+          "detail": "SEC availability report (Game Day)"
         },
         {
           "id": null,
           "name": "Bella Phifer",
           "status": "Exempt",
-          "detail": "SEC availability report (Initial)"
+          "detail": "SEC availability report (Game Day)"
         }
       ]
     },
@@ -837,7 +847,7 @@
       "players": []
     },
     "2026": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2031": {
@@ -857,7 +867,7 @@
       "players": []
     },
     "2172": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2174": {
@@ -869,15 +879,15 @@
       "players": []
     },
     "2198": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2239": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2247": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2277": {
@@ -885,7 +895,7 @@
       "players": []
     },
     "2287": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5459377",
@@ -917,11 +927,11 @@
       ]
     },
     "2320": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2348": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2349": {
@@ -929,7 +939,7 @@
       "players": []
     },
     "2351": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2377": {
@@ -945,7 +955,7 @@
       "players": []
     },
     "2433": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2443": {
@@ -965,7 +975,7 @@
       "players": []
     },
     "2458": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2459": {
@@ -987,11 +997,11 @@
       ]
     },
     "2463": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2464": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2466": {
@@ -1003,15 +1013,15 @@
       "players": []
     },
     "2492": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2501": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2502": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2507": {
@@ -1027,19 +1037,19 @@
       "players": []
     },
     "2539": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2540": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2541": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2545": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2546": {
@@ -1047,7 +1057,7 @@
       "players": []
     },
     "2547": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2567": {
@@ -1055,11 +1065,11 @@
       "players": []
     },
     "2572": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2579": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": null,
@@ -1082,7 +1092,7 @@
       ]
     },
     "2608": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2617": {
@@ -1094,7 +1104,7 @@
       "players": []
     },
     "2633": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": [
         {
           "id": "5239906",
@@ -1108,15 +1118,15 @@
       ]
     },
     "2634": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2692": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2697": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2698": {
@@ -1132,15 +1142,22 @@
       "players": []
     },
     "2752": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
-      "players": []
+      "updated_at": "2026-12-31T19:33:16.716Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Morgan Jenkins",
+          "status": "Out",
+          "detail": "BE availability report (Game Day)"
+        }
+      ]
     },
     "2754": {
       "updated_at": "2026-12-31T18:03:57.472Z",
       "players": []
     },
     "2803": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2837": {
@@ -1148,7 +1165,7 @@
       "players": []
     },
     "2856": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "2870": {
@@ -1160,15 +1177,15 @@
       "players": []
     },
     "2934": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "3084": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     },
     "3101": {
-      "updated_at": "2026-12-31T18:03:57.472Z",
+      "updated_at": "2026-12-31T19:33:16.716Z",
       "players": []
     }
   }

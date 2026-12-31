@@ -1205,7 +1205,8 @@
         "awayTeamId": "team-marquette",
         "modelSpread": 1,
         "edge": 3.5,
-        "signal": "LEAN"
+        "signal": "INJURY",
+        "injuryNote": "Key player out on the side the model likes — Marquette Golden Eagles: Nigel James (26 mpg, 9.8 ppg). The ratings still count that player and the line likely already reflects the absence, so this isn't a play and isn't tracked."
       }
     },
     {
