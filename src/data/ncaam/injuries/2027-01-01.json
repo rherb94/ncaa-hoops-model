@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T21:44:32.596Z",
+  "fetched_at": "2027-01-01T22:41:32.508Z",
   "source": "espn game summaries + official availability reports (4 teams)",
   "teams": {
     "82": {
@@ -98,7 +98,7 @@
       ]
     },
     "2217": {
-      "updated_at": "2027-01-01T21:44:32.596Z",
+      "updated_at": "2027-01-01T22:41:32.508Z",
       "players": []
     },
     "2241": {
@@ -134,7 +134,7 @@
       "players": []
     },
     "2520": {
-      "updated_at": "2027-01-01T21:44:32.596Z",
+      "updated_at": "2027-01-01T22:41:32.508Z",
       "players": []
     },
     "2529": {
