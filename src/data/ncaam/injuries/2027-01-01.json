@@ -1,0 +1,165 @@
+{
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T07:15:36.269Z",
+  "source": "espn game summaries + official availability reports (4 teams)",
+  "teams": {
+    "82": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": [
+        {
+          "id": "4895755",
+          "name": "Asa Thomas",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5461336",
+          "name": "Rocco Pagliocca",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5313880",
+          "name": "Andy Johnson",
+          "status": "Questionable",
+          "detail": "MVC availability report (Initial)"
+        }
+      ]
+    },
+    "93": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": [
+        {
+          "id": "5180868",
+          "name": "Shon Tupuola",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": 5.6666665,
+          "points": 2,
+          "games": 3
+        }
+      ]
+    },
+    "224": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "314": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "315": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "328": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2057": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2099": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2127": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2181": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": [
+        {
+          "id": "5313836",
+          "name": "Griffen Goodbary",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": 10.071428,
+          "points": 3.357143,
+          "games": 14
+        },
+        {
+          "id": "5460131",
+          "name": "Miles Flemons",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2217": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2241": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2344": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2363": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2368": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2427": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2506": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2514": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2515": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2520": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2529": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2561": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2612": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2737": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2771": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    },
+    "2908": {
+      "updated_at": "2027-01-01T07:15:36.269Z",
+      "players": []
+    }
+  }
+}
