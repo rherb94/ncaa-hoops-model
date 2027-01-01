@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
-  "last_updated": "2027-01-01T22:28:50.359Z",
+  "last_updated": "2027-01-01T23:05:38.647Z",
   "snapshot_times": [
     "2027-01-01T16:15:36Z",
-    "2027-01-01T22:25:36Z"
+    "2027-01-01T23:00:36Z"
   ],
   "games": [
     {
@@ -124,7 +124,7 @@
       "homePoint": 9.5,
       "awayPoint": -9.5,
       "book": "draftkings",
-      "snapshotTime": "2027-01-01T22:25:36Z"
+      "snapshotTime": "2027-01-01T23:00:36Z"
     }
   ]
 }
