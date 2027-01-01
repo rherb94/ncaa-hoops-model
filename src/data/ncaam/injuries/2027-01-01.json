@@ -1,16 +1,16 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T19:33:09.365Z",
+  "fetched_at": "2027-01-01T20:04:09.813Z",
   "source": "espn game summaries + official availability reports (4 teams)",
   "teams": {
     "82": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": [
         {
           "id": "4895755",
           "name": "Asa Thomas",
           "status": "Out",
-          "detail": "MVC availability report (Initial)",
+          "detail": "MVC availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -19,7 +19,7 @@
           "id": "5461336",
           "name": "Rocco Pagliocca",
           "status": "Out",
-          "detail": "MVC availability report (Initial)",
+          "detail": "MVC availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -27,13 +27,13 @@
         {
           "id": "5313880",
           "name": "Andy Johnson",
-          "status": "Questionable",
-          "detail": "MVC availability report (Initial)"
+          "status": "Game Time Decision",
+          "detail": "MVC availability report (Game Day)"
         }
       ]
     },
     "93": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": [
         {
           "id": "5180868",
@@ -47,7 +47,7 @@
       ]
     },
     "224": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "314": {
@@ -59,11 +59,11 @@
       "players": []
     },
     "328": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2057": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2099": {
@@ -71,11 +71,11 @@
       "players": []
     },
     "2127": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2181": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": [
         {
           "id": "5313836",
@@ -98,7 +98,7 @@
       ]
     },
     "2217": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2241": {
@@ -106,7 +106,7 @@
       "players": []
     },
     "2344": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2363": {
@@ -122,7 +122,7 @@
       "players": []
     },
     "2506": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2514": {
@@ -130,11 +130,11 @@
       "players": []
     },
     "2515": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2520": {
-      "updated_at": "2027-01-01T19:33:09.365Z",
+      "updated_at": "2027-01-01T20:04:09.813Z",
       "players": []
     },
     "2529": {
