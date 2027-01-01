@@ -1,8 +1,9 @@
 {
   "date": "2027-01-01",
-  "last_updated": "2027-01-01T16:16:10.725Z",
+  "last_updated": "2027-01-01T22:28:50.359Z",
   "snapshot_times": [
-    "2027-01-01T16:15:36Z"
+    "2027-01-01T16:15:36Z",
+    "2027-01-01T22:25:36Z"
   ],
   "games": [
     {
@@ -120,10 +121,10 @@
       "home_team": "Rider Broncs",
       "away_team": "Fairfield Stags",
       "commence_time": "2027-01-02T00:00:00Z",
-      "homePoint": 8.5,
-      "awayPoint": -8.5,
+      "homePoint": 9.5,
+      "awayPoint": -9.5,
       "book": "draftkings",
-      "snapshotTime": "2027-01-01T16:15:36Z"
+      "snapshotTime": "2027-01-01T22:25:36Z"
     }
   ]
 }
