@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-31",
+  "fetched_at": "2027-01-01T07:32:34.732Z",
+  "total_games": 4,
+  "completed_games": 4,
+  "games": [
+    {
+      "espnEventId": "401874430",
+      "commence_time": "2026-12-31T20:45Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "USC Trojans",
+      "home_espnTeamId": "145",
+      "away_espnTeamId": "30",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 35,
+      "awayScore": 24,
+      "actualSpread": -11,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874396",
+      "commence_time": "2026-12-31T19:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "SMU Mustangs",
+      "home_espnTeamId": "26",
+      "away_espnTeamId": "2567",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 30,
+      "awayScore": 0,
+      "actualSpread": -30,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874429",
+      "commence_time": "2026-12-31T17:00Z",
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Florida Gators",
+      "home_espnTeamId": "158",
+      "away_espnTeamId": "57",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 22,
+      "awayScore": 18,
+      "actualSpread": -4,
+      "winner": "HOME"
+    },
+    {
+      "espnEventId": "401874431",
+      "commence_time": "2027-01-01T00:30Z",
+      "home_team": "Missouri Tigers",
+      "away_team": "Baylor Bears",
+      "home_espnTeamId": "142",
+      "away_espnTeamId": "239",
+      "completed": true,
+      "status": "Final",
+      "homeScore": 31,
+      "awayScore": 28,
+      "actualSpread": -3,
+      "winner": "HOME"
+    }
+  ]
+}
