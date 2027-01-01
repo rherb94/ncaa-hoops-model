@@ -1,0 +1,524 @@
+{
+  "date": "2027-01-01",
+  "captured_at": "2027-01-01T15:51:57.290Z",
+  "ratings_updated_at": "2027-01-01T09:00:26.267Z",
+  "ratings_stale": false,
+  "games": [
+    {
+      "oddsEventId": "8c4029dc5c2b1627434fddf5d274ec73",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "home_team": "Marist Red Foxes",
+      "away_team": "Canisius Golden Griffins",
+      "home_espnTeamId": "2368",
+      "away_espnTeamId": "2099",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -13.5,
+        "awayPoint": 13.5,
+        "homePrice": -107,
+        "awayPrice": -113,
+        "total": 131.5,
+        "totalOverPrice": -107,
+        "totalUnderPrice": -113
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -13,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -12.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": -13.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-marist",
+        "awayTeamId": "team-canisius",
+        "modelSpread": -10.2,
+        "edge": 3.3,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "7368957faaec1b4bf8524ebfb168a02f",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "home_team": "Winthrop Eagles",
+      "away_team": "Gardner-Webb Bulldogs",
+      "home_espnTeamId": "2737",
+      "away_espnTeamId": "2241",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -114,
+        "awayPrice": -106,
+        "total": 156.5,
+        "totalOverPrice": -115,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -5.5,
+        "bestHome": {
+          "book": "betmgm",
+          "homePoint": -5.5,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -6,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-winthrop",
+        "awayTeamId": "team-gardner-webb",
+        "modelSpread": -6.9,
+        "edge": -1.4,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "7d65fa032a7a74195bb104295a1f07c5",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "home_team": "Manhattan Jaspers",
+      "away_team": "Merrimack Warriors",
+      "home_espnTeamId": "2363",
+      "away_espnTeamId": "2771",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": 4.5,
+        "awayPoint": -4.5,
+        "homePrice": -117,
+        "awayPrice": -103,
+        "total": 133.5,
+        "totalOverPrice": -111,
+        "totalUnderPrice": -109
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 4,
+        "bestHome": {
+          "book": "draftkings",
+          "homePoint": 4.5,
+          "price": -117
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": 3.5,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-manhattan",
+        "awayTeamId": "team-merrimack",
+        "modelSpread": 5.4,
+        "edge": 0.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "8ac5a8398bd1a495f71ebd50357ecf93",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "home_team": "Sacred Heart Pioneers",
+      "away_team": "Niagara Purple Eagles",
+      "home_espnTeamId": "2529",
+      "away_espnTeamId": "315",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -5.5,
+        "awayPoint": 5.5,
+        "homePrice": -112,
+        "awayPrice": -108,
+        "total": 153.5,
+        "totalOverPrice": -115,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -5.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -5.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -5.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-sacred-heart",
+        "awayTeamId": "team-niagara",
+        "modelSpread": -3.4,
+        "edge": 2.1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "f46cf046471187472bcfddb6cfd70b0b",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "home_team": "Quinnipiac Bobcats",
+      "away_team": "Saint Peter's Peacocks",
+      "home_espnTeamId": "2514",
+      "away_espnTeamId": "2612",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -3.5,
+        "awayPoint": 3.5,
+        "homePrice": -110,
+        "awayPrice": -109,
+        "total": 130.5,
+        "totalOverPrice": -111,
+        "totalUnderPrice": -109
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -3.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -3.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": -3.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-quinnipiac",
+        "awayTeamId": "team-saint-peters",
+        "modelSpread": -5.1,
+        "edge": -1.6,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "306adbec2cbf01e7840bccf442acfb2d",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "home_team": "South Carolina Upstate Spartans",
+      "away_team": "UNC Asheville Bulldogs",
+      "home_espnTeamId": "2908",
+      "away_espnTeamId": "2427",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "homePrice": 100,
+        "awayPrice": -121,
+        "total": 143.5,
+        "totalOverPrice": -115,
+        "totalUnderPrice": -105
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": 0,
+        "bestHome": {
+          "book": "betmgm",
+          "homePoint": 1.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": -1.5,
+          "price": -121
+        }
+      },
+      "model": {
+        "homeTeamId": "team-usc-upstate",
+        "awayTeamId": "team-unc-asheville",
+        "modelSpread": 1,
+        "edge": 2.5,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "706ddd597f8bd6c7e362ef0d510b126f",
+      "commence_time": "2027-01-01T20:00:00Z",
+      "home_team": "Siena Saints",
+      "away_team": "Iona Gaels",
+      "home_espnTeamId": "2561",
+      "away_espnTeamId": "314",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -8.5,
+        "awayPoint": 8.5,
+        "homePrice": -107,
+        "awayPrice": -113,
+        "total": 165.5,
+        "totalOverPrice": -107,
+        "totalUnderPrice": -113
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -8,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -8,
+          "price": -115
+        },
+        "bestAway": {
+          "book": "fanduel",
+          "homePoint": -8.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-siena",
+        "awayTeamId": "team-iona",
+        "modelSpread": -6.4,
+        "edge": 2.1,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "9eb85c17dc63339be5ac93ef340d328c",
+      "commence_time": "2027-01-01T21:00:00Z",
+      "home_team": "Murray St Racers",
+      "away_team": "Drake Bulldogs",
+      "home_espnTeamId": "93",
+      "away_espnTeamId": "2181",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -16.5,
+        "awayPoint": 16.5,
+        "homePrice": -111,
+        "awayPrice": -109,
+        "total": 155.5,
+        "totalOverPrice": -108,
+        "totalUnderPrice": -112
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": -16.5,
+        "bestHome": {
+          "book": "betonlineag",
+          "homePoint": -16.5,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "fanatics",
+          "homePoint": -17,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-murray-st",
+        "awayTeamId": "team-drake",
+        "modelSpread": -15.1,
+        "edge": 1.4,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "68af42c668fabc145b027991b4bf6b3b",
+      "commence_time": "2027-01-01T21:00:00Z",
+      "home_team": "Radford Highlanders",
+      "away_team": "Presbyterian Blue Hose",
+      "home_espnTeamId": "2515",
+      "away_espnTeamId": "2506",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "homePrice": -110,
+        "awayPrice": -110,
+        "total": 140.5,
+        "totalOverPrice": -106,
+        "totalUnderPrice": -114
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -1.5,
+        "bestHome": {
+          "book": "circasports",
+          "homePoint": -1,
+          "price": -110
+        },
+        "bestAway": {
+          "book": "bovada",
+          "homePoint": -2,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-radford",
+        "awayTeamId": "team-presbyterian",
+        "modelSpread": -0.8,
+        "edge": 0.7,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "be0c477711bf07b464662259c000e141",
+      "commence_time": "2027-01-01T22:00:00Z",
+      "home_team": "Belmont Bruins",
+      "away_team": "UIC Flames",
+      "home_espnTeamId": "2057",
+      "away_espnTeamId": "82",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
+        "homePrice": -112,
+        "awayPrice": -108,
+        "total": 135.5,
+        "totalOverPrice": -106,
+        "totalUnderPrice": -114
+      },
+      "market": {
+        "books": 11,
+        "medianHomePoint": 1.5,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 1.5,
+          "price": -112
+        },
+        "bestAway": {
+          "book": "betonlineag",
+          "homePoint": 1,
+          "price": -115
+        }
+      },
+      "model": {
+        "homeTeamId": "team-belmont",
+        "awayTeamId": "team-illinois-chicago",
+        "modelSpread": -2.2,
+        "edge": -3.7,
+        "signal": "LEAN"
+      }
+    },
+    {
+      "oddsEventId": "02b88c739a71904e3d56b4d8a114e37d",
+      "commence_time": "2027-01-01T22:00:00Z",
+      "home_team": "Longwood Lancers",
+      "away_team": "Charleston Southern Buccaneers",
+      "home_espnTeamId": "2344",
+      "away_espnTeamId": "2127",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": -4.5,
+        "awayPoint": 4.5,
+        "homePrice": -107,
+        "awayPrice": -113,
+        "total": 162.5,
+        "totalOverPrice": -105,
+        "totalUnderPrice": -115
+      },
+      "market": {
+        "books": 10,
+        "medianHomePoint": -4,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": -3.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "betmgm",
+          "homePoint": -4.5,
+          "price": -110
+        }
+      },
+      "model": {
+        "homeTeamId": "team-longwood",
+        "awayTeamId": "team-charleston-southern",
+        "modelSpread": -5.4,
+        "edge": -0.9,
+        "signal": "NONE"
+      }
+    },
+    {
+      "oddsEventId": "ccf526641364c7061383bd004a3f12f7",
+      "commence_time": "2027-01-02T00:00:00Z",
+      "home_team": "Rider Broncs",
+      "away_team": "Fairfield Stags",
+      "home_espnTeamId": "2520",
+      "away_espnTeamId": "2217",
+      "home_resolve": "MAP",
+      "away_resolve": "MAP",
+      "neutralSite": false,
+      "opening": {
+        "book": "draftkings",
+        "last_update": "2027-01-01T15:51:26Z",
+        "homePoint": 8.5,
+        "awayPoint": -8.5,
+        "homePrice": -106,
+        "awayPrice": -114,
+        "total": 139.5,
+        "totalOverPrice": -107,
+        "totalUnderPrice": -113
+      },
+      "market": {
+        "books": 12,
+        "medianHomePoint": 9,
+        "bestHome": {
+          "book": "fanduel",
+          "homePoint": 9.5,
+          "price": -120
+        },
+        "bestAway": {
+          "book": "draftkings",
+          "homePoint": 8.5,
+          "price": -114
+        }
+      },
+      "model": {
+        "homeTeamId": "team-rider",
+        "awayTeamId": "team-fairfield",
+        "modelSpread": 8.6,
+        "edge": 0.1,
+        "signal": "NONE"
+      }
+    }
+  ]
+}
