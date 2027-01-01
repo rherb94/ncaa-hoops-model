@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2027-01-01T00:25:12.085Z",
+  "fetched_at": "2027-01-01T01:37:38.864Z",
   "source": "espn game summaries + official availability reports (46 teams)",
   "teams": {
     "2": {
@@ -46,7 +46,7 @@
       "players": []
     },
     "8": {
-      "updated_at": "2027-01-01T00:25:12.085Z",
+      "updated_at": "2027-01-01T01:37:38.864Z",
       "players": [
         {
           "id": "5454827",
@@ -556,7 +556,7 @@
       ]
     },
     "238": {
-      "updated_at": "2027-01-01T00:25:12.085Z",
+      "updated_at": "2027-01-01T01:37:38.864Z",
       "players": [
         {
           "id": "5455536",
