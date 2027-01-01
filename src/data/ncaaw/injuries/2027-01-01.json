@@ -1,10 +1,10 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T17:39:43.478Z",
+  "fetched_at": "2027-01-01T19:33:12.969Z",
   "source": "espn game summaries + official availability reports (10 teams)",
   "teams": {
     "71": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": [
         {
           "id": "5177986",
@@ -102,13 +102,13 @@
       "players": []
     },
     "213": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": [
         {
           "id": "5240206",
           "name": "Vitoria Santana",
           "status": "Out",
-          "detail": "B10 availability report (Initial)",
+          "detail": "B10 availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -124,7 +124,7 @@
       "players": []
     },
     "350": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": []
     },
     "2057": {
@@ -182,7 +182,7 @@
       "players": []
     },
     "2405": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": []
     },
     "2448": {
@@ -190,13 +190,13 @@
       "players": []
     },
     "2483": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": [
         {
           "id": "5175891",
           "name": "Sofia Bell",
           "status": "Out",
-          "detail": "B10 availability report (Initial)",
+          "detail": "B10 availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -236,7 +236,7 @@
       ]
     },
     "2514": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": []
     },
     "2520": {
@@ -252,7 +252,7 @@
       "players": []
     },
     "2612": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": []
     },
     "2619": {
@@ -260,7 +260,7 @@
       "players": []
     },
     "2674": {
-      "updated_at": "2027-01-01T17:39:43.478Z",
+      "updated_at": "2027-01-01T19:33:12.969Z",
       "players": [
         {
           "id": "5107775",

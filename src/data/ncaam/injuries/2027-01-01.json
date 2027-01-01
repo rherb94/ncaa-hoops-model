@@ -1,10 +1,10 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T18:34:30.039Z",
+  "fetched_at": "2027-01-01T19:33:09.365Z",
   "source": "espn game summaries + official availability reports (4 teams)",
   "teams": {
     "82": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": [
         {
           "id": "4895755",
@@ -33,13 +33,13 @@
       ]
     },
     "93": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": [
         {
           "id": "5180868",
           "name": "Shon Tupuola",
           "status": "Out",
-          "detail": "MVC availability report (Initial)",
+          "detail": "MVC availability report (Game Day)",
           "minutes": 5.6666665,
           "points": 2,
           "games": 3
@@ -47,11 +47,11 @@
       ]
     },
     "224": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "314": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "315": {
@@ -59,11 +59,11 @@
       "players": []
     },
     "328": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2057": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2099": {
@@ -71,17 +71,17 @@
       "players": []
     },
     "2127": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2181": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": [
         {
           "id": "5313836",
           "name": "Griffen Goodbary",
           "status": "Out",
-          "detail": "MVC availability report (Initial)",
+          "detail": "MVC availability report (Game Day)",
           "minutes": 10.071428,
           "points": 3.357143,
           "games": 14
@@ -90,7 +90,7 @@
           "id": "5460131",
           "name": "Miles Flemons",
           "status": "Out",
-          "detail": "MVC availability report (Initial)",
+          "detail": "MVC availability report (Game Day)",
           "minutes": null,
           "points": null,
           "games": null
@@ -98,7 +98,7 @@
       ]
     },
     "2217": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2241": {
@@ -106,7 +106,7 @@
       "players": []
     },
     "2344": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2363": {
@@ -122,7 +122,7 @@
       "players": []
     },
     "2506": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2514": {
@@ -130,11 +130,11 @@
       "players": []
     },
     "2515": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2520": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2529": {
@@ -142,7 +142,7 @@
       "players": []
     },
     "2561": {
-      "updated_at": "2027-01-01T18:34:30.039Z",
+      "updated_at": "2027-01-01T19:33:09.365Z",
       "players": []
     },
     "2612": {
