@@ -1,0 +1,129 @@
+{
+  "date": "2027-01-01",
+  "last_updated": "2027-01-01T16:16:10.725Z",
+  "snapshot_times": [
+    "2027-01-01T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "8c4029dc5c2b1627434fddf5d274ec73",
+      "home_team": "Marist Red Foxes",
+      "away_team": "Canisius Golden Griffins",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "homePoint": -13.5,
+      "awayPoint": 13.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "7368957faaec1b4bf8524ebfb168a02f",
+      "home_team": "Winthrop Eagles",
+      "away_team": "Gardner-Webb Bulldogs",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "homePoint": -5.5,
+      "awayPoint": 5.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "7d65fa032a7a74195bb104295a1f07c5",
+      "home_team": "Manhattan Jaspers",
+      "away_team": "Merrimack Warriors",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "homePoint": 4.5,
+      "awayPoint": -4.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "8ac5a8398bd1a495f71ebd50357ecf93",
+      "home_team": "Sacred Heart Pioneers",
+      "away_team": "Niagara Purple Eagles",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "homePoint": -5.5,
+      "awayPoint": 5.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "f46cf046471187472bcfddb6cfd70b0b",
+      "home_team": "Quinnipiac Bobcats",
+      "away_team": "Saint Peter's Peacocks",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "homePoint": -3.5,
+      "awayPoint": 3.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "306adbec2cbf01e7840bccf442acfb2d",
+      "home_team": "South Carolina Upstate Spartans",
+      "away_team": "UNC Asheville Bulldogs",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "homePoint": 1.5,
+      "awayPoint": -1.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "706ddd597f8bd6c7e362ef0d510b126f",
+      "home_team": "Siena Saints",
+      "away_team": "Iona Gaels",
+      "commence_time": "2027-01-01T20:00:00Z",
+      "homePoint": -8.5,
+      "awayPoint": 8.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "9eb85c17dc63339be5ac93ef340d328c",
+      "home_team": "Murray St Racers",
+      "away_team": "Drake Bulldogs",
+      "commence_time": "2027-01-01T21:00:00Z",
+      "homePoint": -16.5,
+      "awayPoint": 16.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "68af42c668fabc145b027991b4bf6b3b",
+      "home_team": "Radford Highlanders",
+      "away_team": "Presbyterian Blue Hose",
+      "commence_time": "2027-01-01T21:00:00Z",
+      "homePoint": -1.5,
+      "awayPoint": 1.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "be0c477711bf07b464662259c000e141",
+      "home_team": "Belmont Bruins",
+      "away_team": "UIC Flames",
+      "commence_time": "2027-01-01T22:00:00Z",
+      "homePoint": 1.5,
+      "awayPoint": -1.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "02b88c739a71904e3d56b4d8a114e37d",
+      "home_team": "Longwood Lancers",
+      "away_team": "Charleston Southern Buccaneers",
+      "commence_time": "2027-01-01T22:00:00Z",
+      "homePoint": -4.5,
+      "awayPoint": 4.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "ccf526641364c7061383bd004a3f12f7",
+      "home_team": "Rider Broncs",
+      "away_team": "Fairfield Stags",
+      "commence_time": "2027-01-02T00:00:00Z",
+      "homePoint": 8.5,
+      "awayPoint": -8.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    }
+  ]
+}
