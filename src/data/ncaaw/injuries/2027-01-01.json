@@ -1,10 +1,10 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T15:52:04.610Z",
+  "fetched_at": "2027-01-01T17:39:43.478Z",
   "source": "espn game summaries + official availability reports (10 teams)",
   "teams": {
     "71": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": [
         {
           "id": "5177986",
@@ -27,13 +27,13 @@
       ]
     },
     "82": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": [
         {
           "id": "5240002",
           "name": "Salma Khedr",
           "status": "Out",
-          "detail": "MVC availability report (Initial)",
+          "detail": "MVC availability report (Game Day)",
           "minutes": 23.428572,
           "points": 7.571429,
           "games": 14
@@ -41,15 +41,15 @@
       ]
     },
     "111": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "119": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "127": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "130": {
@@ -94,15 +94,15 @@
       ]
     },
     "163": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "204": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "213": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": [
         {
           "id": "5240206",
@@ -116,25 +116,25 @@
       ]
     },
     "314": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "315": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "350": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2057": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": [
         {
           "id": "5174429",
           "name": "Lauren Rust",
           "status": "Out",
-          "detail": "MVC availability report (Initial)",
+          "detail": "MVC availability report (Game Day)",
           "minutes": 1,
           "points": 0,
           "games": 1
@@ -142,55 +142,55 @@
       ]
     },
     "2097": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2099": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2182": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2210": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2217": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2261": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2275": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2294": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2363": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2368": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2405": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2448": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2483": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": [
         {
           "id": "5175891",
@@ -236,31 +236,31 @@
       ]
     },
     "2514": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2520": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2529": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2561": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2612": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2619": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2674": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": [
         {
           "id": "5107775",
@@ -274,11 +274,11 @@
       ]
     },
     "2729": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     },
     "2771": {
-      "updated_at": "2027-01-01T15:52:04.610Z",
+      "updated_at": "2027-01-01T17:39:43.478Z",
       "players": []
     }
   }
