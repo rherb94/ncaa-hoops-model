@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-01",
+  "last_updated": "2027-01-01T16:16:10.229Z",
+  "snapshot_times": [
+    "2027-01-01T16:15:36Z"
+  ],
+  "games": [
+    {
+      "oddsEventId": "f48d476fc47c2b953c09eb670d92b39b",
+      "home_team": "Purdue Boilermakers",
+      "away_team": "Michigan Wolverines",
+      "commence_time": "2027-01-01T17:00:00Z",
+      "homePoint": 31.5,
+      "awayPoint": -31.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "55e6defccf430536202836b24a8d082a",
+      "home_team": "Iona Gaels",
+      "away_team": "Siena Saints",
+      "commence_time": "2027-01-01T18:00:00Z",
+      "homePoint": -9.5,
+      "awayPoint": 9.5,
+      "book": "fanduel",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "9a48345d50779d7c9c153408036e74bc",
+      "home_team": "Princeton Tigers",
+      "away_team": "Oregon St Beavers",
+      "commence_time": "2027-01-01T18:00:00Z",
+      "homePoint": -7.5,
+      "awayPoint": 7.5,
+      "book": "fanduel",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "7a7b4d9773b557fa95f322f66bc2f781",
+      "home_team": "Michigan St Spartans",
+      "away_team": "Iowa Hawkeyes",
+      "commence_time": "2027-01-01T19:00:00Z",
+      "homePoint": 6.5,
+      "awayPoint": -6.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    },
+    {
+      "oddsEventId": "b7cb2dc4836bfef7de6ffc25aa2ebab5",
+      "home_team": "Penn State Nittany Lions",
+      "away_team": "Oregon Ducks",
+      "commence_time": "2027-01-01T21:00:00Z",
+      "homePoint": 16.5,
+      "awayPoint": -16.5,
+      "book": "draftkings",
+      "snapshotTime": "2027-01-01T16:15:36Z"
+    }
+  ]
+}
