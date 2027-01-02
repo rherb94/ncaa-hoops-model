@@ -1,0 +1,1554 @@
+{
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T06:46:57.576Z",
+  "source": "espn game summaries + official availability reports (33 teams)",
+  "teams": {
+    "5": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "6": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "9": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5313602",
+          "name": "Deborah Davenport",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 11.5,
+          "points": 1.5714285,
+          "games": 14
+        }
+      ]
+    },
+    "13": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "16": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "23": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "26": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5311744",
+          "name": "Christina Karamouzi",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5175915",
+          "name": "Donovyn Hunter",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 31.384615,
+          "points": 11.307693,
+          "games": 13
+        },
+        {
+          "id": "5239704",
+          "name": "Elina Aarnisalo",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 29.777779,
+          "points": 12,
+          "games": 9
+        },
+        {
+          "id": "5311745",
+          "name": "Lena Bilic",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "27": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "28": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "30": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "38": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5110057",
+          "name": "Anete Adler",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 15.857142,
+          "points": 8.142858,
+          "games": 7
+        }
+      ]
+    },
+    "44": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "46": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "47": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "48": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "50": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "55": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "58": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "62": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "70": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "77": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5456379",
+          "name": "Xyanna Walton",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5240199",
+          "name": "Claire Keswick",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 3.3333333,
+          "points": 4,
+          "games": 3
+        },
+        {
+          "id": "5456381",
+          "name": "Romana Jelenc",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5311596",
+          "name": "Amparo Lopez",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "84": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5175680",
+          "name": "Lenée Beaumont",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 17.666666,
+          "points": 8.666667,
+          "games": 3
+        },
+        {
+          "id": "5175709",
+          "name": "Jess Petrie",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 19.4,
+          "points": 6.4,
+          "games": 10
+        },
+        {
+          "id": "5329885",
+          "name": "Zoe Jackson",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "88": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "91": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "94": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "98": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "104": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "107": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "108": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "113": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "120": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5240179",
+          "name": "Ava McKennie",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "135": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5240193",
+          "name": "Tori McKinney",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5175689",
+          "name": "Taylor Woodson",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "139": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "147": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "149": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "156": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "158": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5240194",
+          "name": "Kennadi Williams",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 17.923077,
+          "points": 2.5384614,
+          "games": 13
+        }
+      ]
+    },
+    "159": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "164": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "166": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "167": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "179": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "189": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "193": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "194": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5311598",
+          "name": "Bryn Martin",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 18.428572,
+          "points": 3.4285715,
+          "games": 7
+        },
+        {
+          "id": "5239681",
+          "name": "Ella Hobbs",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "195": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "198": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "218": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "222": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "227": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "231": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "236": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "239": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5239451",
+          "name": "Ines Goryanova",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5313586",
+          "name": "Marcayla Johnson",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5239073",
+          "name": "Trinity Turner",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        }
+      ]
+    },
+    "242": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "248": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5239105",
+          "name": "Justice Carlton",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "250": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "252": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Delaney Gibb",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        }
+      ]
+    },
+    "253": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "254": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5177879",
+          "name": "Olivia Bradley",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 23,
+          "points": 8,
+          "games": 2
+        },
+        {
+          "id": "5457381",
+          "name": "Milika Satuala",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "256": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "257": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "261": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "264": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5239666",
+          "name": "Avery Howell",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 28.615385,
+          "points": 17.76923,
+          "games": 13
+        },
+        {
+          "id": "5311757",
+          "name": "Nina Cain",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "270": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "275": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Teagan Mallegni",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "276": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "279": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "284": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "288": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "290": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "292": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "294": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "295": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "299": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "300": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "301": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "302": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5461442",
+          "name": "Layla Dixon",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5176548",
+          "name": "Theoni Tsami",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "304": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "309": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "311": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "322": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "324": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "325": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "326": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "331": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "338": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "349": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "356": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5240167",
+          "name": "Irene Noya Catoira",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 4.125,
+          "points": 0.25,
+          "games": 8
+        },
+        {
+          "id": "5456270",
+          "name": "Lana Brenjo",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5240168",
+          "name": "Mia Zenere",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 2,
+          "points": 1,
+          "games": 1
+        },
+        {
+          "id": "5456271",
+          "name": "Morgan Baptist",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5240169",
+          "name": "Berry Wallace",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 30,
+          "points": 19.5,
+          "games": 10
+        },
+        {
+          "id": "5311539",
+          "name": "Cearah Parchment",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        },
+        {
+          "id": "5174765",
+          "name": "Maddie Webber",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "357": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "526": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2000": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2005": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5314983",
+          "name": "Eva Love",
+          "status": "Questionable",
+          "detail": "MWC availability report (Initial)"
+        },
+        {
+          "id": "5459504",
+          "name": "Dixon McLanahan",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 9.8,
+          "points": 1.1,
+          "games": 10
+        }
+      ]
+    },
+    "2006": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2010": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2011": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2016": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2026": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2029": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2031": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2032": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2046": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2050": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2065": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2066": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2069": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2083": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2084": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2115": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2116": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5484730",
+          "name": "Vivian Iwuji",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5457371",
+          "name": "Maria Cintas",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2117": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2127": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2130": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2132": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5242696",
+          "name": "Yar Tong",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5313640",
+          "name": "Paige Whitted",
+          "status": "Doubtful",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 3,
+          "points": 0.16666667,
+          "games": 6
+        },
+        {
+          "id": "5313641",
+          "name": "Caliyah DeVillasee",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5313642",
+          "name": "Joya Crawford",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5313643",
+          "name": "Dee Alexander",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5174286",
+          "name": "Sahnya Jah",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5455694",
+          "name": "Zou Garba",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5455695",
+          "name": "Marta Fernández",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5314944",
+          "name": "Jade Jones",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 21.6,
+          "points": 6.8,
+          "games": 15
+        },
+        {
+          "id": "5313645",
+          "name": "Kali Barrett",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        }
+      ]
+    },
+    "2142": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2154": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2169": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2172": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2184": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2193": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2197": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2198": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2199": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2229": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2230": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2239": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2241": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2244": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2247": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2250": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2253": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5311597",
+          "name": "Dasha Biriuk",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 18.75,
+          "points": 7.75,
+          "games": 4
+        },
+        {
+          "id": "4918546",
+          "name": "Sifa Ineza",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 3,
+          "points": 1,
+          "games": 2
+        },
+        {
+          "id": "5315014",
+          "name": "Ines Zounia",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 13.111111,
+          "points": 3.2222223,
+          "games": 9
+        }
+      ]
+    },
+    "2272": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2277": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2296": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2305": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5175749",
+          "name": "S'Mya Nichols",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5239467",
+          "name": "Regan Williams",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 27,
+          "points": 8.8,
+          "games": 5
+        }
+      ]
+    },
+    "2306": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5312753",
+          "name": "Brandie Harrod",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5238321",
+          "name": "Ramiya White",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2320": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2325": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2329": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2330": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2335": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2348": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2350": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2351": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2352": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2377": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2379": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2382": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2385": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2393": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2400": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2413": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2415": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2426": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2427": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2428": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2429": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2430": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2433": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2439": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Keonni Lewis",
+          "status": "Questionable",
+          "detail": "MWC availability report (Initial)"
+        }
+      ]
+    },
+    "2440": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5315113",
+          "name": "Gabby Ramos",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5177259",
+          "name": "Elle Motherway",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 2.6666667,
+          "points": 0,
+          "games": 3
+        }
+      ]
+    },
+    "2441": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2443": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2447": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2450": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2453": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2454": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2458": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2459": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2463": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2464": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2466": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2473": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2492": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2501": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2502": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2504": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2506": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2511": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2515": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2523": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2534": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2535": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2539": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2540": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2541": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2545": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2546": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2547": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2565": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2569": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2571": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2572": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2582": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2599": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2608": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2617": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2623": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2628": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2630": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2634": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2636": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2638": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2640": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2641": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5457356",
+          "name": "Milania Jordan",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 2.75,
+          "points": 0.5,
+          "games": 4
+        },
+        {
+          "id": "5457357",
+          "name": "Gianna Jordan",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5457359",
+          "name": "Jayda Kearney",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5239064",
+          "name": "Kiki Smith",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2653": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2655": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2670": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2681": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2697": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2698": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2710": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2711": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2717": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2724": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2737": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2739": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2747": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2750": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2751": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": [
+        {
+          "id": "5315303",
+          "name": "Jane Rumpf",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 15.285714,
+          "points": 7.285714,
+          "games": 7
+        },
+        {
+          "id": "5315302",
+          "name": "Katie Harrington",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 10.111111,
+          "points": 1.3333334,
+          "games": 9
+        },
+        {
+          "id": "5178128",
+          "name": "Kaylan Deveney",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2754": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2755": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2758": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2803": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2815": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2837": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2856": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2870": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2900": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2908": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2916": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "2934": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "3077": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "3084": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "3101": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "110466": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    },
+    "112358": {
+      "updated_at": "2027-01-02T06:46:57.576Z",
+      "players": []
+    }
+  }
+}

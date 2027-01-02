@@ -1,0 +1,2597 @@
+{
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T06:46:47.428Z",
+  "source": "espn game summaries + official availability reports (77 teams)",
+  "teams": {
+    "2": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Kevin Overton",
+          "status": "Questionable",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Caleb Williams",
+          "status": "Questionable",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Drake Cardwell",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Simon Walker",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Bradley Pearson",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Joah Shay",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Jeremiah Bowman",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "5": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "6": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "8": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Amere Brown",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Ayden Kelley",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Ilia Frolov",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Isaiah Sealy",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Paulo Semedo",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "9": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "12": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5105449",
+          "name": "RJ Godfrey",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "13": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "16": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "23": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "24": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5183923",
+          "name": "Anthony Batson",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 4.3333335,
+          "points": 0.33333334,
+          "games": 6
+        },
+        {
+          "id": "5238186",
+          "name": "Ethan Kitch",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5241338",
+          "name": "Austin Maurer",
+          "status": "Doubtful",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 23.272728,
+          "points": 8.272727,
+          "games": 11
+        }
+      ]
+    },
+    "25": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Semetri Carr",
+          "status": "Questionable",
+          "detail": "ACC availability report (Initial)"
+        }
+      ]
+    },
+    "26": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5149633",
+          "name": "Eric Freeny",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5311506",
+          "name": "Filip Jovic",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 12.875,
+          "points": 7.5,
+          "games": 8
+        }
+      ]
+    },
+    "27": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "28": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "30": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "36": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "38": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5240258",
+          "name": "Nick Randall",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 3,
+          "points": 0,
+          "games": 1
+        }
+      ]
+    },
+    "44": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "45": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "47": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "48": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "50": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "55": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "56": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "57": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5108014",
+          "name": "AJ Brown",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5238201",
+          "name": "Viktor Mikic",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5454824",
+          "name": "Domen Petrovic",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 9.125,
+          "points": 1.875,
+          "games": 8
+        },
+        {
+          "id": "5454825",
+          "name": "Arturas Butajevas",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "59": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5176315",
+          "name": "Colby Garland",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 26.272728,
+          "points": 14.090909,
+          "games": 11
+        },
+        {
+          "id": "5221320",
+          "name": "Courtland Muldrew",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 11.555555,
+          "points": 4.6666665,
+          "games": 9
+        }
+      ]
+    },
+    "61": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Hakeem Weems",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Markel Jennings",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Brandon Klatsky",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Kemauri Millender",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "62": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5461312",
+          "name": "Maidy Douglas",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": null,
+          "name": "Alois Leyrolles",
+          "status": "Questionable",
+          "detail": "MWC availability report (Initial)"
+        }
+      ]
+    },
+    "66": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5308434",
+          "name": "Christian Wiggins",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "70": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "79": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5107796",
+          "name": "Donovan Hill",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "84": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5060730",
+          "name": "Jaeden Mustaf",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        },
+        {
+          "id": "5456444",
+          "name": "Prince-Alexander Moody",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5280897",
+          "name": "Vaughn Karvala",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 4.857143,
+          "points": 1.5714285,
+          "games": 7
+        }
+      ]
+    },
+    "88": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "91": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "96": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Zyon Hawthorne",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Jerone Morton",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Trent Noah",
+          "status": "Probable",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Reece Potter",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "97": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "4712836",
+          "name": "Seth Trimble",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 27.444445,
+          "points": 15.666667,
+          "games": 9
+        },
+        {
+          "id": "5290628",
+          "name": "Isaac Ellis",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 13.2,
+          "points": 2.6,
+          "games": 5
+        },
+        {
+          "id": "5177227",
+          "name": "Gabe Dynes",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "98": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "99": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Luke Stansbury",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Donovan Dent",
+          "status": "Questionable",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Bradley Fife",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Jordan Bender",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Strake Pearson",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "103": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "104": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "107": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "111": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "113": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "119": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "120": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "127": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Ethan Taylor",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "130": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5142728",
+          "name": "Brandon McCoy",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5210435",
+          "name": "Lincoln Cosby",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5210811",
+          "name": "Joseph Hartman",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 10.125,
+          "points": 2.625,
+          "games": 8
+        },
+        {
+          "id": "5093142",
+          "name": "JP Estrella",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        },
+        {
+          "id": "5149078",
+          "name": "Moustapha Thiam",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "133": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "139": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "140": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "142": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5238218",
+          "name": "Annor Boateng",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5105758",
+          "name": "Jordan Crawford",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5210405",
+          "name": "Aidan Chronister",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "4685687",
+          "name": "Jaylen Carey",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5144151",
+          "name": "Nicholas Randall",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5106269",
+          "name": "Luke Northweather",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "145": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5108992",
+          "name": "Micah Handlogten",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 17.25,
+          "points": 5.25,
+          "games": 4
+        },
+        {
+          "id": "5210834",
+          "name": "Jaron Saulsberry",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5240380",
+          "name": "Stefan Cicic",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5347040",
+          "name": "Daniel Patton",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "147": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "149": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "150": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5323930",
+          "name": "Maxime Meyer",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 4.5,
+          "points": 1.5,
+          "games": 4
+        },
+        {
+          "id": "4873209",
+          "name": "Patrick Ngongba",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 25.363636,
+          "points": 13.727273,
+          "games": 11
+        }
+      ]
+    },
+    "151": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "152": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Eemeli Yalaho",
+          "status": "Probable",
+          "detail": "ACC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Robert Jurkovic",
+          "status": "Probable",
+          "detail": "ACC availability report (Initial)"
+        }
+      ]
+    },
+    "153": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5311829",
+          "name": "Neo Avdalas",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 23.75,
+          "points": 9,
+          "games": 4
+        },
+        {
+          "id": "5341040",
+          "name": "Malloy Smith",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "154": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5174581",
+          "name": "Will Underwood",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "155": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "158": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Jacob Lanier",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "160": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "164": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Dorin Buca",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "166": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "167": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "179": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "183": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5242926",
+          "name": "Gavin Doty",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 27.285715,
+          "points": 9.142858,
+          "games": 7
+        },
+        {
+          "id": "5331892",
+          "name": "Calvin Russell",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "189": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "193": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "194": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Myles Herro",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "195": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "197": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5196960",
+          "name": "Mekhi Ragland",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 2.6666667,
+          "points": 0,
+          "games": 3
+        },
+        {
+          "id": "4897970",
+          "name": "Parsa Fallah",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5060684",
+          "name": "Jordan Burks",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 23,
+          "points": 11.818182,
+          "games": 11
+        }
+      ]
+    },
+    "198": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "201": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5455260",
+          "name": "Ben Moser",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5311518",
+          "name": "Finley Keeffe",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5176771",
+          "name": "Yaak Yaak",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "4870569",
+          "name": "Duke Brennan",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 19.25,
+          "points": 8.25,
+          "games": 4
+        }
+      ]
+    },
+    "213": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5351292",
+          "name": "Andy Gemao",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 4.5,
+          "points": 1.5,
+          "games": 6
+        },
+        {
+          "id": "5458700",
+          "name": "Aleksandar Zečević",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 2.3333333,
+          "points": 1.6666666,
+          "games": 3
+        }
+      ]
+    },
+    "218": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "221": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5174567",
+          "name": "Jajuan Nelson",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "227": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "228": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5105445",
+          "name": "Dillon Hunter",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5327784",
+          "name": "Harris Reynolds",
+          "status": "Doubtful",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 14.2,
+          "points": 5.2,
+          "games": 5
+        },
+        {
+          "id": "5311534",
+          "name": "Blake Davidson",
+          "status": "Questionable",
+          "detail": "ACC availability report (Initial)"
+        },
+        {
+          "id": "5237299",
+          "name": "Zac Foster",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5176397",
+          "name": "Carter Welling",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "231": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "232": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "233": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "236": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "238": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5210449",
+          "name": "Gabe Nesmith",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5196966",
+          "name": "Ethan Mgbako",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5326287",
+          "name": "Mavrick Hawkins",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5326946",
+          "name": "Chase Byington",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5326945",
+          "name": "Baylor Allen",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "239": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "245": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Preston Clark",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Jeremiah Green",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Chris McDermott",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Kyle Moran",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Lukas Walls",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "248": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "250": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "251": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5240980",
+          "name": "Mikey Lewis",
+          "status": "Doubtful",
+          "detail": "SEC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5326456",
+          "name": "Coleman Elkins",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5149079",
+          "name": "John Clark",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5311529",
+          "name": "Lewis Obiorah",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5351498",
+          "name": "Mantas Laurencikas",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5191718",
+          "name": "Anthon McDermott",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "252": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5238207",
+          "name": "Collin Chandler",
+          "status": "Doubtful",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 28.333334,
+          "points": 19.88889,
+          "games": 9
+        },
+        {
+          "id": "5174977",
+          "name": "Jake Wahlin",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        }
+      ]
+    },
+    "253": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "254": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5457375",
+          "name": "David Kotoa",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "256": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "257": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "258": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5174572",
+          "name": "Desmond Roberts",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "259": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "261": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "264": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5458618",
+          "name": "Tristan Devers",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 9,
+          "points": 1,
+          "games": 2
+        },
+        {
+          "id": "4869737",
+          "name": "Wesley Yates",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 22.2,
+          "points": 8.4,
+          "games": 5
+        },
+        {
+          "id": "5122917",
+          "name": "Mady Traore",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5328456",
+          "name": "Nikola Dzepina",
+          "status": "Questionable",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "275": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5458626",
+          "name": "Josh Manchester",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5458627",
+          "name": "LaTrevion Fenderson",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5174807",
+          "name": "Jack Janicki",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 17.833334,
+          "points": 4,
+          "games": 6
+        },
+        {
+          "id": "5311267",
+          "name": "Jackson Ball",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 9.428572,
+          "points": 3.4285715,
+          "games": 7
+        }
+      ]
+    },
+    "276": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "277": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5106864",
+          "name": "Brenen Lorient",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5293246",
+          "name": "Amir Jenkins",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "4848619",
+          "name": "Finley Bizjack",
+          "status": "Doubtful",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 26.6,
+          "points": 12.3,
+          "games": 10
+        },
+        {
+          "id": "5241230",
+          "name": "Javan Buchanan",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        }
+      ]
+    },
+    "279": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "282": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5313294",
+          "name": "Duce Paschal",
+          "status": "Questionable",
+          "detail": "MVC availability report (Initial)"
+        },
+        {
+          "id": "5460747",
+          "name": "Kingston Land",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": 6,
+          "points": 1,
+          "games": 4
+        },
+        {
+          "id": "5460748",
+          "name": "Greyson Pritzl",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "284": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "288": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "290": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "292": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "294": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "295": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "299": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "300": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "301": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "302": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5106459",
+          "name": "Julian Margrave",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "304": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "305": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "309": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "311": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "322": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "324": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "331": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "333": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "4433289",
+          "name": "Preston Murphy",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5459438",
+          "name": "Tarris Bouie",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 14,
+          "points": 7.1666665,
+          "games": 6
+        },
+        {
+          "id": "5383736",
+          "name": "TJ St. Louis",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "338": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "339": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "344": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5308439",
+          "name": "Jalyn Collingwood",
+          "status": "Out",
+          "detail": "SEC availability report (Initial)",
+          "minutes": 11.375,
+          "points": 2.625,
+          "games": 8
+        },
+        {
+          "id": "5142708",
+          "name": "King Grace",
+          "status": "Probable",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5101830",
+          "name": "Tee Bartlett",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5101824",
+          "name": "Cameren Paul",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5455244",
+          "name": "Trevor Reed",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "5101848",
+          "name": "Ashton Magee",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": "4685688",
+          "name": "Gai Chol",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "349": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "350": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "356": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5176150",
+          "name": "Jake Davis",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 6,
+          "points": 2,
+          "games": 1
+        }
+      ]
+    },
+    "357": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "513": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "526": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2000": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2006": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2010": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2011": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2016": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2026": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2029": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2031": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2032": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2036": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2046": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2050": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2065": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2066": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2083": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2084": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2097": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2115": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2116": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5106868",
+          "name": "Arturo Dean",
+          "status": "Questionable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5144542",
+          "name": "Ladarius Givan",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5457364",
+          "name": "Dylan Mann",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 3,
+          "points": 0,
+          "games": 2
+        },
+        {
+          "id": "5313662",
+          "name": "Isaiah Malone",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 19.75,
+          "points": 6.75,
+          "games": 8
+        }
+      ]
+    },
+    "2117": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2130": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2132": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5105401",
+          "name": "MJ Collins",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5101784",
+          "name": "Akai Fleming",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        },
+        {
+          "id": "5105282",
+          "name": "Grant Darbyshire",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2142": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2154": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2166": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2168": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2169": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2172": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2182": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2184": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2193": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2197": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2198": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2199": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2210": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2229": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2230": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2239": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2244": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2247": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2253": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5175037",
+          "name": "Omaha Biliew",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 9.666667,
+          "points": 2.8333333,
+          "games": 6
+        },
+        {
+          "id": "5176662",
+          "name": "Makaih Williams",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 22.571428,
+          "points": 11.142858,
+          "games": 7
+        },
+        {
+          "id": "5105811",
+          "name": "Dan Skillings",
+          "status": "Exempt",
+          "detail": "MWC availability report (Initial)"
+        },
+        {
+          "id": "5107860",
+          "name": "Caleb Shaw",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": 11.25,
+          "points": 1.375,
+          "games": 8
+        },
+        {
+          "id": "5241313",
+          "name": "Jack Sawyer",
+          "status": "Exempt",
+          "detail": "MWC availability report (Initial)"
+        },
+        {
+          "id": "5175377",
+          "name": "Jaqari Miles",
+          "status": "Exempt",
+          "detail": "MWC availability report (Initial)"
+        },
+        {
+          "id": "5461320",
+          "name": "John Whorton",
+          "status": "Exempt",
+          "detail": "MWC availability report (Initial)"
+        },
+        {
+          "id": "5313908",
+          "name": "Luke Shaw",
+          "status": "Exempt",
+          "detail": "MWC availability report (Initial)"
+        }
+      ]
+    },
+    "2261": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2275": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2277": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2287": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Demarion Burch",
+          "status": "Questionable",
+          "detail": "MVC availability report (Initial)"
+        }
+      ]
+    },
+    "2294": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5176481",
+          "name": "Andrew McKeever",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 10,
+          "points": 2.25,
+          "games": 4
+        }
+      ]
+    },
+    "2296": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2305": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5351308",
+          "name": "Grant Mordini",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "4848630",
+          "name": "Dennis Parker",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 13,
+          "points": 4.3333335,
+          "games": 9
+        },
+        {
+          "id": "5177301",
+          "name": "Melvin Council",
+          "status": "Probable",
+          "detail": "B12 availability report (Initial)"
+        }
+      ]
+    },
+    "2306": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5311511",
+          "name": "Matt Gilhool",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 15.333333,
+          "points": 7.6666665,
+          "games": 3
+        }
+      ]
+    },
+    "2309": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2320": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2325": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2329": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2330": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2335": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2348": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2349": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2350": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2351": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2352": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2377": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2378": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2379": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2385": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2390": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "4869762",
+          "name": "Marcus Allen",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5061596",
+          "name": "Robert Miller",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 15.416667,
+          "points": 6.3333335,
+          "games": 12
+        },
+        {
+          "id": "5214641",
+          "name": "LJ Cason",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2393": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2400": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2413": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2415": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2426": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2428": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2430": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2433": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2439": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2440": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2441": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2443": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2447": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2448": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2450": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2453": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2454": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2458": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2460": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5460768",
+          "name": "Jaydon Kimbrough",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": 3.125,
+          "points": 1.5,
+          "games": 8
+        },
+        {
+          "id": "5241410",
+          "name": "Cade Courbat",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": 2.2,
+          "points": 0.2,
+          "games": 5
+        },
+        {
+          "id": "5176385",
+          "name": "Kyle Pock",
+          "status": "Questionable",
+          "detail": "MVC availability report (Initial)"
+        }
+      ]
+    },
+    "2463": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2464": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2466": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2483": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5095153",
+          "name": "Jasper Johnson",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 22.857143,
+          "points": 11.857142,
+          "games": 7
+        },
+        {
+          "id": "4685658",
+          "name": "Taylor Bol Bowen",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)",
+          "minutes": 17.714285,
+          "points": 4.714286,
+          "games": 7
+        }
+      ]
+    },
+    "2492": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2501": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2502": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2504": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2507": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2509": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2511": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2534": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2535": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2539": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2540": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2541": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2545": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2546": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2547": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2550": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2565": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2567": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "4685647",
+          "name": "Jaylin Stewart",
+          "status": "Out",
+          "detail": "ACC availability report (Initial)",
+          "minutes": 16.142857,
+          "points": 6.714286,
+          "games": 7
+        }
+      ]
+    },
+    "2569": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2571": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2572": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2579": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Nasir Hines",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Ford Wilder",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Mathias Alessanco",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Hugo Lopez",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Hayden Assemian",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "2582": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Eric Reibe",
+          "status": "Out",
+          "detail": "B10 availability report (Initial)"
+        }
+      ]
+    },
+    "2603": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2608": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2617": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2619": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2623": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2627": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2628": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5457348",
+          "name": "Ricards Aizpurs",
+          "status": "Doubtful",
+          "detail": "B12 availability report (Initial)",
+          "minutes": 6.8333335,
+          "points": 3.5,
+          "games": 6
+        }
+      ]
+    },
+    "2630": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2633": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": null,
+          "name": "Gavin Paull",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Ralph Scott",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        },
+        {
+          "id": null,
+          "name": "Campbell Duncan",
+          "status": "Exempt",
+          "detail": "SEC availability report (Initial)"
+        }
+      ]
+    },
+    "2634": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2635": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2636": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2638": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5240265",
+          "name": "Mikey Kelvin",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2640": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2641": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5143604",
+          "name": "JT Toppin",
+          "status": "Out",
+          "detail": "B12 availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        }
+      ]
+    },
+    "2643": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2649": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2653": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2670": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2674": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5461329",
+          "name": "Justin Curry",
+          "status": "Out",
+          "detail": "MVC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5313888",
+          "name": "Carter Hopoi",
+          "status": "Doubtful",
+          "detail": "MVC availability report (Initial)",
+          "minutes": 25.357143,
+          "points": 8.5,
+          "games": 14
+        }
+      ]
+    },
+    "2678": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2681": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2697": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2698": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2710": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2711": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2717": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2729": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2747": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2751": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": [
+        {
+          "id": "5314758",
+          "name": "Micah Curtis",
+          "status": "Out",
+          "detail": "MWC availability report (Initial)",
+          "minutes": null,
+          "points": null,
+          "games": null
+        },
+        {
+          "id": "5461253",
+          "name": "Mattia De Martin",
+          "status": "Questionable",
+          "detail": "MWC availability report (Initial)"
+        },
+        {
+          "id": "5461254",
+          "name": "Linus Ruf",
+          "status": "Questionable",
+          "detail": "MWC availability report (Initial)"
+        }
+      ]
+    },
+    "2752": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2755": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2803": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2815": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2824": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2837": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2856": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2885": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2900": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2916": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "2934": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "3084": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "3101": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "49865": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "112358": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "125330": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    },
+    "127162": {
+      "updated_at": "2027-01-02T06:46:47.428Z",
+      "players": []
+    }
+  }
+}
