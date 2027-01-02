@@ -1,10 +1,10 @@
 {
   "league": "ncaaw",
   "season_start": "2026-11-01",
-  "updated_at": "2027-01-01T14:53:32.232Z",
-  "days_tracked": 45,
+  "updated_at": "2027-01-02T07:32:50.293Z",
+  "days_tracked": 46,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "total_picks": 32,
   "decided": 32,
   "wins": 18,
@@ -54,14 +54,14 @@
     "win_pct": 56.3
   },
   "all_games": {
-    "wins": 63,
-    "losses": 59,
-    "win_pct": 51.6
+    "wins": 64,
+    "losses": 61,
+    "win_pct": 51.2
   },
   "caution": {
-    "wins": 22,
+    "wins": 23,
     "losses": 14,
-    "win_pct": 61.1
+    "win_pct": 62.2
   },
   "injury": {
     "wins": 1,
@@ -695,6 +695,20 @@
       "losses": 0,
       "pushes": 0,
       "units": 1.84,
+      "cumulative": {
+        "wins": 18,
+        "losses": 14,
+        "pushes": 0,
+        "units": 2.36
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "plays": 0,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "units": 0,
       "cumulative": {
         "wins": 18,
         "losses": 14,
