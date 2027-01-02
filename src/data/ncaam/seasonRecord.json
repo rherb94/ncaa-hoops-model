@@ -1,33 +1,33 @@
 {
   "league": "ncaam",
   "season_start": "2026-11-01",
-  "updated_at": "2027-01-01T14:52:05.523Z",
-  "days_tracked": 45,
+  "updated_at": "2027-01-02T07:32:57.698Z",
+  "days_tracked": 46,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-31",
-  "total_picks": 231,
-  "decided": 231,
-  "wins": 104,
-  "losses": 127,
+  "last_date": "2027-01-01",
+  "total_picks": 233,
+  "decided": 233,
+  "wins": 105,
+  "losses": 128,
   "pushes": 0,
   "win_pct": 45,
-  "units": -33.83,
+  "units": -33.94,
   "roi_pct": -14.6,
   "plays": {
-    "wins": 104,
-    "losses": 127,
+    "wins": 105,
+    "losses": 128,
     "pushes": 0,
-    "units": -33.83,
+    "units": -33.94,
     "roi_pct": -14.6,
-    "win_pct": 45
+    "win_pct": 45.1
   },
   "lean": {
-    "wins": 84,
-    "losses": 106,
+    "wins": 85,
+    "losses": 107,
     "pushes": 0,
-    "units": -30.81,
-    "roi_pct": -16.2,
-    "win_pct": 44.2
+    "units": -30.92,
+    "roi_pct": -16.1,
+    "win_pct": 44.3
   },
   "strong": {
     "wins": 20,
@@ -46,17 +46,17 @@
     "win_pct": 40
   },
   "underdog": {
-    "wins": 84,
-    "losses": 97,
+    "wins": 85,
+    "losses": 98,
     "pushes": 0,
-    "units": -21.68,
-    "roi_pct": -12,
+    "units": -21.79,
+    "roi_pct": -11.9,
     "win_pct": 46.4
   },
   "all_games": {
-    "wins": 762,
-    "losses": 711,
-    "win_pct": 51.7
+    "wins": 765,
+    "losses": 720,
+    "win_pct": 51.5
   },
   "caution": {
     "wins": 107,
@@ -69,7 +69,7 @@
     "win_pct": 0
   },
   "avg_clv": 0.08,
-  "clv_games": 218,
+  "clv_games": 220,
   "pending": 0,
   "daily": [
     {
@@ -700,6 +700,20 @@
         "losses": 127,
         "pushes": 0,
         "units": -33.83
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "plays": 2,
+      "wins": 1,
+      "losses": 1,
+      "pushes": 0,
+      "units": -0.11,
+      "cumulative": {
+        "wins": 105,
+        "losses": 128,
+        "pushes": 0,
+        "units": -33.94
       }
     }
   ]
